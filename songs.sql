@@ -10010,7 +10010,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (121
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12124, 'UCNJofNT5w33_mycys970x8g', 'HYOLYN (효린) ''YOU AND I'' M/V', '2026-08-05T07:50:49.157612');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12125, 'UCXURHJRGr4-EB3l87kcbElw', 'NCT DREAM ''SOS'' (Official Audio)', '2026-08-05T07:50:49.267495');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12126, 'UC-qYkzKFdekoEniRu_FS3zg', '오마이걸(OH MY GIRL) ''CLOSER'' Stage Videoㅣ2025 오마이걸(OH MY GIRL) CONCERT [Milky Way]', '2026-08-05T07:50:48.913581');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12127, 'UC3lz95UPhKJW1aS3_za6SuQ', '4MINUTE - 물 좋아? (Is It Poppin''?) (BTS: Music Video) .', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12128, 'UCji4MHZnUaijm2s3tpHOlJg', '백퍼센트(100%)_나쁜놈(Bad boy) MV FULL', '2026-08-05T07:50:49.474232');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12129, 'UCzCedBCSSltI1TFd3bKyN6g', 'BAEKHYUN 백현 ''Candy'' Dance Practice', '2026-08-05T07:50:49.655101');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12130, 'UC-A42LutO5qF-fuKopOGx7g', '예세이 라이브 인 홍콩 Yessay LIVE in Hong Kong', '2026-08-05T07:50:48.896117');
@@ -10049,7 +10048,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (121
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12165, 'UCaO6TYtlC8U5ttz62hTrZgg', '박진영 (J.Y. Park) "Easy Lover (아니라고 말해줘)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12166, 'UC3SyT4_WLHzN7JmHQwKQZww', 'IU ''Love wins all'' Live Clip (2024 IU HEREH WORLD TOUR CONCERT ENCORE : THE WINNING)', '2026-08-05T07:50:48.947530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12167, 'UCDJnRpq0DnQhrwi1ruuQa7g', 'TAEYANG - ‘LIVE FAST DIE SLOW’ STAGE CAM @ KOREA UNIVERSITY', '2026-08-05T07:50:49.047992');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12168, 'UC3lz95UPhKJW1aS3_za6SuQ', '이민혁 (HUTA) - ''YA'' (CHOREOGRAPHY PRACTICE VIDEO)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12169, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 조우찬X박현진x에이칠로 - OGZ (Prod. GroovyRoom)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12170, 'UCyPwRgc3gQGqhk6RoGS50Ug', 'MINHO 민호 ''Flawless'' Stage Video | @ 2026 BEST CHOI''s MINHO ❮Our Movie❯ in JAPAN', '2026-08-05T07:50:49.649399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12171, 'UCSy5l865pfrmUCdpOyMqLpQ', 'HENRY ''Moonlight'' Official MV', '2026-08-05T07:50:49.235964');
@@ -10117,7 +10115,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (122
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12238, 'UCaO6TYtlC8U5ttz62hTrZgg', 'TWICE "CRY FOR ME" (Official Audio)', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12239, 'UCmW1Pq56lA-k-GWpX1z8WPg', 'BUBIBU_Dance Practice', '2026-08-05T07:50:49.497702');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12240, 'UCritGVo7pLJLUS8wEu32vow', '(여자)아이들((G)I-DLE) - ''MY BAG'' Stage Cam @ MYONGJI UNIVERSITY', '2026-08-05T07:50:49.576443');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12241, 'UC3lz95UPhKJW1aS3_za6SuQ', '4MINUTE - 오늘 뭐해 (Whatcha Doin'' Today) (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12242, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL - Let It (Official Video)', '2026-08-05T07:50:49.591524');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12243, 'UCDJnRpq0DnQhrwi1ruuQa7g', 'TAEYANG - ‘WE LIKE 2 PARTY’ STAGE CAM @ YONSEI UNIVERSITY', '2026-08-05T07:50:49.047992');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12245, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'NCT 127 ''No Clue'' (Official Audio)', '2026-08-05T07:50:49.481227');
@@ -10134,7 +10131,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (122
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12257, 'UCYT1BFgicF-F4Pu87sjsfmg', '장나라 Jang nara - 4월 이야기 M/V', '2026-08-05T07:50:49.296374');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12258, 'UCvhVqA_5HnM7M5X6OcZlMbg', 'CHUU ''첫눈이 오면 그때 거기서 만나(Loving You!)'' (Official Audio)', '2026-08-05T07:50:49.596328');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12259, 'UC3SyT4_WLHzN7JmHQwKQZww', '[IU] ''라일락(LILAC)''  DANCE PRACTICE', '2026-08-05T07:50:48.947530');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12260, 'UC3lz95UPhKJW1aS3_za6SuQ', '4MINUTE - 이름이 뭐예요? (What''s Your Name?) (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12261, 'UCoQIdt0bWPv3-_xuybJvTjQ', '장동우(Jang Dong Woo) “News” Official MV', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12262, 'UCaO6TYtlC8U5ttz62hTrZgg', 'YAOCHEN- "Lonely" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12263, 'UC0hP4NCSzvRGIFrs_ZrXxWg', 'ZE:A J japan Single :: 君のそばに~Love to you~ Official MV (Full)', '2026-08-05T07:50:48.926254');
@@ -10168,7 +10164,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (122
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12293, 'UCTE8ueKNA54RcO6MgXif2Tg', 'Wonder Girls "2 Different Tears (Eng. Ver)" M/V', '2026-08-05T07:50:49.242040');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12294, 'UC9rMiEjNaCSsebs31MRDCRA', 'Stray Kids "神메뉴(God''s Menu)" Dance Practice Video', '2026-08-05T07:50:49.013186');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12295, 'UC76q5di__eRuM1_kMArvKKQ', '서태지(SEOTAIJI) - 테이크 원(TAKE ONE) M/V (4k)', '2026-08-05T07:50:48.983828');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12296, 'UC3lz95UPhKJW1aS3_za6SuQ', '비투비(BTOB) - 비트콤 #97.5 (Mini트콤 : 프니엘의 ''Flip'' M/V 촬영날)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12297, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 Jay Park - ''To Life'' Official Music Video (ENG/CHN)', '2026-08-05T07:50:49.141352');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12298, 'UC8qO5racajmy4YgPgNJkVXg', '프로미스나인 (fromis_9) - FUN! Choreography', '2026-08-05T07:50:49.005490');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12299, 'UCpJTTbU6UUbaujM3wvm_4EA', '[MV] FAVORITE (페이버릿) - 또 LIE(LIE)', '2026-08-05T07:50:49.556677');
@@ -10228,7 +10223,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (123
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12356, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - LATELY (Official Audio)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12357, 'UCzw-C7fNfs018R1FzIKnlaA', 'BIGBANG - Encore in Indonesia @ Alive GALAXY Tour 2012', '2026-08-05T07:50:49.666256');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12359, 'UCi00aT1kuoR7QNa45Xnwd7Q', 'FTISLAND (FT아일랜드) – ‘BURN IT’ LIVE CLIP @2024 FTISLAND LIVE ''PULSE''', '2026-08-05T07:50:49.453003');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12360, 'UC3lz95UPhKJW1aS3_za6SuQ', 'Trouble Maker - 내일은 없어 (Now) (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12361, 'UC8qO5racajmy4YgPgNJkVXg', 'fromis_9 (프로미스나인) ''DM'' Performance Video', '2026-08-05T07:50:49.005490');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12362, 'UCdk_-wGLorR0-81Nxj0w_VA', '김준수(XIA) ''eXtreme Love'' I Dance Practice', '2026-08-05T07:50:49.375930');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12363, 'UCDBLl8TPgGzAzUGaqbpwAZA', 'B1A4 공찬(GONGCHAN) solo ‘집’ Stage Videoㅣ2025 B1A4 CONCERT [Singularity]', '2026-08-05T07:50:49.045924');
@@ -10335,7 +10329,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (124
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12472, 'UCOJplhB0wGQWv9OuRmMT-4g', '[MV] 이달의 소녀 1/3 (LOONA 1/3) "You and Me Together" (Special MV)', '2026-08-05T07:50:49.172480');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12473, 'UCaO6TYtlC8U5ttz62hTrZgg', 'J.Y. Park(박진영) "Who''s your mama?(어머님이 누구니) (feat. Jessi)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12474, 'UCritGVo7pLJLUS8wEu32vow', '(여자)아이들((G)I-DLE) - ''Senorita'' Official Music Video', '2026-08-05T07:50:49.576443');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12475, 'UC3lz95UPhKJW1aS3_za6SuQ', '4MINUTE - ''미쳐 (Crazy)'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12476, 'UC0uTcuuOtUFwtn9aKUVGjXg', '현아 (HyunA) - ''나빌레라 (Nabillera)'' MV', '2026-08-05T07:50:48.934418');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12477, 'UCoQIdt0bWPv3-_xuybJvTjQ', '김성규 (Kim Sung Kyu) "Kontrol" Official MV', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12478, 'UCop_-8RXaAEpatMq7scX_Gg', '하성운 (HA SUNG WOON) ''Electrified'' M/V | 하성운', '2026-08-05T07:50:49.552681');
@@ -10371,7 +10364,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (125
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12514, 'UCYDmx2Sfpnaxg488yBpZIGg', 'CRAVITY 크래비티 ''Bad Habits'' Performance Video', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12515, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL +5 STAR (Visualizer)+', '2026-08-05T07:50:49.591524');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12516, 'UCFBr_RTe9eJPsISi_yPl65g', '[HONGJA] 홍자 - ''어떻게 살아(How Do I Live)'' Official Music Video', '2026-08-05T07:50:49.061940');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12519, 'UC3lz95UPhKJW1aS3_za6SuQ', 'CLC - ''궁금해 (Like)'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12520, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NakJoon (Bernard Park) "Blame (Feat. Changmo)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12521, 'UC8qO5racajmy4YgPgNJkVXg', '프로미스나인 ''Feel Good (SECRET CODE)'' Choreography Video(9 Ver.)', '2026-08-05T07:50:49.005490');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12522, 'UC5OwlwvsVmf_lXHguB6OYFw', '전소민 - Got It Like That (Official Audio)', '2026-08-05T07:50:48.964302');
@@ -10902,7 +10894,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (130
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13098, 'UCaO6TYtlC8U5ttz62hTrZgg', 'BOY STORY ''WW'' M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13099, 'UCzCedBCSSltI1TFd3bKyN6g', 'BAEKHYUN 백현 ''Candy'' (Sweet Ver.) @BAEKHYUN THE STAGE', '2026-08-05T07:50:49.655101');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13100, 'UCUT58qBbE4Y3Y4FClOJOfrg', '[#GWSN_NOW] ''Summer Song'' Choreography Cover', '2026-08-05T07:50:49.249077');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13101, 'UC3lz95UPhKJW1aS3_za6SuQ', '장현승 - ''니가 처음이야 (Feat. 기리보이)'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13102, 'UCVVFt4q2WczlzhOr4V2kYxA', '(MV)LEE CHAE YEON(이채연)_LET''S DANCE', '2026-08-05T07:50:49.256560');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13103, 'UCVwEjskMa1m7ewjy0FGEHWQ', 'NATURE(네이처) "Allegro Cantabile(너의 곁으로)" M/V 멤버 리액션', '2026-08-05T07:50:49.259327');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13104, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 (Jay Park) - ‘Need To Know’ Official Audio', '2026-08-05T07:50:49.141352');
@@ -10949,7 +10940,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (131
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13149, 'UC5OwlwvsVmf_lXHguB6OYFw', 'BM - ''Nectar (Feat. 박재범 (Jay Park))'' LYRIC VIDEO', '2026-08-05T07:50:48.964302');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13150, 'UCYDmx2Sfpnaxg488yBpZIGg', '보이프렌드 (BOYFRIEND) - 야누스 (JANUS) Music Video HD', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13151, 'UCtF9Njo6rLI8U2ZrJ_cFzHQ', '진(JIN) Focus | 러블리즈(Lovelyz) ''Obliviate'' Stage Cam | ''Unforgettable'' Comeback Showcase', '2026-08-05T07:50:49.589486');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13152, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB - WOW (BTS: Music Video [2/2])', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13153, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu feat. Junoflo - blue (Audio)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13154, 'UCXbRURMKT3H_w8dT-DWLIxA', 'fromis_9 (프로미스나인) ''Vitamin ME'' MV', '2026-08-05T07:50:49.270063');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13155, 'UCaO6TYtlC8U5ttz62hTrZgg', 'GOT7 "Magnetic(너란 걸)" Dance Practice', '2026-08-05T07:50:49.329788');
@@ -11127,7 +11117,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (133
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13340, 'UCfLAn71HQuv5vVte_85v5AQ', 'GROUP SHINHWA ''VENUS'' Official Music Video_Dance Ver.', '2026-08-05T07:50:49.405231');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13341, 'UCNJofNT5w33_mycys970x8g', 'HYOLYN(효린) ''달리 (Dally) (Feat. GRAY)'' Official MV', '2026-08-05T07:50:49.157612');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13342, 'UCT86dWwZWeJWGQCDzbipU-A', '이하이 (LEEHI) - 2 EASY (Official Lyric Video)', '2026-08-05T07:50:49.238742');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13343, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB - 두 번째 고백 (Second Confession) (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13344, 'UCnSNrN9e2UlPhLVHS60akuA', 'WONHO ''Good Liar'' Official Lyric Video', '2026-08-05T07:50:49.503004');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13345, 'UC6dXhxQtzjlEGauwEGtLuSw', 'TVXQ! 동방신기 ''Hug'' Live Clip', '2026-08-05T07:50:48.976447');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13346, 'UCwW6D9G9hegNPKYrQ0zivvQ', '권진아 ‘숨바꼭질’ Official Audio - Kwon Jin Ah ‘Hide and Seek’', '2026-08-05T07:50:49.611912');
@@ -11273,7 +11262,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (134
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13492, 'UCoQIdt0bWPv3-_xuybJvTjQ', '로켓펀치(Rocket Punch) ''JUICY'' MV', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13493, 'UCwW6D9G9hegNPKYrQ0zivvQ', '정재형 Jung Jae Hyung - ''Running'' (Official Audio)', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13494, 'UCtF9Njo6rLI8U2ZrJ_cFzHQ', '러블리즈(Lovelyz) "Destiny (나의 지구)" (Choreography Ver.) MV', '2026-08-05T07:50:49.589486');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13495, 'UC3lz95UPhKJW1aS3_za6SuQ', '신지훈 (Shin Ji Hoon) - 아프고 아프다 (Hurtful) (BTS:Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13496, 'UCwW6D9G9hegNPKYrQ0zivvQ', '윤석철트리오 ''도사님 펑크'' Official Audio | YUNSEOKCHEOL TRIO ''Dosanim funk''', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13497, 'UCxPnE6w_xDKKABa5PqvPRoQ', '[Official Video] 먼데이 키즈 - 너를 너를 너를 (웹툰 ''선녀외전'' O.S.T)', '2026-08-05T07:50:49.638153');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13498, 'UCXURHJRGr4-EB3l87kcbElw', 'NCT DREAM ''잘 자 (Teddy Bear)'' (Official Audio) | Glitch Mode - The 2nd Album', '2026-08-05T07:50:49.267495');
@@ -11339,7 +11327,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (135
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13565, 'UCTamE9g1cVy7hz4Q1bE56cQ', '전효성(JUN HYO SEONG) - ''STARLIGHT'' MUSIC VIDEO', '2026-08-05T07:50:49.244250');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13566, 'UCT86dWwZWeJWGQCDzbipU-A', '이하이 (LEEHI) - UP (Official Visualizer)', '2026-08-05T07:50:49.238742');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13567, 'UCoQIdt0bWPv3-_xuybJvTjQ', '[Golden Child] ''둘만의 천국'' Concert Live Clip (@ 2020 Golden Child 1st Concert ''FUTURE AND PAST'')', '2026-08-05T07:50:49.548375');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13569, 'UC3lz95UPhKJW1aS3_za6SuQ', 'HYUNA - ''빨개요 (RED)'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13570, 'UCzIrJF-paJrXpvdYpS5LnTw', 'TEEN TOP(틴탑) ‘Now(핑클)’ 안무영상(Dance Practice Video)', '2026-08-05T07:50:49.659669');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13571, 'UCdDdahLgzjnBe4CebA44p-Q', '[MV] BANG YONGGUK (방용국) - 히키코모리 (HIKIKOMORI)', '2026-08-05T07:50:49.365361');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13573, 'UCYDmx2Sfpnaxg488yBpZIGg', 'JOOHONEY 주헌 ''STING (Feat. Muhammad Ali)'' MV', '2026-08-05T07:50:49.289014');
@@ -11493,7 +11480,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (137
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13743, 'UCHs6VoM3HaRxaRlnvdtzDZQ', 'A.C.E (에이스) - 편지를 써 (Stand by you) M/V', '2026-08-05T07:50:49.120949');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13744, 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Kim Nam Joo (김남주) [BAD JOO’S] Special Stage #My_Name', '2026-08-05T07:50:49.497702');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13745, 'UCAdBcGoINKGqFybrRljEsAA', 'MVP(엠브이피) "Every Day" MV', '2026-08-05T07:50:49.016844');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13746, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB - 울면 안 돼 (The Winter''s Tale) (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13747, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '몰리디 (Molly.D) - Sway (Feat. 도넛맨, 달리) [Music Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13748, 'UCaO6TYtlC8U5ttz62hTrZgg', 'god - An Ordinary Day (보통날) (Official Music Video)', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13749, 'UCaO6TYtlC8U5ttz62hTrZgg', 'YAOCHEN(야오천) - “INTP“ M/V', '2026-08-05T07:50:49.329788');
@@ -11517,7 +11503,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (137
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13769, 'UCNx0TXIuGVEA_TWB5H2I6Lg', '솔라 (SOLAR) - 뚠뚠뚠 (Ddun Ddun Ddun) MV', '2026-08-05T07:50:49.163950');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13770, 'UCyPwRgc3gQGqhk6RoGS50Ug', 'Inside the 〈Gasoline〉 #3 | MV Shooting | KEY 키', '2026-08-05T07:50:49.649399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13771, 'UCwW6D9G9hegNPKYrQ0zivvQ', '정재형 Jung Jae Hyung - ‘Le Mont’ (Official Audio)', '2026-08-05T07:50:49.611912');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13773, 'UC3lz95UPhKJW1aS3_za6SuQ', 'G.NA - Oops! (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13774, 'UCj-dtq6jHfj4_fufifPzMEQ', 'ONEWE(원위) ''별 헤는 밤 (The Starry Night)'' MV', '2026-08-05T07:50:49.468310');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13775, 'UC76q5di__eRuM1_kMArvKKQ', '서태지(SEOTAIJI) - 크리스말로윈(Christmalo.win) Band Ver. M/V', '2026-08-05T07:50:48.983828');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13776, 'UCaO6TYtlC8U5ttz62hTrZgg', 'DAY6 "I Loved You" M/V', '2026-08-05T07:50:49.329788');
@@ -11601,7 +11586,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (138
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13863, 'UCaO6TYtlC8U5ttz62hTrZgg', 'Stray Kids "바람 (Levanter)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13864, 'UCrDkAvwZum-UTjHmzDI2iIw', 'PSY - DADDY(feat. CL of 2NE1) M/V', '2026-08-05T07:50:49.567035');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13865, 'UCKfFMnulgxbHyDPedK4V1cQ', '사무엘(Samuel)-캔디(Candy) 안무 영상 (Christmas ver.) (Choreography Practice)', '2026-08-05T07:50:49.151054');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13866, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB - ''넌 감동이야(You''re So Fly)'' (BTS: Music Video_Pt.3)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13867, 'UCritGVo7pLJLUS8wEu32vow', '(여자)아이들((G)I-DLE) - ''TOMBOY'' Stage Cam @ INCHEON NATIONAL UNIVERSITY', '2026-08-05T07:50:49.576443');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13868, 'UCritGVo7pLJLUS8wEu32vow', '전소연(JEON SOYEON) - 1st Mini Album "Windy" Audio Snippet', '2026-08-05T07:50:49.576443');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13869, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 (Jay Park) - ‘Love Is Ugly (Feat. Hwa Sa)’ Official Audio (EN/KO/JP/CN)', '2026-08-05T07:50:49.141352');
@@ -11652,7 +11636,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (139
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13921, 'UCj-dtq6jHfj4_fufifPzMEQ', 'ONEWE(원위) ''OFF ROAD'' LIVE CLIP │ 2024 ONEWE GOLDEN FESTA : ONEderland', '2026-08-05T07:50:49.468310');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13922, 'UCRzlw_F2GciPyEWi0YIJAoQ', '순정 Music Video #이정 #순정 #musicvideo #ISINGASONG', '2026-08-05T07:50:49.226751');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13923, 'UCwW6D9G9hegNPKYrQ0zivvQ', '루시드폴 ‘사람이었네’ • Lucid Fall ‘Was a Man’ / Live Performance (2019 눈 오는 날의 동화)', '2026-08-05T07:50:49.611912');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13924, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BEAST - ''12시 30분 (12:30)'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13925, 'UCOJplhB0wGQWv9OuRmMT-4g', '[MV] 이달의 소녀 (LOONA) "Flip That"', '2026-08-05T07:50:49.172480');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13926, 'UCT86dWwZWeJWGQCDzbipU-A', 'LEE HI - ''누구 없소 (NO ONE) (Feat. B.I of iKON)'' M/V', '2026-08-05T07:50:49.238742');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13927, 'UC-CVBl3-ryi3GtZBXtc2_IA', 'CNBLUE (씨엔블루) – I''m Sorry LIVE CLIP @2024 CNBLUE LIVE - VOYAGE into X', '2026-08-05T07:50:48.901646');
@@ -11682,7 +11665,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (139
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13953, 'UCT86dWwZWeJWGQCDzbipU-A', 'LEE HI - ''IT''S OVER'' SBS KpopStar2 Comeback Stage', '2026-08-05T07:50:49.238742');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13954, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V] 베이비블루 (BABY BLUE) - Can''t Stop (언제나 다시 만나 OST Part. 4)', '2026-08-05T07:50:49.055371');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13955, 'UCYDmx2Sfpnaxg488yBpZIGg', '[Dance Practice] 보이프렌드(BOYFRIEND) - 너란여자(OBSESSION) 안무영상', '2026-08-05T07:50:49.289014');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13956, 'UC3lz95UPhKJW1aS3_za6SuQ', 'CLC(씨엘씨) PEPE  -  Choreography Practice Video (New.ver)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13957, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - Other People (Official Video)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13958, 'UCb_gdTMC2xeuO1p8lKkZHHQ', '포레스텔라(Forestella) ’Everything’ Live Clip (THE WAVE IN CINEMA ver.)', '2026-08-05T07:50:49.349956');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13959, 'UCaO6TYtlC8U5ttz62hTrZgg', '[LOUD:라우드] "챔피언" Dance Practice', '2026-08-05T07:50:49.329788');
@@ -11707,7 +11689,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (139
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13980, 'UCpUi7Q2h31gH7Kyliw_iu6A', 'MIN 민 ''Winter''s Night'' Performance Video', '2026-08-05T07:50:49.562015');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13981, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 아직도 - Wheesung [2002.04.03]', '2026-08-05T07:50:49.229552');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13982, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 소유(SOYOU) - 제주도의 푸른밤(The Blue Night of Jeju Island)', '2026-08-05T07:50:49.289014');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13983, 'UC3lz95UPhKJW1aS3_za6SuQ', '2YOON - ''24/7'' (M/V NG Film)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13984, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '폴킴 (Paul Kim) - 너의 잠을 채워줄게 [Official Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13986, 'UC0hP4NCSzvRGIFrs_ZrXxWg', 'ZE:A[제국의아이들] 아리따운 걸(Beautiful Lady) MV', '2026-08-05T07:50:48.926254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13987, 'UCeUgLKBHMTjpi2p4J1LbDoQ', '김완선 - YELLOW (choreography by YOONJI)', '2026-08-05T07:50:49.387807');
@@ -11883,7 +11864,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (141
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14185, 'UCsVpgRB8YHLWA0ZrkhtHvTA', '[Choreography Practice] 선미 (SUNMI) ‘사이렌 (Siren)’ 안무 영상 Ver.2', '2026-08-05T07:50:49.581339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14186, 'UCVVFt4q2WczlzhOr4V2kYxA', '(MV) LEE CHAE YEON(이채연)_HUSH RUSH', '2026-08-05T07:50:49.256560');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14187, 'UCoQIdt0bWPv3-_xuybJvTjQ', '골든차일드(Golden Child) “LET ME” Official MV', '2026-08-05T07:50:49.548375');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14189, 'UC3lz95UPhKJW1aS3_za6SuQ', 'PENTAGON(펜타곤) - ''빛나리(Shine)'' (Choreography Video) @6th mini album [Positive] Showcase', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14191, 'UCwW6D9G9hegNPKYrQ0zivvQ', '윤석철트리오 YUNSEOKCHEOL TRIO - ‘둘의 대화’ (Official Audio)', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14192, 'UCaO6TYtlC8U5ttz62hTrZgg', 'Stray Kids ＜樂-STAR＞ "Leave" Stage Video', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14193, 'UCYDmx2Sfpnaxg488yBpZIGg', '이현지 ''키스미 키스미''  (Lee Hyun Ji ''Kiss me Kiss me'') M/V', '2026-08-05T07:50:49.289014');
@@ -11957,7 +11937,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (142
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14272, 'UCyPwRgc3gQGqhk6RoGS50Ug', 'SHINee ''Atmos'' MV Commentary', '2026-08-05T07:50:49.649399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14273, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 키썸X릴샴X제이스X보라X아둥가-Feedback(피드백) ver.Adoonga', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14275, 'UC3lz95UPhKJW1aS3_za6SuQ', '포미닛(4MINUTE) - 싫어(Hate) (Choreography Practice Video)', '2026-08-05T07:50:48.956200');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14276, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB(비투비) - ''괜찮아요(It''s Okay)'' (BTS: Music Video Part.2)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14277, 'UCaO6TYtlC8U5ttz62hTrZgg', '[Nizi Project Season 2] Part 2 - 1st Stage / タイガ(TAIGA) ♬MIROH', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14278, 'UC5OwlwvsVmf_lXHguB6OYFw', 'J.seph - BOTTOMS UP (Official Audio)', '2026-08-05T07:50:48.964302');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14279, 'UCBupjDWHP4ISl5PB_9hMVbw', '「この世界に映ってるのは誰」LIVE from SooYoung Solo Debut Showcase～Unstoppable～', '2026-08-05T07:50:49.027489');
@@ -12248,7 +12227,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (146
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14615, 'UCwW6D9G9hegNPKYrQ0zivvQ', '토이 Toy - ''세 사람 Three of us'' (Official Audio)', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14616, 'UCzw-C7fNfs018R1FzIKnlaA', 'BIGBANG - 거짓말(LIE) M/V', '2026-08-05T07:50:49.666256');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14617, 'UCxPnE6w_xDKKABa5PqvPRoQ', '[MV] 먼데이 키즈 - 새벽별', '2026-08-05T07:50:49.638153');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14620, 'UC3lz95UPhKJW1aS3_za6SuQ', 'G.NA - 예쁜 속옷 (G.NA''s Secret) (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14621, 'UCvhVqA_5HnM7M5X6OcZlMbg', 'CHUU 츄 ''Only cry in the rain'' MV', '2026-08-05T07:50:49.596328');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14622, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 (Jay Park) - ''Whenever (English Ver.)'' Official Audio', '2026-08-05T07:50:49.141352');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14623, 'UCoQIdt0bWPv3-_xuybJvTjQ', '[M/V] 로켓펀치(Rocket Punch) ''FLASH''', '2026-08-05T07:50:49.548375');
@@ -12402,7 +12380,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (147
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14794, 'UC8qO5racajmy4YgPgNJkVXg', 'fromis_9 (프로미스나인) ‘Stay This Way’ 2022 KBS 가요대축제 Choreography Video', '2026-08-05T07:50:49.005490');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14795, 'UCkDL3JYoQIZAq-CdPMoPXwQ', '[M/V] 김재중(KIM JAE JOONG) - NOBODY LIKE YOU', '2026-08-05T07:50:49.483731');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14796, 'UCRDd3x33kfF0IW6g2MRUkRw', '여자친구 GFRIEND - 밤 (Time For The Moon Night) Dance Practice ver.', '2026-08-05T07:50:49.222721');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14797, 'UC3lz95UPhKJW1aS3_za6SuQ', '노지훈(Roh Jihoon) - ''니가 나였더라면'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14798, 'UCaO6TYtlC8U5ttz62hTrZgg', 'Xdinary Heroes "PLUTO" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14799, 'UCgB7A457ULlgm5c3948vr-w', '서은광 (SEO EUNKWANG) - ''아무도 모른다 (No One Knows)'' Lyric Video', '2026-08-05T07:50:49.421368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14800, 'UCgHmY5dcJghV7ZI3U6rh_Wg', '현영(레인보우(RAINBOW)) & 술제이(Sool J) - 사랑꽃(Love Flower)(Feat.고우리) Music Video', '2026-08-05T07:50:49.429580');
@@ -12556,7 +12533,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (149
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14973, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NiziU(니쥬) "LOVE LINE (운명선)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14975, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 일년이면 - Wheesung [2005.09.22]', '2026-08-05T07:50:49.229552');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14976, 'UCepFAcPmJZz46lJN5gdv1Cg', '[Dance Practice] 브라운 아이드 걸스 Brown Eyed Girls - Sixth Sense, Abracadabra, 원더우먼 Wonder Woman｜안무영상', '2026-08-05T07:50:49.397305');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14977, 'UC3lz95UPhKJW1aS3_za6SuQ', '4MINUTE - ''추운 비 (Cold Rain)'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14978, 'UCaO6TYtlC8U5ttz62hTrZgg', 'ITZY “BET ON ME” M/V  @ITZY', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14979, 'UCaO6TYtlC8U5ttz62hTrZgg', 'BYUL (별) - December 32 Days (12월 32일) (Official Music Video)', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14982, 'UCSskZ5Xy7KIqauRYG_s-rLQ', 'Tiffany Young - Run For Your Life (Official Music Video) #RFYL', '2026-08-05T07:50:49.232957');
@@ -12793,7 +12769,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (152
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15250, 'UCoQIdt0bWPv3-_xuybJvTjQ', 'W PROJECT 4 ‘1분1초(돌아와줘)’ Official MV', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15251, 'UCO6E0ddL7e1iC_2DC7Po42w', '더보이즈 (THE BOYZ) 2025 SBS 가요대전 ''INTRO + VVV'' Dance Practice', '2026-08-05T07:50:49.168153');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15252, 'UCXhj2pPWvONXmvgHX5wllCA', 'Stray Kids『ソリクン -Japanese ver.-』Special Performance Movie (｢CDTVライブ!ライブ!｣ OA)', '2026-08-05T07:50:49.272598');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15253, 'UC3lz95UPhKJW1aS3_za6SuQ', 'CLC - ''Pepe'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15254, 'UCoQIdt0bWPv3-_xuybJvTjQ', '[Golden Child] ''너만 보인다'' Concert Live Clip (@ 2020 Golden Child 1st Concert ''FUTURE AND PAST'')', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15255, 'UCOJplhB0wGQWv9OuRmMT-4g', '[MV] 이달의 소녀/Olivia Hye (LOONA/올리비아 혜) "Egoist (Feat. JinSoul)"', '2026-08-05T07:50:49.172480');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15256, 'UC3SyT4_WLHzN7JmHQwKQZww', 'IU ''Shh..'' Live Clip (2024 IU HEREH WORLD TOUR CONCERT ENCORE : THE WINNING)', '2026-08-05T07:50:48.947530');
@@ -12840,7 +12815,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (153
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15306, 'UCFBr_RTe9eJPsISi_yPl65g', 'Double 0ne(더블원) - ''On the Rocks with Kiss'' Music Video', '2026-08-05T07:50:49.061940');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15307, 'UCj-dtq6jHfj4_fufifPzMEQ', 'ONEWE(원위) ''바다에 적신 햇무리 반지 (Solar Halo Ring)'' LIVE CLIP │ 2024 ONEWE GOLDEN FESTA : ONEderland', '2026-08-05T07:50:49.468310');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15308, 'UClcbcYLmTpDeuK1EFeqh5uA', 'The Rose (더로즈) – Lifeline (Reborn) | Official Video', '2026-08-05T07:50:49.491451');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15309, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB - 뛰뛰빵빵 (Beep Bee) (BTS: Music Video [3/3])', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15310, 'UCxXgIeE5hxWxHG6dz9Scg2w', '[RAIN/비] 2nd - How To Avoid the Sun[태양을 피하는 방법] [Official MV- 2003.10.16]', '2026-08-05T07:50:49.645007');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15311, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] RAIN(비) X MONSTA X(몬스타엑스) X Brave Girls(브레이브걸스) X ATEEZ(에이티즈) - Summer Taste', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15312, 'UC3SyT4_WLHzN7JmHQwKQZww', 'IU ''Shh.. (Feat. HYEIN, 조원선 & Special Narr. 패티김)'' MV', '2026-08-05T07:50:48.947530');
@@ -12872,7 +12846,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (153
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15342, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 산이 X 매드클라운(San E X Mad Clown) _ 못먹는 감 (Sour grapes)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15343, 'UCsVpgRB8YHLWA0ZrkhtHvTA', '[Official Lyric Video] 선미(SUNMI) - Black Pearl', '2026-08-05T07:50:49.581339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15345, 'UCoQIdt0bWPv3-_xuybJvTjQ', 'INFINITE "BTD(Before the Dawn) Inst Ver." Official Music Video', '2026-08-05T07:50:49.548375');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15346, 'UC3lz95UPhKJW1aS3_za6SuQ', '신지훈 (Shin Ji Hoon) - Right There (BTS:Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15347, 'UCbUprAQrminyRhZ6kkyBf5g', '쥬얼리(Jewelry) :: Hot & Cold Music Video Making.', '2026-08-05T07:50:49.344099');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15348, 'UC2EeIV6pzZDIAgp8hV_MGew', '골든차일드(Golden Child) "내 눈을 의심해 (What Happened?)" Dance Practice', '2026-08-05T07:50:48.942730');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15349, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 사랑은 맛있다♡ -  Wheesung [2007.09.11]', '2026-08-05T07:50:49.229552');
@@ -13224,7 +13197,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (157
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15776, 'UC1pp2hIduSM0PQo9w82Cmag', '아이(I)_간절히 바라면 이뤄질 거야(Feat. 타이거JK)_(MV)(Full ver.)', '2026-08-05T07:50:48.938858');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15778, 'UCHGJwrjlY6rmZJInxRmiztA', '[Dance Practice] 강다니엘(KANGDANIEL) - Joy Ride (Rehearsal ver.)', '2026-08-05T07:50:49.104709');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15780, 'UCXURHJRGr4-EB3l87kcbElw', 'NCT DREAM ''Fire Alarm'' (Official Audio) | Glitch Mode - The 2nd Album', '2026-08-05T07:50:49.267495');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15781, 'UC3lz95UPhKJW1aS3_za6SuQ', '장현승(JANG HYUNSEUNG) - ''차가운 너의 손을 따스히 감싸주고 싶어(I Just Can''t Stop Loving You)'' Official Lyric Video', '2026-08-05T07:50:48.956200');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15781, 'UC3lz95UPhKJW1aS3_za6SuQ', '장현승(JANG HYUNSEUNG) - ''차가운 너의 손을 따스히 감싸주고 싶어'' Live Clip', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15782, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NMIXX(엔믹스) “별별별 (See that?)” M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15783, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] BOYFRIEND(보이프렌드) - BOUNCE', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15784, 'UCYT1BFgicF-F4Pu87sjsfmg', '장나라 Jang nara - 흉터 M/V', '2026-08-05T07:50:49.296374');
@@ -13611,7 +13584,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (162
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16255, 'UC9rMiEjNaCSsebs31MRDCRA', 'Stray Kids "Do It (Turbo Version)" Lyric Visualizer', '2026-08-05T07:50:49.013186');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16256, 'UCkDL3JYoQIZAq-CdPMoPXwQ', '김재중(KIM JAE JOONG) ''Goal In'' (Official Audio)', '2026-08-05T07:50:49.483731');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16257, 'UCzCedBCSSltI1TFd3bKyN6g', 'KAI 카이 ''Off and Away'' Stage Video @2025 KAI SOLO CONCERT TOUR ''KAION'' ENCORE IN SEOUL', '2026-08-05T07:50:49.655101');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16258, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB - 스릴러 (BTS:Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16259, 'UCsmvlXuU-vTEjHwuLaLzNDw', '주니엘(JUNIEL) - Idol(아이돌) live clip ㅣ 싱어송와이더 콘서트 in KT&G상상마당', '2026-08-05T07:50:49.584902');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16260, 'UCwW6D9G9hegNPKYrQ0zivvQ', '샘김 Sam Kim ‘It’s You (Feat. ZICO)’｜Official Audio', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16261, 'UCaO6TYtlC8U5ttz62hTrZgg', 'ITZY "GOLD" M/V', '2026-08-05T07:50:49.329788');
@@ -13770,7 +13742,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (164
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16437, 'UCoQIdt0bWPv3-_xuybJvTjQ', 'NELL "지구가 태양을 네번/ Four times around the sun/ 地球が太陽を4回" Official MV', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16438, 'UCaO6TYtlC8U5ttz62hTrZgg', 'GOT7 "Breath (넌 날 숨 쉬게 해)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16439, 'UCkDL3JYoQIZAq-CdPMoPXwQ', '김재중(KIM JAE JOONG) ''ROCK STAR'' (Official Audio)', '2026-08-05T07:50:49.483731');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16440, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB - 뛰뛰빵빵 (Beep Beep) (Choreography Practice Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16442, 'UC76q5di__eRuM1_kMArvKKQ', '서태지와 아이들(Seotaiji and Boys) - 필승(Must Triumph) M/V', '2026-08-05T07:50:48.983828');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16444, 'UC76q5di__eRuM1_kMArvKKQ', '서태지와 아이들(Seotaiji and Boys) - 환상속의 그대(You, In the Fantasy) M/V (HD)', '2026-08-05T07:50:48.983828');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16445, 'UCSy5l865pfrmUCdpOyMqLpQ', 'HENRY - 너만 생각해 (Thinking of you) ''Official Audio''', '2026-08-05T07:50:49.235964');
@@ -13933,7 +13904,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (166
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16650, 'UC-qYkzKFdekoEniRu_FS3zg', '오마이걸(OH MY GIRL) ''Oh My'' MV', '2026-08-05T07:50:48.913581');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16651, 'UCi00aT1kuoR7QNa45Xnwd7Q', 'FTISLAND (FT아일랜드) – ‘Serious’ LIVE CLIP @2024 FTISLAND LIVE ''PULSE''', '2026-08-05T07:50:49.453003');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16652, 'UCymeXjTfl8hMGN7M357oX3g', '[최초공개]에일리(AILEE) _ 우리 사랑한 동안(When We Were In Love) M/V', '2026-08-05T07:50:49.651583');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16653, 'UC3lz95UPhKJW1aS3_za6SuQ', '조우찬 X 박현진 X 에이칠로 - ''OGZ (Prod. GroovyRoom)'' Official Music Video', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16655, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 매드클라운(Mad Clown) X 브라더수(Brother Su)_만화처럼(Like Romance Comics)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16656, 'UC3lz95UPhKJW1aS3_za6SuQ', '승연(SEUNGYEON) -  Monthly Choreography Video #03 : ''Naughty Girl / Beyonce''', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16657, 'UCaO6TYtlC8U5ttz62hTrZgg', 'GIRLSET "CHAT" Music Video', '2026-08-05T07:50:49.329788');
@@ -13959,7 +13929,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (166
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16680, 'UCUuyrV8JDv5UAMW2StsL-NA', '[ETC] 뉴이스트 (NU’EST) Storybook (Lyric Video)', '2026-08-05T07:50:49.252931');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16681, 'UC_Dm4o5UrbPr2uvM7VPUR6g', 'HYUNA(현아) - ''잘나가서 그래 (Feat. 정일훈 Of BTOB)'' (Roll Deep) M/V', '2026-08-05T07:50:49.301670');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16682, 'UCji4MHZnUaijm2s3tpHOlJg', '[DANCE PRACTICE] 백퍼센트(100%) 니가 예쁘다(U beauty) 안무영상 (아이컨택 버전)', '2026-08-05T07:50:49.474232');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16683, 'UC3lz95UPhKJW1aS3_za6SuQ', 'HYUNA - ICE CREAM (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16685, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 효린X범키X주영_ Love Line (Hyolyn, Bumkey, Jooyoung)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16686, 'UCrDkAvwZum-UTjHmzDI2iIw', 'PSY - FATHER (with Lang Lang) M/V', '2026-08-05T07:50:49.567035');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16687, 'UCFipx49muiJ8-d2YsnLlNVw', 'SUPER JUNIOR 슈퍼주니어 ''Express Mode'' Dance Practice', '2026-08-05T07:50:49.066773');
@@ -14350,7 +14319,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (171
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17154, 'UC2EeIV6pzZDIAgp8hV_MGew', '골든차일드(Golden Child) “WANNABE” Choreography FANCAM ver._SEUNGMIN(4K)', '2026-08-05T07:50:48.942730');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17155, 'UC-qYkzKFdekoEniRu_FS3zg', '오마이걸(OH MY GIRL)_다섯 번째 계절(The fifth season)(SSFWL)(Dance Practice Video)', '2026-08-05T07:50:48.913581');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17157, 'UCbxYZzVHUrv-AhR6KZzGo0A', 'KARA (카라) 「 I Do I Do 」 Official MV', '2026-08-05T07:50:49.358014');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17158, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BEAST(비스트) - ''예이 (YeY)'' (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17159, 'UCritGVo7pLJLUS8wEu32vow', '(여자)아이들((G)I-DLE) - ''Last Forever'' LIVE CLIP', '2026-08-05T07:50:49.576443');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17160, 'UC3SyT4_WLHzN7JmHQwKQZww', '[IU] ''아이와 나의 바다(My sea)'' Live Clip (2022 IU Concert ''The Golden Hour : 오렌지 태양 아래'')', '2026-08-05T07:50:48.947530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17161, 'UCYDmx2Sfpnaxg488yBpZIGg', 'CRAVITY 크래비티 ''Love or Die'' MV', '2026-08-05T07:50:49.289014');
@@ -14538,7 +14506,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (173
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17376, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V] 더 브릿지 (The Bridge) - 그때 (영화 ''사채소년'' Special Track. 6)', '2026-08-05T07:50:49.055371');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17377, 'UCUuyrV8JDv5UAMW2StsL-NA', '[MV] Happy Pledis [LOVE LETTER] PLEDIS BOYS VERSION!', '2026-08-05T07:50:49.252931');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17378, 'UC88nGROvozD_D3FWojbNErA', '[Crayon Pop] 크레용팝 꾸리스마스(Lonely Christmas) M/V', '2026-08-05T07:50:48.994594');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17379, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BEAST - ''GOOD LUCK'' (BTS: Music Video_Pt.2)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17381, 'UCGdZ_-svzY_hPLYVSKvMFvw', '[Dance Practice] 윤두준 (YOON DU JUN) - `Lonely Night` 안무 연습 영상', '2026-08-05T07:50:49.098826');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17383, 'UCritGVo7pLJLUS8wEu32vow', '(여자)아이들((G)I-DLE) - 5th Mini Album "I love" Audio Snippet', '2026-08-05T07:50:49.576443');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17384, 'UCHMMStnbsv13tXigCkW_sBQ', 'AOA - 사뿐사뿐(Like a Cat) Music Video', '2026-08-05T07:50:49.108374');
@@ -14590,7 +14557,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (174
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17445, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 채수빈(Chae SooBin), 조유리(JO YURI) - Yellow Circle', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17446, 'UCoQIdt0bWPv3-_xuybJvTjQ', '[M/V] SEVEN SINS | 드리핀(DRIPPIN)', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17449, 'UCritGVo7pLJLUS8wEu32vow', '(여자)아이들((G)I-DLE) - 1st mini album "I am" Audio snippet', '2026-08-05T07:50:49.576443');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17450, 'UC3lz95UPhKJW1aS3_za6SuQ', '장현승(JANG HYUNSEUNG) - ''차가운 너의 손을 따스히 감싸주고 싶어'' Live Clip', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17451, 'UCj-dtq6jHfj4_fufifPzMEQ', 'ONEWE(원위) ''숨바꼭질 (Hide & Seek)'' LIVE CLIP | 2026 ONEWE 5th Live Concert ''O! NEW E!volution Ⅴ''', '2026-08-05T07:50:49.468310');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17452, 'UCwW6D9G9hegNPKYrQ0zivvQ', '적재 ''Runaway'' Official Audio | JUKJAE ''Runaway''', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17454, 'UCoQIdt0bWPv3-_xuybJvTjQ', 'NELL "청춘연가 (Green Nocturne)" Official MV', '2026-08-05T07:50:49.548375');
@@ -14676,7 +14642,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (175
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17552, 'UCVTVQqzVjSoj52d4OGIhlSw', 'A-JAX(에이젝스) - 2MYX(투마이엑스) Music Video', '2026-08-05T07:50:49.254998');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17553, 'UCnSNrN9e2UlPhLVHS60akuA', 'WONHO 원호 ''LOSING YOU'' Lyric Video (Korean ver.)', '2026-08-05T07:50:49.503004');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17555, 'UCSy5l865pfrmUCdpOyMqLpQ', 'HENRY - But, I love you + Happy Remix  (Live 2019 Year End Performance)', '2026-08-05T07:50:49.235964');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17556, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BEAST - Shadow (그림자) (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17557, 'UCzw-C7fNfs018R1FzIKnlaA', 'D-LITE (from BIGBANG) - ''そばにいてよ'' M/V', '2026-08-05T07:50:49.666256');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17559, 'UC3SyT4_WLHzN7JmHQwKQZww', '[IU] ''시간의 바깥 (above the time)'' Live Clip', '2026-08-05T07:50:48.947530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17560, 'UCoe-0EVDJnjlSoPK8ygcGwQ', '[MV] 걷고 싶다 (Live ver.) - 김종국', '2026-08-05T07:50:49.551179');
@@ -14962,7 +14927,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (179
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17906, 'UCO6E0ddL7e1iC_2DC7Po42w', 'THE BOYZ JACOB ''Coffee'' Live Clip', '2026-08-05T07:50:49.168153');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17907, 'UCoQIdt0bWPv3-_xuybJvTjQ', '[MV]INFINITE H Special Girl(feat. Bumkey)', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17908, 'UCaO6TYtlC8U5ttz62hTrZgg', 'DAY6 "Time of Our Life(한 페이지가 될 수 있게)" M/V', '2026-08-05T07:50:49.329788');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17909, 'UC3lz95UPhKJW1aS3_za6SuQ', 'HYUNA(현아) - ''잘나가서 그래(Feat. 정일훈 Of BTOB)'' (Roll Deep) (BTS: Music Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17910, 'UCSy5l865pfrmUCdpOyMqLpQ', 'HENRY - Hands Up (Live Performance)', '2026-08-05T07:50:49.235964');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17911, 'UCtF9Njo6rLI8U2ZrJ_cFzHQ', '수정(SuJeong) Focus | 러블리즈(Lovelyz) ''Obliviate'' Stage Cam | ''Unforgettable'' Comeback Showcase', '2026-08-05T07:50:49.589486');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17912, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 우주소녀 쪼꼬미(CHOCOME) - 슈퍼 그럼요(Super Yuppers!)', '2026-08-05T07:50:49.289014');
@@ -15019,7 +14983,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (179
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17977, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '픽보이 (Peakboy) - Kelly [Music Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17978, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - hatemyself (Official Video)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17979, 'UCrDkAvwZum-UTjHmzDI2iIw', 'PSY (ft. HYUNA) - 오빤 딱 내 스타일 M/V', '2026-08-05T07:50:49.567035');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17980, 'UC3lz95UPhKJW1aS3_za6SuQ', 'Yoseop Yang (양요섭) - BTS: Music Video', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17981, 'UCAdBcGoINKGqFybrRljEsAA', 'MVP(엠브이피) ''선택해(Take It)'' MV Choreography Ver.', '2026-08-05T07:50:49.016844');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17983, 'UCGLXVdGDgXoUgDZnxCNPRog', '강다니엘 (KANGDANIEL)-Losing Myself Concert Live Clip (@2024 KANGDANIEL CONCERT [ACT])', '2026-08-05T07:50:49.083452');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17984, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 Jay Park ''Welcome'' [Official Music Video]', '2026-08-05T07:50:49.141352');
@@ -15108,7 +15071,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (180
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18092, 'UCzw-C7fNfs018R1FzIKnlaA', 'BIGBANG - ''LOSER'' M/V SOLO CLIP : G-DRAGON & SEUNGRI', '2026-08-05T07:50:49.666256');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18093, 'UCyPwRgc3gQGqhk6RoGS50Ug', '내가 이거 세운다면 연습 끝 | ‘The Rizzness’ Dance Practice | TAEMIN 태민', '2026-08-05T07:50:49.649399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18094, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V]레인보우(Rainbow) - TO ME(내게로..)', '2026-08-05T07:50:49.055371');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18095, 'UC3lz95UPhKJW1aS3_za6SuQ', 'BTOB(비투비)  -  2016 Born To Beat Time ~Encore~ SPOT', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18097, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V] 김민울 - 아직은 놓지 못하는가 봐 (드라마 ''단죄'' OST Trace. 06)', '2026-08-05T07:50:49.055371');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18098, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '원써겐 (1sagain), 수안 (Swan) - 아무도 될 수 없다는 게 [Music Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18100, 'UC5OwlwvsVmf_lXHguB6OYFw', 'KARD - Pivot (Inst.) (Official Audio)', '2026-08-05T07:50:48.964302');
