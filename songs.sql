@@ -1,25 +1,20 @@
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (2, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Ice On My Teeth'' Official MV', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) ''WORK'' Choreography Talk | After Party', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''BAD'' Visualizer', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''BAD (Ofenbach Ver.)'' Lyric Video', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''BAD'' Choreography Demo (SAN Ver.)', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''BAD (James Carter Ver.)'' Lyric Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''BAD (Steve Aoki Ver.)'' Lyric Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''BAD (LEEZ Ver.)'' Lyric Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''BAD (Ollounder Ver.)'' Lyric Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', '[FIX OFF] Desire Project : ORIGIN ''NOVA (Feat. 개코, Royal 44)'' Lyric Video | ATEEZ(에이티즈) 민기', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''On The Road'' Live Clip (@Spotify Live Version)', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Adrenaline (NO1 Ver.)'' Live Performance Video', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Adrenaline'' Choreography Demo (SAN Ver.)', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Adrenaline'' Official MV', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (19, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Adrenaline (NO1 Ver.)'' Visualizer', '2026-08-04T01:29:46.818287');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Adrenaline'' Official MV', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - 2025 MBC 가요대제전 Performance Practice', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Blind'' Performance Practice (@2025 뮤직뱅크 글로벌 페스티벌 IN JAPAN)', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (23, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - 2025 SBS 가요대전 Performance Practice', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (24, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - AAA 2025 Performance Practice', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (25, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''In Your Fantasy (Yaeji Ver.)'' Lyric Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Lemon Drop (TOPPINGS Drift Ver.)'' Lyric Video', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (27, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Lemon Drop'' Dance Practice', '2026-08-04T01:29:46.818287');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (27, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''Lemon Drop'' Official MV', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (28, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - 2024 KBS 뮤직뱅크 글로벌 페스티벌 in JAPAN Performance Practice', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (29, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) ''Ice On My Teeth (English Ver.)'' Lyric Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (30, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - MMA2024 Performance Practice', '2026-08-04T01:29:46.818287');
@@ -28,8 +23,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (35,
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (36, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) ''WORK Pt.2 - ATEEZ X Don Diablo'' Lyric Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (37, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) ''WORK Pt.4 - ATEEZ X G-Eazy'' Lyric Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (38, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''WORK'' Official MV', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (41, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - 2023 SBS 가요대전 ''미친 폼 (Crazy Form)'' Performance Practice', '2026-08-04T01:29:46.818287');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (42, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''미친 폼 (Crazy Form)'' Dance Practice', '2026-08-04T01:29:46.818287');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (41, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''미친 폼 (Crazy Form)'' Official MV', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (44, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', '[Special Clip] ATEEZ(에이티즈) 산 ''Imagine Dragons - Warriors'' Performance Video', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (45, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''BOUNCY (K-HOT CHILLI PEPPERS)'' Dance Practice', '2026-08-04T01:29:46.818287');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ''HALAZIA'' Dance Practice', '2026-08-04T01:29:46.818287');
@@ -8024,7 +8018,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (100
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10007, 'UCRm-0JVuUFh5HV7NGG7qXlQ', '[MV] CRAVITY _ Gas Pedal', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10008, 'UCKfFMnulgxbHyDPedK4V1cQ', '[MV] Neulbo _Save me (feat. Samuel Seo(서사무엘) & BLNK)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10010, 'UCmW1Pq56lA-k-GWpX1z8WPg', '[MV] WOO TAE WOON(우태운),IONE(아이원) _ Vaccine(백신) (Feat. YOON BOMI(윤보미)(Apink))', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10011, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', '[MV] KIM JONG KOOK(김종국) X ATEEZ(에이티즈) _ Be My Lover(바다 보러 갈래?)', '2026-08-04T01:49:23.205854');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10011, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'Kim Jong Kook(김종국) X ATEEZ(에이티즈) - ‘바다 보러 갈래?’ Official MV', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10012, 'UC1Q-yGvMXZlOApifEXLskdQ', '[MV] Fly To The Sky(플라이 투 더 스카이) _ 남자답게', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10013, 'UC1Q-yGvMXZlOApifEXLskdQ', '[MV] Fly To The Sky(플라이 투 더 스카이) _ 다시 돌아온 너에게', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10014, 'UC1Q-yGvMXZlOApifEXLskdQ', '[MV] Fly To The Sky(플라이 투 더 스카이) _ 구속', '2026-08-04T01:49:23.205854');
@@ -9502,7 +9496,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (116
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11659, 'UCPtC0MXSW40Qq7RkhsCXjUQ', 'xikers(싸이커스) ''INDUSTRY BABY'' Dance Practice', '2026-08-04T01:49:41.400423');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11661, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ‘멋(The Real) (흥 : 興 Ver.)’ Official MV', '2026-08-04T01:49:41.400423');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11662, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) - ‘야간비행 (Turbulence)’ Official MV', '2026-08-04T01:49:41.400423');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11663, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'Kim Jong Kook(김종국) X ATEEZ(에이티즈) - ‘바다 보러 갈래?’ Official MV', '2026-08-04T01:49:41.400423');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11664, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', '[EDEN_STARDUST2] vol.07 이든(EDEN), ATEEZ(에이티즈), 마독스(Maddox), Eden-ary - ''Call Me Anytime'' Official MV', '2026-08-04T01:49:41.400423');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11665, 'UCKfFMnulgxbHyDPedK4V1cQ', '[EDEN_STARDUST2] vol.01 이든(EDEN), 서사무엘(Samuel Seo) - ''SOON'' (Lyric Video)', '2026-08-04T01:49:41.400423');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11666, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Babylon(베이빌론) - ''너의 온기가 되어줄게'' (Feat. 예리 of Red Velvet) (Lyric Video)', '2026-08-04T01:49:41.400423');
@@ -9547,7 +9540,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (117
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11718, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', 'Hearts2Hearts 하츠투하츠 - RUDE! [Meet On Stage] | KBS WORLD TV 260227', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11720, 'UCHU0lDQyK9y17-HoROj9gWw', 'DAILY:DIRECTION 데일리:디렉션 - ROOMBADOOMBA [Meet On Stage] | KBS WORLD TV 260227', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11721, 'UC-Fnix71vRP64WXeo0ikd0Q', 'IVE アイヴ 아이브 - BANG BANG [Meet On Stage] | KBS WORLD TV 260213', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11722, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ 에이티즈 - Adrenaline [Meet On Stage] | KBS WORLD TV 260213', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11723, 'UCaHwGJXFb28TekZMf7iFg5Q', 'KiiiKiii キキ 키키 - 404 (New Era) [Meet On Stage] | KBS WORLD TV 260213', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11724, 'UC8C6QOPDVYwmuaSBZksefdg', 'TWS 투어스 - Nice to see you again (Korean Ver.) [Meet On Stage] | KBS WORLD TV 260213', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11725, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ - NASA & Adrenaline [Meet On Stage] | KBS WORLD TV 260206', '2026-08-04T01:51:17.935218');
@@ -9582,7 +9574,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (117
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11764, 'UCfbYNlxgLuKJXQZEhkMmaCQ', '[🌎ENG Lyrics] izna (이즈나) - BEEP | KBS WORLD TV 250627', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11767, 'UCvEEeBssb4XxIfWWIB8IjMw', '[🌎ENG Lyrics] KISS OF LIFE (키스오브라이프) - Lips Hips Kiss | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11769, 'UCJsfO4nKS3_c24zLbF8rT0A', '[🌎ENG Lyrics] ITZY (있지) - Girls Will Be Girls | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11770, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', '[🌎ENG Lyrics] ATEEZ (에이티즈) - Lemon Drop | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11773, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', '[🌎ENG Lyrics] Hearts2Hearts (하츠투하츠) - STYLE | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11774, 'UCmq9jjpHA69PwAwlA0DwOsg', '[🌎ENG Lyrics] KickFlip (킥플립) - FREEZE | KBS WORLD TV 250613', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11776, 'UCvEEeBssb4XxIfWWIB8IjMw', '[🌎ENG Lyrics] KISS OF LIFE (키스 오브 라이프) - Lips Hips Kiss | KBS WORLD TV 250613', '2026-08-04T01:51:17.935218');
@@ -9696,7 +9687,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (119
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12000, 'UCCRb6nYKaT8tzLA8CwDdUtw', 'NAYEON(TWICE) - ABCD [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12005, 'UCsVpgRB8YHLWA0ZrkhtHvTA', 'SUNMI (선미) - Balloon in Love [Lyrics] | KBS WORLD TV 240614', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12007, 'UC8C6QOPDVYwmuaSBZksefdg', 'TWS (투어스) - hey! hey! [Lyrics] | KBS WORLD TV 240607', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12010, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ (에이티즈) - WORK [Lyrics] | KBS WORLD TV 240607', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12011, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제베원) - Feel the POP [Lyrics] | KBS WORLD TV 240531', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12012, 'UC-o9yrZxu5Ru-DVGhnmeTug', 'NEXZ (넥스지) - Ride the Vibe [Lyrics] | KBS WORLD TV 240531', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12013, 'UCK5fO9Q2gitao0M5yQvPnvw', 'Jay Park (박재범) - Taxi Blurr (Ft. Natty) - [Lyrics] | KBS WORLD TV 240531', '2026-08-04T01:51:17.935218');
