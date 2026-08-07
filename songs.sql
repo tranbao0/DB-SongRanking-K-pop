@@ -3952,7 +3952,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (539
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5391, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'Debut’s Plan : NewKids 「편지가 된 일기」 MV', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5392, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'NewKids 「DWN」 Lyric Video', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5393, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'NewKids 「New A.G.K.」 Lyric Video', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5396, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ‘REDRED'' Live Performance @ 2026 Weverse Con Festival', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5397, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ‘FaSHioN’ + ‘REDRED’ + ‘What You Want’ Live Performance @ KYUNG HEE UNIV.', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5398, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ‘YOUNGCREATORCREW’ Live Performance @ KOREA UNIV.', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5399, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ‘What You Want’ + ‘GO!’ Live Performance @ DANKOOK UNIV.', '2026-08-04T01:40:31.175821');
@@ -3963,15 +3962,9 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (540
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5405, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ‘GO!’, ‘FaSHioN'' Live Performance @ 2026 NBA All-Star Celebrity Game Halftime', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5406, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''Deja Vu'' Dance Practice | 원곡 : TOMORROW X TOGETHER (투모로우바이투게더)', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5407, 'UCZMYvSPulDSUdx7bdtTFdrg', 'MUSIC EXPO dance practice', '2026-08-04T01:40:31.175821');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5408, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''FaSHioN'' Live Performance @ RELEASE PARTY', '2026-08-04T01:40:31.175821');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5409, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''What You Want'' Live Performance @ RELEASE PARTY', '2026-08-04T01:40:31.175821');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5410, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''GO!'' Live Performance @ RELEASE PARTY', '2026-08-04T01:40:31.175821');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5412, 'UCZMYvSPulDSUdx7bdtTFdrg', '‘GO!’ Official MV Commentary', '2026-08-04T01:40:31.175821');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5413, 'UCZMYvSPulDSUdx7bdtTFdrg', '‘Lullaby’ Official MV Commentary', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5414, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''FaSHioN'' Official MV', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5417, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''What You Want'' Official MV', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5419, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''GO!'' Official MV', '2026-08-04T01:40:31.175821');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5423, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''What You Want'' Conceptual Performance Film Rehearsal', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5424, 'UC_V_FDh1B4-LS_813MjS2tA', 'LATENCY (레이턴시) ''LATENCY''  MV', '2026-08-04T01:40:33.712510');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5425, 'UC_V_FDh1B4-LS_813MjS2tA', 'LATENCY (레이턴시) "사랑이었는데" LIVE CLIP', '2026-08-04T01:40:33.712510');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5426, 'UCHU0lDQyK9y17-HoROj9gWw', 'DAILY:DIRECTION ''DOWN WITH IT'' MV', '2026-08-04T01:40:35.858691');
@@ -8409,10 +8402,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (114
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11453, 'UCs-QBT4qkj_YiQw1ZntDO3g', 'LE SSERAFIM (르세라핌) ''BOOMPALA (Champions Remix)'' Official Visualizer', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11454, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''Blue Lips'' Official MV', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11455, 'UCs-QBT4qkj_YiQw1ZntDO3g', 'LE SSERAFIM (르세라핌) ''BOOMPALA (Karaoke ver.)'' Official Visualizer', '2026-08-04T01:49:37.193421');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11465, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''ACAI'' Conceptual Performance Film', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11467, 'UCs-QBT4qkj_YiQw1ZntDO3g', 'LE SSERAFIM (르세라핌) ''CELEBRATION (Sara Landry Remix)'' Official Visualizer', '2026-08-04T01:49:37.193421');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11468, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''TNT'' Conceptual Performance Film', '2026-08-04T01:49:37.193421');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11474, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''REDRED'' Conceptual Performance Film', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11477, 'UC8C6QOPDVYwmuaSBZksefdg', 'TWS (투어스) ''다시 만난 오늘'' Performance Film', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11478, 'UCEpFoWeCMCo5z3EvWaz6hQQ', 'ILLIT (아일릿) ''NOT ME’ Official MV', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11479, 'UC0gpUnoyhu44aS3-NxYs7rg', '도겸X승관 (SEVENTEEN) ''Blue'' Official MV (Cinema Ver.)', '2026-08-04T01:49:37.193421');
@@ -8422,9 +8412,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (114
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11494, 'UCROoY31pgrU66oSzkYdWWmw', '에스쿱스X민규 (SEVENTEEN) ''5, 4, 3 (Pretty woman) (feat. Lay Bankz)'' Official MV', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11495, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''Lullaby'' Official MV', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11496, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''JoyRide'' Official MV', '2026-08-04T01:49:37.193421');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11497, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''FaSHioN'' Conceptual Performance Film', '2026-08-04T01:49:37.193421');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11501, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''What You Want'' Conceptual Performance Film', '2026-08-04T01:49:37.193421');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11502, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ''GO!'' Conceptual Performance Film', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11505, 'UCs-QBT4qkj_YiQw1ZntDO3g', 'LE SSERAFIM (르세라핌) ''Kawaii (Prod. Gen Hoshino)'' OFFICIAL MV', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11509, 'UCs-QBT4qkj_YiQw1ZntDO3g', 'LE SSERAFIM (르세라핌) ''DIFFERENT (English ver.)'' Official Visualizer', '2026-08-04T01:49:37.193421');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11510, 'UC0gpUnoyhu44aS3-NxYs7rg', 'SEVENTEEN (세븐틴) ''Bad Influence (Prod. by Pharrell Williams)'' Official MV', '2026-08-04T01:49:37.193421');
@@ -8543,7 +8530,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (116
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11682, 'UCJsfO4nKS3_c24zLbF8rT0A', 'ITZY イッジ 있지 - Motto [Meet On Stage] | KBS WORLD TV 260522', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11683, 'UCcSs_ahfAdcXif9ytpARdfQ', 'NMIXX エンミックス 엔믹스 - Heavy Serenade [Meet On Stage] | KBS WORLD TV 260522', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11695, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR エイティートゥーメジャー 에이티투메이저 - Sign [Meet On Stage] | KBS WORLD TV 260501', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11698, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS コルティス 코르티스 - REDRED [Meet On Stage] | KBS WORLD TV 260424', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11701, 'UCiM8arBZ-GyuBFG3wy6fEgw', 'HWASA ファサ 화사 - So Cute [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11702, 'UCyDd_CdcEtQk-jbmrBhBl5w', 'IRENE アイリーン 아이린 - Biggest Fan [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11703, 'UCiYn3zssew9EZwtXvSeqv-g', 'AMPERS&ONE アンパサンドワン 앰퍼샌드원 - GOD [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
