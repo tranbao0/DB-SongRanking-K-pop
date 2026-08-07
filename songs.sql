@@ -1149,7 +1149,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (185
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1855, 'UC0uC68EqMObiXzSmKok9m8Q', 'NC.A Encore Concert [우리의 두 번째 계절 : Present] CLIP #3 ''비투비(BTOB) - MOVIE''', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1856, 'UC0uC68EqMObiXzSmKok9m8Q', 'NC.A Encore Concert [우리의 두 번째 계절 : Present] CLIP #2 ''앤씨아(NC.A) - 후후후''', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1857, 'UC0uC68EqMObiXzSmKok9m8Q', 'NC.A Encore Concert [우리의 두 번째 계절 : Present] CLIP #1 ''앤씨아(NC.A) - 더더더''', '2026-08-04T01:32:52.960399');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1858, 'UC0uC68EqMObiXzSmKok9m8Q', '[앤씨아/NC.A] 앤씨아 Encore Concert [우리의 두 번째 계절 : Present] ''앤씨아는 왜 힙합의 민족인가!''(feat.콘서트 하이라이트)', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1859, 'UC0uC68EqMObiXzSmKok9m8Q', '[앤씨아/NC.A]서은광(비투비),앤씨아 _  노래방에서 MV', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1860, 'UC0uC68EqMObiXzSmKok9m8Q', '[앤씨아/NC.A/슈가볼/Sugarbowl] 읽어주세요(Love me) _ Official MV', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1861, 'UC0uC68EqMObiXzSmKok9m8Q', '봄에 오면 괴롭힐 거예요 M/V', '2026-08-04T01:32:52.960399');
@@ -1158,8 +1157,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (186
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1864, 'UC0uC68EqMObiXzSmKok9m8Q', '#앤씨아 (NC.A) - #통금시간 MV (비투비 육성재, 헤일로 디노 출연)', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1865, 'UC0uC68EqMObiXzSmKok9m8Q', '앤씨아(NC.A)_ 난 좀 달라(I''m different) Official Music Video', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1866, 'UC0uC68EqMObiXzSmKok9m8Q', 'NC.A(앤씨아)_OH MY GOD(오마이갓) Official Music Video', '2026-08-04T01:32:52.960399');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1867, 'UC0uC68EqMObiXzSmKok9m8Q', 'NC.A(앤씨아)_교생쌤(My student teacher) Official Music Video.(Drama ver.)', '2026-08-04T01:32:52.960399');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1868, 'UC0uC68EqMObiXzSmKok9m8Q', 'NC.A(앤씨아)_교생쌤(My student teacher)Lip full ver.Official Music Video.', '2026-08-04T01:32:52.960399');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1867, 'UC0uC68EqMObiXzSmKok9m8Q', 'NC.A(앤씨아)_교생쌤(My student teacher)Lip full ver.Official Music Video.', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1869, 'UCdpXFrmAdWZeZPLDhM7Wn-Q', 'M.Pire (엠파이어)- 너랑 친구 못해(Can''t be friend with you) M/V', '2026-08-04T01:32:53.827309');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1870, 'UC8vm0EzlH9mRHwnTLILpQjQ', 'N.Flying (엔플라잉) ‘환절기 (換節期)’ MV', '2026-08-04T01:32:58.450837');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1871, 'UC8vm0EzlH9mRHwnTLILpQjQ', 'N.Flying (엔플라잉) - LOG LIVE CLIP @2025 N.Flying LIVE ''&CON4 ENCORE : Let''s Roll &4EVER''', '2026-08-04T01:32:58.450837');
@@ -9950,7 +9948,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (139
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13946, 'UCmW1Pq56lA-k-GWpX1z8WPg', 'MARIO ''MAYDAY'' (feat.김창렬) MV', '2026-08-05T07:50:49.497702');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13947, 'UCnSNrN9e2UlPhLVHS60akuA', 'WONHO 원호 ''OPEN MIND'' Lyric Video (English ver.)', '2026-08-05T07:50:49.503004');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13948, 'UC5OwlwvsVmf_lXHguB6OYFw', '[Lyric Video] KARD - Medication', '2026-08-05T07:50:48.964302');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13949, 'UC0uC68EqMObiXzSmKok9m8Q', '[앤씨아/NC.A] ‘앤씨아(NC.A) - 밤바람(awesome breeze)’ M/V (NC.A ver.) Making', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13950, 'UCzIrJF-paJrXpvdYpS5LnTw', 'NIEL(니엘) X JUSTHIS(저스디스)_잘 지내? (What''s good?) M/V', '2026-08-05T07:50:49.659669');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13951, 'UCop_-8RXaAEpatMq7scX_Gg', '''그 섬 (Forbidden Island)'' Dance Practice Video | 하성운', '2026-08-05T07:50:49.552681');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13953, 'UCT86dWwZWeJWGQCDzbipU-A', 'LEE HI - ''IT''S OVER'' SBS KpopStar2 Comeback Stage', '2026-08-05T07:50:49.238742');
@@ -10270,7 +10267,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (144
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14415, 'UCgB7A457ULlgm5c3948vr-w', '서은광 (SEO EUNKWANG) - ''찐이야 / 영탁'' (Choreography Video)', '2026-08-05T07:50:49.421368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14416, 'UCaO6TYtlC8U5ttz62hTrZgg', 'RAIN (비) - Bad Man (나쁜 남자) (Official Music Video)', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14417, 'UCepFAcPmJZz46lJN5gdv1Cg', '가인 너만은 모르길 M/V Full ver.', '2026-08-05T07:50:49.397305');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14418, 'UC0uC68EqMObiXzSmKok9m8Q', '[앤씨아/NC.A] ‘앤씨아(NC.A) - 밤바람(awesome breeze)’ M/V (DRAMA ver.) Making', '2026-08-04T01:32:52.960399');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14420, 'UCgB7A457ULlgm5c3948vr-w', '육성재 (YOOK SUNGJAE) - ''할많하않 (With 정일훈)'' Lyric Video (ENG)', '2026-08-05T07:50:49.421368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14421, 'UCGOdbVAc5qJ1BV3YoRZaeeA', '길구봉구 (GB9) - 막 좋아(feat.니화) (JUST I LIKE YOU‬) Music Video', '2026-08-05T07:50:49.089984');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14422, 'UCnOTemIK0FqCe2FHbr9mWFw', '[CLC X 성동 도시재생] 손(SORN) & 은빈(EUNBIN) - ''I Need U'' (Choreography Video)', '2026-08-05T07:50:49.500814');
