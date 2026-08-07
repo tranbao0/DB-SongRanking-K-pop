@@ -2786,20 +2786,11 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (367
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3678, 'UC8Icvoedxf-HwIKm6o2Gzlg', '은휘 (HWI) - ATM (Audio)', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3679, 'UC8Icvoedxf-HwIKm6o2Gzlg', '은휘 (HWI) - Not A Lover (Audio)', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3680, 'UC8Icvoedxf-HwIKm6o2Gzlg', '은휘 (HWI) - THAT''S ME (Audio)', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3681, 'UC8Icvoedxf-HwIKm6o2Gzlg', '은휘 (HWI) - THAT''S ME  l  FULL AUDIO TRACK', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3682, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''CALL ME BACK'' Performance Edition', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3683, 'UC8Icvoedxf-HwIKm6o2Gzlg', '[To THX, From TNX] 최태훈 (TAE HUN) - Perfect Danger | Choreography Video', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3684, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''FUEGO'' Stage Cam @ 2025 동의대학교 효민대동제', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3685, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''겨울 다시 봄'' Live Clip | TNX 3rd Anniversary 🎂', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3686, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''벌써'' Choreography Video', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3687, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''나로 바꾸자(Switch to me)'' Tribute stage @ AliExpress 2024 Weverse Con Festival', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3689, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX 멤버들은 서로에 대해 얼마나 맞출 수 있을 것인가⁉ I  📹 ‘FUEGO'' MV Secret Mission', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3692, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ‘Kick It 4 Now'' Performance Clip at The 3rd Mini Album [BOYHOOD] SHOWCASE', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3693, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''I Need U'' Performance Clip at TNX COMEBACK SHOWCASE [LOVE NEVER DIES]', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3694, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''Love or Die'' Performance Clip at TNX COMEBACK SHOWCASE [LOVE NEVER DIES]', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3695, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX  - ‘작은 노래(Your Favorite Melody)’ Dance Practice', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3696, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''작은 노래 (Your Favorite Melody)'' Performance Clip at TNX DEBUT SHOWCASE [WAY UP]', '2026-08-04T01:34:45.540839');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3697, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'TNX - ''비켜 (MOVE)'' Performance Clip at TNX DEBUT SHOWCASE [WAY UP]', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3698, 'UC8Icvoedxf-HwIKm6o2Gzlg', '너의 뒤에서 (Behind You) Dance Practice (LOUD ver.)', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3699, 'UC8Icvoedxf-HwIKm6o2Gzlg', '움직여 (MOVE) Dance Practice (LOUD ver.)', '2026-08-04T01:34:45.540839');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3700, 'UC8Icvoedxf-HwIKm6o2Gzlg', '어쩌다 마주친 그대 Dance Practice (LOUD ver.)', '2026-08-04T01:34:45.540839');
@@ -8700,7 +8691,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (120
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12046, 'UCOCmok56Fc0yODLljdcOS9Q', 'VVUP (비비업) - Locked On [Lyrics] | KBS WORLD TV 240412', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12048, 'UC0gpUnoyhu44aS3-NxYs7rg', 'SEVENTEEN (세븐틴) - Super [Lyrics] | KBS WORLD TV 230428', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12049, 'UCRm-0JVuUFh5HV7NGG7qXlQ', 'CRAVITY (크래비티) - C''est La Vie [Lyrics] | KBS WORLD TV 240412', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12054, 'UC8Icvoedxf-HwIKm6o2Gzlg', 'THE NEW SIX (더뉴식스) - FUEGO [Lyrics] | KBS WORLD TV 240405', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12064, 'UCXhj2pPWvONXmvgHX5wllCA', 'Stray Kids (스트레이키즈) - LALALALA (樂) [Lyrics] | KBS WORLD TV 231110', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12065, 'UCritGVo7pLJLUS8wEu32vow', '(여자)아이들((G)I-DLE) - ''나는 아픈 건 딱 질색이니까(Fate)'' LIVE CLIP', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12066, 'UCCRb6nYKaT8tzLA8CwDdUtw', 'TWICE (트와이스) - I GOT YOU [Lyrics] | KBS WORLD TV 240301', '2026-08-04T01:51:17.935218');
