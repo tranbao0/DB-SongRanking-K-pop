@@ -5482,10 +5482,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (774
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7745, 'UCZFglJIUsaCPRE_3yzr8zzg', '[Visualizer] 볼빨간사춘기 BOL4 ''Find You''', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7746, 'UCZFglJIUsaCPRE_3yzr8zzg', '볼빨간사춘기 BOL4 - 나만, 봄, 우주를 줄게, 사랑할 수밖에 | LIVE CLIP Full Version', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7747, 'UCZFglJIUsaCPRE_3yzr8zzg', '볼빨간사춘기 BOL4 ''우주를 줄게'' Live Clip', '2026-08-04T01:45:16.161285');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7748, 'UCZFglJIUsaCPRE_3yzr8zzg', '볼빨간사춘기 BOL4 ''나만, 봄'' Live Clip', '2026-08-04T01:45:16.161285');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7748, 'UCZFglJIUsaCPRE_3yzr8zzg', '[MV] 볼빨간사춘기(BOL4) - 나만, 봄 Official M/V', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7749, 'UCZFglJIUsaCPRE_3yzr8zzg', '볼빨간사춘기 BOL4 ''사랑할 수밖에'' Live Clip', '2026-08-04T01:45:16.161285');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7750, 'UCZFglJIUsaCPRE_3yzr8zzg', '볼빨간사춘기(BOL4) - ‘우주를 줄게’ Live Clip (@ 2024 BOL4 Concert ''Bloom'')', '2026-08-04T01:45:16.161285');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7751, 'UCZFglJIUsaCPRE_3yzr8zzg', '볼빨간사춘기(BOL4) - ‘사랑할 수밖에’ Live Clip (@ 2024 BOL4 Concert ''Bloom'')', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7752, 'UCZFglJIUsaCPRE_3yzr8zzg', '볼빨간사춘기(BOL4) - ''스노우볼'' Live Clip (@ 2024 BOL4 Concert ''Bloom'')', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7753, 'UCZFglJIUsaCPRE_3yzr8zzg', '[Live Clip] 볼빨간사춘기(BOL4) - ''여름날 (feat. 하현상)''', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7754, 'UCZFglJIUsaCPRE_3yzr8zzg', '볼빨간사춘기(BOL4) - ''FRIEND THE END'' Concert Live Clip (@ 2023 BOL4 Concert ''사랑.zip'')', '2026-08-04T01:45:16.161285');
@@ -5502,7 +5500,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (776
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7766, 'UCZFglJIUsaCPRE_3yzr8zzg', '[MV] 赤頬思春期(BOL4) - 私の思春期へ', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7767, 'UCZFglJIUsaCPRE_3yzr8zzg', '赤頬思春期(BOL4) - 好きだと言って [Official Audio]', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7768, 'UCZFglJIUsaCPRE_3yzr8zzg', '[MV] 볼빨간사춘기(BOL4) - 별 보러 갈래? Official M/V', '2026-08-04T01:45:16.161285');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7769, 'UCZFglJIUsaCPRE_3yzr8zzg', '[MV] 볼빨간사춘기(BOL4) - 나만, 봄 Official M/V', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7773, 'UCs8mykFbrWX0BiyYKyX718Q', 'SoRi (소리) × Folded Dragons - "I Am Not Alone" Official Performance Music Video', '2026-08-04T01:45:17.423254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7774, 'UCs8mykFbrWX0BiyYKyX718Q', 'SoRi (소리) × Folded Dragons - "I Am Not Alone" dance practice @1Million Dance Studio', '2026-08-04T01:45:17.423254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7775, 'UCs8mykFbrWX0BiyYKyX718Q', 'SoRi(소리) - 터치 ''Touch (Feat. BASICK)'' Official MV', '2026-08-04T01:45:17.423254');
