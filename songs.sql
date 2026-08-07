@@ -8179,7 +8179,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (105
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10509, 'UCO6E0ddL7e1iC_2DC7Po42w', '[MV] THE BOYZ(더보이즈) _ Bloom Bloom', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10511, 'UCnOTemIK0FqCe2FHbr9mWFw', '[MV] Seung Hee(승희), Ye Eun(예은) (CLC) _ Really Bad Guy(오빠 나빠요) (국민 여러분! OST Part.3)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10512, 'UCmW1Pq56lA-k-GWpX1z8WPg', '[MV] Apink(에이핑크) _ Everybody Ready?', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10514, 'UCritGVo7pLJLUS8wEu32vow', 'Winners of (G)I-DLE((여자)아이들) ''Senorita(세뇨리따)'' Choreography Cover Contest', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10515, 'UCKfFMnulgxbHyDPedK4V1cQ', '[MV] GREE(그리) _ Ding Dong Ditch(벨튀) (Feat. Samuel Seo(서사무엘), GA EUN(가은))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10516, 'UC8HNshpReWjQv1WpwzhPHjA', 'Winners of SF9(에스에프나인) ''Enough(예뻐지지 마)'' Choreography Cover Contest', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10517, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] Ku One Chan(구원찬) _ Dear you(너에게) (feat. Chang Sukhoon(장석훈)) (prod. glowingdog)', '2026-08-04T01:49:23.205854');
@@ -8309,7 +8308,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (106
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10645, 'UCs29NQY8SdvtjhxYxvy3Grg', '[MV] SOYOU(소유) _ All Night(까만밤) (PROD. GroovyRoom, OREO)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10646, 'UCtF9Njo6rLI8U2ZrJ_cFzHQ', 'Winners of Lovelyz(러블리즈) ''Wag-zak(여름 한 조각)'' Choreography Cover Contest', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10647, 'UCj-dtq6jHfj4_fufifPzMEQ', 'ONEUS(원어스), ONEWE(원위) ''LAST SONG'' MV', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10648, 'UCritGVo7pLJLUS8wEu32vow', 'Winners of (G)I-DLE((여자)아이들) ''HANN (Alone)(한(一))'' Choreography Cover Contest', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10649, 'UCD472MQkXYn_fE8r8O3Xt_w', '[MV] S.I.S _ SAY YES(응)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10650, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Lee Yoon Jin(이윤진) _ GOODBYE (Joy(주기쁨) Ver.) (devilish charm(마성의 기쁨) OST Part.1)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10651, 'UCVaIiqzfKQsi7Qw4-X8TmmA', '[MV] WJSN(우주소녀) _ Save Me, Save You(부탁해)', '2026-08-04T01:49:23.205854');
@@ -8363,7 +8361,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (107
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10704, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] WOO JIN YOUNG(우진영), KIM HYUN SOO(김현수) _ Falling in love(설레고 난리)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10705, 'UCc6FSirj-a_iG-o_p9SgWKw', '[MV] CODE KUNST(코드 쿤스트) _ rain bird(비네) (Feat. Tablo & Colde)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10706, 'UCwgtORdDtUKhpjE1VBv6XfA', '[MV] DOYOUNG(도영) (NCT) _ Hard for me (RICHMAN(리치맨) OST Part.5)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10708, 'UCritGVo7pLJLUS8wEu32vow', 'Winners of (G)I-DLE((여자)아이들) ''LATATA'' Choreography Cover Contest', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10709, 'UCO6E0ddL7e1iC_2DC7Po42w', 'Winners of THE BOYZ(더보이즈) ''Giddy Up'' Choreography Cover Contest', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10710, 'UCHMMStnbsv13tXigCkW_sBQ', '[MV] AOA _ Bingle Bangle(빙글뱅글)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10711, 'UCRvGVXlK9h9vLWpbVOzm_4Q', '[MV] PRISTIN V(프리스틴 V) _ Get It(네 멋대로)', '2026-08-04T01:49:23.205854');
