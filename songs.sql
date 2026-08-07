@@ -9865,7 +9865,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (138
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13834, 'UCwW6D9G9hegNPKYrQ0zivvQ', '적재 ''그대'' Official Audio | JUKJAE ''YOU''', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13835, 'UCaO6TYtlC8U5ttz62hTrZgg', 'ITZY “None of My Business” M/V @ITZY  ​', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13837, 'UCaO6TYtlC8U5ttz62hTrZgg', 'DAY6 "All Alone(혼자야)" M/V', '2026-08-05T07:50:49.329788');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13838, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL - HWA (Official Audio)', '2026-08-05T07:50:49.591524');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13838, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL +H₩A+ Official Video', '2026-08-05T07:50:49.591524');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13839, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'NCT 127 ''Dreamer'' (Official Audio) | Sticker - The 3rd Album', '2026-08-05T07:50:49.481227');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13840, 'UCritGVo7pLJLUS8wEu32vow', '우기 (YUQI) ''M.O.'' Official Visualizer', '2026-08-05T07:50:49.576443');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13841, 'UCTamE9g1cVy7hz4Q1bE56cQ', '전효성(JunHyoSeong) - 굿나잇키스(Good-night Kiss) New choreography', '2026-08-05T07:50:49.244250');
@@ -10358,7 +10358,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (145
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14547, 'UCBlc_bHXd4h_iIzjnPTREpw', 'CROSS GENE 「나하고 놀자」 Dance Version', '2026-08-05T07:50:49.020417');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14548, 'UCdk_-wGLorR0-81Nxj0w_VA', '김준수(XIA) ‘Homage’ Live Clip', '2026-08-05T07:50:49.375930');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14550, 'UCxPnE6w_xDKKABa5PqvPRoQ', '[Official Audio] 먼데이 키즈 - 사랑했던 널 지우는 일', '2026-08-05T07:50:49.638153');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14551, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL +H₩A+ The Late Late Show with James Corden Performance', '2026-08-05T07:50:49.591524');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14552, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NiziU(니쥬) 「YOAKE」 M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14553, 'UCYDmx2Sfpnaxg488yBpZIGg', '[몬채널][C] SN X JH - Side To Side (Choreography)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14555, 'UCyPwRgc3gQGqhk6RoGS50Ug', 'SHINee 샤이니 ''Don''t Call Me'' The Performance Stage', '2026-08-05T07:50:49.649399');
@@ -11184,7 +11183,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (157
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15743, 'UCgB7A457ULlgm5c3948vr-w', '이민혁 (HUTA) - ''그대가 모르게'' (Official Audio)', '2026-08-05T07:50:49.421368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15746, 'UCOJplhB0wGQWv9OuRmMT-4g', '[MV] 이달의 소녀/ ViVi, 최리, 이브 (LOONA/ViVi, Choerry, Yves) "The Carol 2.0 (Official Lyric Video)"', '2026-08-05T07:50:49.172480');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15747, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 세상이 우릴 갈라도 - Wheesung [2010.07.01]', '2026-08-05T07:50:49.229552');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15748, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL +H₩A+ Official Video', '2026-08-05T07:50:49.591524');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15749, 'UCa9FjC0Z0tMTLO1UAkPK5Wg', '선예(SUNYE) "Genuine" Dance Practice', '2026-08-05T07:50:49.303530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15750, 'UCYDmx2Sfpnaxg488yBpZIGg', 'IVE 아이브 ''Off The Record'' MV', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15752, 'UCILjsW6iPv90_mLgBSEm3Uw', '니콜(Nicole) - MAMA Music Video', '2026-08-05T07:50:49.124252');
