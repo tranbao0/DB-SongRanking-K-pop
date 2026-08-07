@@ -5949,8 +5949,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (807
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8071, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Mine (Official Audio)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8072, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Jokes On Me (Official Video)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8073, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Starving (Lyric Visual) ft. Teezo Touchdown', '2026-08-04T01:45:54.035420');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8074, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Paper (Lyric Video)', '2026-08-04T01:45:54.035420');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8075, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'Audrey - Paper (Official Audio)', '2026-08-04T01:45:54.035420');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8074, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'Audrey - Paper (Official Audio)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8076, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Pajamas (Official Audio)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8077, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Doggie Pound (Official Audio)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8078, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Nothing Feels The Same (Official Audio)', '2026-08-04T01:45:54.035420');
@@ -5964,9 +5963,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (808
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8086, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Jitterbug (Official Audio)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8087, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Suckin Up (Official Music Video)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8088, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'Audrey Nuna - Pleasures (from the Tiger’s Apprentice) [Official Visualizer]', '2026-08-04T01:45:54.035420');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8089, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - locket (Live Performance) | Vevo', '2026-08-04T01:45:54.035420');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8089, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Locket (Official Video)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8090, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Cellulite (Official Music Video)', '2026-08-04T01:45:54.035420');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8091, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Locket (Official Video)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8092, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - IdgaF (Official Visualizer)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8093, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA x Deb Never - Multigrain (Official Audio)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8094, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA, Deb Never - sardines (Official Audio)', '2026-08-04T01:45:54.035420');
