@@ -3336,7 +3336,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (432
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4323, 'UC69BwS3bTHSVsv8mrg0muqw', '[마마무+] ‘GGBB’ Dance Practice Video', '2026-08-04T01:36:46.710263');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4324, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''In Bloom'' MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4325, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''Customize'' Dance Practice (Fix ver.)', '2026-08-04T01:36:57.566076');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4326, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '2026 ZEROBASEONE WORLD TOUR [𝗛𝗘𝗥𝗘&𝗡𝗢𝗪] ENCORE ''LOVEPOCALYPSE'' Dance Practice (Fix ver.)', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4327, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ‘LOVEPOCALYPSE’ MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4328, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ‘ROSES’ MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4329, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ‘Running to Future’ MV', '2026-08-04T01:36:57.566076');
@@ -3346,13 +3345,11 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (433
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4333, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''NOW OR NEVER'' MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4334, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ‘I Know U Know’ LIVE CLIP', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4335, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE - Lovesick Game | Live From Vevo Studios', '2026-08-04T01:36:57.566076');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4336, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE - ICONIK | Live From Vevo Studios', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4337, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''ICONIK'' MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4339, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''SLAM DUNK'' MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4341, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '2025 ZEROBASEONE FAN-CON [BLUE MANSION] ''Checkmate (Prod. Czaer)'' Dance Practice (Fix ver.)', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4342, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ‘Devil Game’ Dance Practice (Fix ver.)', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4343, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''BLUE'' MV', '2026-08-04T01:36:57.566076');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4344, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''NOW OR NEVER'' MV BONUS CUT', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4346, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''Doctor! Doctor!'' MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4349, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) HAO ‘Always’ Dance Practice (LIVE ver.)', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4350, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) JI WOONG & GUN WOOK 2024 SBS 가요대전 ''Shoot Out'' Dance Practice (Moving ver.)', '2026-08-04T01:36:57.566076');
@@ -3370,18 +3367,13 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (436
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4365, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''ゆらゆら -運命の花-'' MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4367, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] 불후의 명곡 | ZEROBASEONE - ‘The Way U Are'' 동방신기 (TVXQ!) Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4368, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] 2023 Music Bank | ZEROBASEONE - ‘으르렁 + 상남자'' Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4369, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] CCMA 2023 | ZEROBASEONE - ''New Kidz on the Block’ Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4370, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] 2023 SBS 가요대전 | ZEROBASEONE - ''Couple'' Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4371, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] 2023 SBS 가요대전 | ZEROBASEONE - ‘CRUSH (가시)’ Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4372, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] 2023 AAA | ZEROBASEONE - ‘Intro'' + ‘In Bloom'' + ''CRUSH (가시)’ Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4373, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] MMA 2023 | ZEROBASEONE - ‘CRUSH (가시)’ Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4374, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] MMA 2023 | ZEROBASEONE - ‘In Bloom’ Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4375, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] 2023 MAMA AWARDS | ‘In Bloom + Take My Hand + CRUSH (가시) Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4376, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '[ZB1_more] 2023 MAMA AWARDS | ZHANG HAO - ‘난 빛나 (String ver.)’ Performance Practice 🎬. more', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4377, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''MELTING POINT'' MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4379, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''CRUSH (가시)'' MV', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4381, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''New Kidz on the Block'' Dance Practice (Fix ver.)', '2026-08-04T01:36:57.566076');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4384, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''In Bloom'' MV Commentary', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4386, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''Say My Name'' Dance Practice', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4387, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제로베이스원) ''난 빛나 (Here I Am)'' Dance Practice', '2026-08-04T01:36:57.566076');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4388, 'UChhKBlh_wvspTh5n4mL0b5g', 'BOYNEXTAGEㅣ''ADIOS!’ Stage CAM @ ‘KNOCK ON Vol.2’ IN SEOUL - BOYNEXTDOOR (보이넥스트도어)', '2026-08-04T01:37:09.586418');
@@ -9091,7 +9083,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (118
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11841, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', '[ENG Lyrics] Hearts2Hearts (하츠투하츠) - The Chase | KBS WORLD TV 250314', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11842, 'UCEpFoWeCMCo5z3EvWaz6hQQ', '[ENG Lyrics] ILLIT (아일릿) - Almond Chocolate (Korean Ver.) | KBS WORLD TV 250314', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11845, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', '[🌈Color Coded Lyric] Hearts2Hearts (하츠투하츠) - The Chase | KBS WORLD TV', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11846, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제베원) - BLUE [Lyrics] KBS WORLD TV 250307', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11847, 'UCQZy15R31id90AlisaiOg2Q', 'MADEIN (메이딘) - LOVE, AFRAID [Lyrics] KBS WORLD TV 250307', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11848, 'UCaHwGJXFb28TekZMf7iFg5Q', 'KiiiKiii (키키) - I DO ME [Lyrics] KBS WORLD TV 250307', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11849, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', 'Hearts2Hearts (하츠투하츠) - The Chase [Lyrics] KBS WORLD TV 250307', '2026-08-04T01:51:17.935218');
@@ -9130,7 +9121,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (119
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11936, 'UCl6QWaTNqfu6mUSj2Rpcl2w', 'MIMIIROSE (미미로즈) - The Flowers Swayed [Lyrics] | KBS WORLD TV 240920', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11938, 'UCcSs_ahfAdcXif9ytpARdfQ', 'NMIXX (엔믹스) - See that? [Lyrics] | KBS WORLD TV 240913', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11941, 'UCtKtCiaWRz-d3EZn2xd1mdA', 'RESCENE (리센느) - LOVE ATTACK [Lyrics] | KBS WORLD TV 240906', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11942, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제베원) - GOOD SO BAD [Lyrics] | KBS WORLD TV 240906', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11946, 'UCs-QBT4qkj_YiQw1ZntDO3g', 'LE SSERAFIM (르세라핌) - 1-800-hot-n-fun [Lyrics] | KBS WORLD TV 240830', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11948, 'UCspnElmzSLPhrZJDG9v7JWw', 'UNIS (유니스) - Curious [Lyrics] | KBS WORLD TV 240830', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11955, 'UCrDkAvwZum-UTjHmzDI2iIw', 'The world-class star Psy for the final stage😎 [Boss in the Mirror : 265-4] | KBS WORLD TV 240803', '2026-08-04T01:51:17.935218');
@@ -9151,7 +9141,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (119
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11999, 'UC8whlOg70m2Yr3qSMjUhh0g', 'Kep1er (케플러) - Shooting Star [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12000, 'UCCRb6nYKaT8tzLA8CwDdUtw', 'NAYEON(TWICE) - ABCD [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12005, 'UCsVpgRB8YHLWA0ZrkhtHvTA', 'SUNMI (선미) - Balloon in Love [Lyrics] | KBS WORLD TV 240614', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12011, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제베원) - Feel the POP [Lyrics] | KBS WORLD TV 240531', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12013, 'UCK5fO9Q2gitao0M5yQvPnvw', 'Jay Park (박재범) - Taxi Blurr (Ft. Natty) - [Lyrics] | KBS WORLD TV 240531', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12015, 'UCNJofNT5w33_mycys970x8g', 'HYOLYN - See Sea [2024 Korea on Stage - New Generation] | KBS WORLD TV 240530', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12016, 'UCNJofNT5w33_mycys970x8g', 'HYOLYN - One Night Only [2024 Korea on Stage - New Generation] | KBS WORLD TV 240530', '2026-08-04T01:51:17.935218');
@@ -9168,7 +9157,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (120
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12033, 'UCEpFoWeCMCo5z3EvWaz6hQQ', 'ILLIT (아일릿) - Lucky Girl Syndrome [Lyrics] | KBS WORLD TV 240426', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12035, 'UCNeLbWtlJzTsavMC70zY0dQ', 'WOOAH (우아) - BLUSH [Lyrics] | KBS WORLD TV 240426', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12037, 'UCift-vAgTZ78TjyrHBhkGhQ', 'RIIZE (라이즈) - Impossible [Lyrics] | KBS WORLD TV 240426', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12038, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', 'ZEROBASEONE (제베원) - SWEAT [Lyrics] | KBS WORLD TV 240426', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12039, 'UC8GmeiLd5xjh2j5VmdePWQw', 'BIBI (비비) - Bam Yang Gang [Lyrics] | KBS WORLD TV 240216', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12040, 'UCift-vAgTZ78TjyrHBhkGhQ', 'RIIZE (라이즈) - Love 119 [Lyrics] | KBS WORLDTV 240105', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12041, 'UCKunGiPbDRvEq8GhnQTkh5g', 'Wendy (웬디) - Wish You Hell [Lyrics] | KBS WORLD TV 240322', '2026-08-04T01:51:17.935218');
