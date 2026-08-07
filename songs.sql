@@ -4001,7 +4001,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (530
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5301, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) “GOT7 - A” Dance Practice Video', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5302, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) "특이점 (Crush)" Dance Practice Video', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5303, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) 2025 MBC 가요대제전 Dance Practice “Mama Said(뭐가 되려고?) + 처음 불러보는 노래”', '2026-08-04T01:40:05.901767');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5304, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) 2025 KBS 뮤직뱅크 글로벌 페스티벌 in JAPAN Dance Practice “처음 불러보는 노래”', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5305, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) 2025 ASIA ARTIST AWARDS Dance Practice “Intro+처음 불러보는 노래”', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5306, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) 2025 MAMA AWARDS Dance Practice “Dance battle+처음 불러보는 노래+상남자”', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5307, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) KGMA 2025 Dance Practice "Stray Kids - MANIAC"', '2026-08-04T01:40:05.901767');
@@ -4018,8 +4017,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (532
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5323, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) "Stray Kids - CASE 143" Dance Practice Video', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5324, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) "응그래 Remix" Dance Practice Video', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5325, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) "Knock Knock" Dance Practice Video', '2026-08-04T01:40:05.901767');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5326, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) "Stray Kids - 락(樂) (LALALALA)" Dance Practice Video', '2026-08-04T01:40:05.901767');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5327, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) "Mama Said (뭐가 되려고?)" Dance Practice Video', '2026-08-04T01:40:05.901767');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5326, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - LALALALA [Lyrics] KBS WORLD TV 250207', '2026-08-04T01:40:05.901767');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5327, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - Mama Said [Lyrics] KBS WORLD TV 250207', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5329, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip(킥플립) "응 그래 (Umm Great)" Dance Practice Video', '2026-08-04T01:40:05.901767');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5330, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', 'Hearts2Hearts 하츠투하츠 ''The Chase'' Lyric Video', '2026-08-04T01:40:11.204524');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5331, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', 'Hearts2Hearts 하츠투하츠 ''Lemon Tang'' Dance Practice', '2026-08-04T01:40:11.204524');
@@ -8709,16 +8708,13 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (116
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11683, 'UCcSs_ahfAdcXif9ytpARdfQ', 'NMIXX エンミックス 엔믹스 - Heavy Serenade [Meet On Stage] | KBS WORLD TV 260522', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11695, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR エイティートゥーメジャー 에이티투메이저 - Sign [Meet On Stage] | KBS WORLD TV 260501', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11698, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS コルティス 코르티스 - REDRED [Meet On Stage] | KBS WORLD TV 260424', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11700, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip キックフリップ 킥플립 - Eye-Poppin'' [Meet On Stage] | KBS WORLD TV 260417', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11701, 'UCiM8arBZ-GyuBFG3wy6fEgw', 'HWASA ファサ 화사 - So Cute [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11702, 'UCyDd_CdcEtQk-jbmrBhBl5w', 'IRENE アイリーン 아이린 - Biggest Fan [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11703, 'UCiYn3zssew9EZwtXvSeqv-g', 'AMPERS&ONE アンパサンドワン 앰퍼샌드원 - GOD [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11705, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - 눈에 거슬리고 싶어 (Eye-Poppin'') [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11708, 'UC8vm0EzlH9mRHwnTLILpQjQ', 'N.Flying エヌフライング 엔플라잉 - Flashback [Meet On Stage] | KBS WORLD TV 260403', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11709, 'UCJsfO4nKS3_c24zLbF8rT0A', 'YUNA ユナ 유나 (ITZY) - Ice Cream [Meet On Stage] | KBS WORLD TV 260327', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11710, 'UC4t_pYSKIhLWFgutdzIK66Q', 'KANGMIN 강민(VERIVERY) - Free Falling [Meet On Stage] | KBS WORLD TV 260327', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11711, 'UC-6L6QIx3M6O_ROf7CP-pJg', 'H1-KEY 하이키 - To. My First Love [Meet On Stage] | KBS WORLD TV 260327', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11714, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - Twenty [Meet On Stage] | KBS WORLD TV 260313', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11718, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', 'Hearts2Hearts 하츠투하츠 - RUDE! [Meet On Stage] | KBS WORLD TV 260227', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11720, 'UCHU0lDQyK9y17-HoROj9gWw', 'DAILY:DIRECTION 데일리:디렉션 - ROOMBADOOMBA [Meet On Stage] | KBS WORLD TV 260227', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11723, 'UCaHwGJXFb28TekZMf7iFg5Q', 'KiiiKiii キキ 키키 - 404 (New Era) [Meet On Stage] | KBS WORLD TV 260213', '2026-08-04T01:51:17.935218');
@@ -8746,7 +8742,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (117
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11764, 'UCfbYNlxgLuKJXQZEhkMmaCQ', '[🌎ENG Lyrics] izna (이즈나) - BEEP | KBS WORLD TV 250627', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11769, 'UCJsfO4nKS3_c24zLbF8rT0A', '[🌎ENG Lyrics] ITZY (있지) - Girls Will Be Girls | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11773, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', '[🌎ENG Lyrics] Hearts2Hearts (하츠투하츠) - STYLE | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11774, 'UCmq9jjpHA69PwAwlA0DwOsg', '[🌎ENG Lyrics] KickFlip (킥플립) - FREEZE | KBS WORLD TV 250613', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11780, 'UCTmx5ntaaBTrzThDw_exaMg', '[🌎ENG Lyrics] X:IN (엑신) - Attention Seeker | KBS WORLD TV 250530', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11782, 'UCyDd_CdcEtQk-jbmrBhBl5w', '[🌎ENG Lyrics] IRENE & SEULGI (아이린 & 슬기) - TILT | KBS WORLD TV 250530', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11783, 'UCift-vAgTZ78TjyrHBhkGhQ', '[🌎ENG Lyrics] RIIZE (라이즈) - Fly Up | KBS WORLD TV 250530', '2026-08-04T01:51:17.935218');
@@ -8777,12 +8772,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (118
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11847, 'UCQZy15R31id90AlisaiOg2Q', 'MADEIN (메이딘) - LOVE, AFRAID [Lyrics] KBS WORLD TV 250307', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11848, 'UCaHwGJXFb28TekZMf7iFg5Q', 'KiiiKiii (키키) - I DO ME [Lyrics] KBS WORLD TV 250307', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11849, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', 'Hearts2Hearts (하츠투하츠) - The Chase [Lyrics] KBS WORLD TV 250307', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11850, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - Knock Knock [Lyrics] KBS WORLD TV 250228', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11854, 'UCiYn3zssew9EZwtXvSeqv-g', 'ONE PACT (원팩트) - 100! [Lyrics] KBS WORLD TV 250221', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11855, 'UCtKtCiaWRz-d3EZn2xd1mdA', 'RESCENE (리센느) - Glow Up [Lyrics] KBS WORLD TV 250221', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11860, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - Mama Said [Lyrics] KBS WORLD TV 250214', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11864, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - LALALALA [Lyrics] KBS WORLD TV 250207', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11867, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - Umm Great [Lyrics] KBS WORLD TV 250124', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11872, 'UCRDd3x33kfF0IW6g2MRUkRw', 'GFRIEND (여자친구) - Season of Memories [Lyrics] KBS WORLD TV 250110', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11873, 'UCQNQTozPwML5TEM4Tebj--g', 'XLOV (엑스러브) - I''mma Be [Lyrics] KBS WORLD TV 250110', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11874, 'UC0gpUnoyhu44aS3-NxYs7rg', 'BSS (SEVENTEEN) 부석순 (세븐틴) - CBZ [Prime Time] [Lyrics] KBS WORLD TV 250110', '2026-08-04T01:51:17.935218');
