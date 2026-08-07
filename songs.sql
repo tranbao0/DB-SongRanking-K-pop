@@ -2760,7 +2760,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (347
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3474, 'UCWxCyZibDIWIrGIgP25mbfw', 'BOBBY - “hercules! (Feat. JUSTHIS)” MV', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3475, 'UCWxCyZibDIWIrGIgP25mbfw', 'BOBBY - "f" MV', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3476, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - "PANORAMA" MV', '2026-08-04T01:34:22.221110');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3477, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - "PANORAMA" MV Drama Ver', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3478, 'UCWxCyZibDIWIrGIgP25mbfw', 'JAY 김진환 - "BLUE MOON" MV', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3479, 'UCWxCyZibDIWIrGIgP25mbfw', 'JAY 김진환 - "자석"(Feat.문수진) LIVE CLIP', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3480, 'UCWxCyZibDIWIrGIgP25mbfw', 'JAY 김진환 - "Paradise" Performance', '2026-08-04T01:34:22.221110');
@@ -2794,10 +2793,9 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (351
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3517, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - ''벌떼 (B-DAY)'' M/V', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3518, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - ''BLING BLING'' M/V', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3521, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - #WYD M/V Japanese Short Ver. (from Single「DUMB & DUMBER」)', '2026-08-04T01:34:22.221110');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3522, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - DUMB & DUMBER M/V Japanese Short Ver. (from Single 「DUMB & DUMBER」 )', '2026-08-04T01:34:22.221110');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3522, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - DUMB&DUMBER M/V (Japanese Short Ver.)', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3523, 'UCWxCyZibDIWIrGIgP25mbfw', 'BOBBY - ''꽐라(HOLUP!)'' M/V', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3524, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - ''오늘 모해(#WYD)’ M/V', '2026-08-04T01:34:22.221110');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3525, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - DUMB&DUMBER M/V (Japanese Short Ver.)', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3526, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - WHAT''S WRONG? M/V (Japanese Short Ver.)', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3527, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - 왜 또(WHAT''S WRONG?) M/V', '2026-08-04T01:34:22.221110');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3528, 'UCWxCyZibDIWIrGIgP25mbfw', 'iKON - 덤앤더머(DUMB&DUMBER) M/V', '2026-08-04T01:34:22.221110');
