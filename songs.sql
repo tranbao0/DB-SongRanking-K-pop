@@ -4467,16 +4467,12 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (629
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6299, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ‘Bewitched’ Lyric Video', '2026-08-04T01:42:43.039817');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6300, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ‘Bewitched (Eng Ver.)’ M/V', '2026-08-04T01:42:43.039817');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6301, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ‘Moonlight’ M/V', '2026-08-04T01:42:43.039817');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6304, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ‘중독 (Addicted)’ Performance MV', '2026-08-04T01:42:43.039817');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6305, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ‘중독 (Addicted)’ M/V V-log', '2026-08-04T01:42:43.039817');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6306, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ‘중독 (Addicted)’ M/V', '2026-08-04T01:42:43.039817');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6304, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ‘중독 (Addicted)’ M/V', '2026-08-04T01:42:43.039817');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6307, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ''Still with me'' Special M/V', '2026-08-04T01:42:43.039817');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6308, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ''The Moon'' Lyric Video', '2026-08-04T01:42:43.039817');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6310, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ''Let Me Know'' M/V', '2026-08-04T01:42:43.039817');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6311, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ''Let Me Know'' MV 리액션', '2026-08-04T01:42:43.039817');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6313, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ''INTRO + WINGS'' Dance Practice', '2026-08-04T01:42:43.039817');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6315, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ''Wings'' M/V', '2026-08-04T01:42:43.039817');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6316, 'UCZU6KD96JWS89jQLuu7FhPQ', 'PIXY(픽시) - ''WINGS'' MV 리액션', '2026-08-04T01:42:43.039817');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6318, 'UCktNjyMDqmJr7Eo1Tt5O00g', 'PRISMA - Breakout [Official Video]', '2026-08-04T01:42:43.905651');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6320, 'UCArLZtok93cO5R9RI4_Y5Jw', 'ENHYPEN (엔하이픈) ‘Blessed-Cursed’ Dance Practice', '2026-08-04T01:42:53.954071');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6321, 'UCArLZtok93cO5R9RI4_Y5Jw', 'ENHYPEN (엔하이픈) X TAYO - ''BILLY POCO'' Official MV', '2026-08-04T01:42:53.954071');
