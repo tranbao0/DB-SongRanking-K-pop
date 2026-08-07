@@ -5156,7 +5156,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (658
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6585, 'UCZvCP6sWj75MwpUP4LVtpNw', '[몬채널][C] JOOHONEY - 305 (Choreography)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6587, 'UCZvCP6sWj75MwpUP4LVtpNw', 'SHOWNU X HYUNGWON 셔누X형원 ''Love Me A Little'' Dance Practice (Moving ver.)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6589, 'UCZvCP6sWj75MwpUP4LVtpNw', 'JOOHONEY 주헌 ''FREEDOM'' Dance Practice (Fix ver.)', '2026-08-04T01:43:19.057387');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6591, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X 몬스타엑스 ''Beautiful Liar'' Dance Practice (Liar ver.)', '2026-08-04T01:43:19.057387');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6591, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] MONSTA X(몬스타엑스) _ Beautiful Liar', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6594, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] MONSTA X(몬스타엑스) _ LOVE', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6596, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - The Dreaming (Audio)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6597, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - Blow Your Mind (Audio)', '2026-08-04T01:43:19.057387');
@@ -5167,9 +5167,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (660
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6602, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - Whispers in the Dark (Audio)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6603, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - Tied to Your Body (Audio)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6604, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - You Problem (Audio)', '2026-08-04T01:43:19.057387');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6605, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X 몬스타엑스 ''You Problem'' MV', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6607, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X 몬스타엑스 ''Ride with U'' (lyrics subtitle)', '2026-08-04T01:43:19.057387');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6608, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - One Day (Live Performance)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6609, 'UCZvCP6sWj75MwpUP4LVtpNw', 'Monsta X - HAPPY WITHOUT ME (Audio)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6610, 'UCZvCP6sWj75MwpUP4LVtpNw', 'Monsta X - SHE''S THE ONE (Audio)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6611, 'UCZvCP6sWj75MwpUP4LVtpNw', 'Monsta X - MISBEHAVE (Audio)', '2026-08-04T01:43:19.057387');
@@ -5178,8 +5176,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (661
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6615, 'UCZvCP6sWj75MwpUP4LVtpNw', 'Monsta X - Breathe For You (Audio)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6616, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - 「Alligator-Japanese ver.-」Music Video', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6617, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - 「Shoot Out (Japanese ver.)」 Music video', '2026-08-04T01:43:19.057387');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6618, 'UCZvCP6sWj75MwpUP4LVtpNw', '[I.M][Dance Practice] 몬스타엑스 (MONSTA X) - ''DRAMARAMA'' Vertical Video', '2026-08-04T01:43:19.057387');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6625, 'UCZvCP6sWj75MwpUP4LVtpNw', '[Dance Practice] 몬스타엑스 (MONSTA X) - DRAMARAMA', '2026-08-04T01:43:19.057387');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6618, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] MONSTA X(몬스타엑스) _ DRAMARAMA(드라마라마)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6626, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - 「Beautiful (Japanese ver.) 」 Music Video (Full ver.)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6627, 'UCZvCP6sWj75MwpUP4LVtpNw', 'MONSTA X - 「HERO (Japanese ver.) 」 Music Video (Full ver.)', '2026-08-04T01:43:19.057387');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6628, 'UCYfKKwfzcfxRmHhy5YNkzaA', '[MV] 김나영(KimNaYoung) - I Want You (2025 Band Ver.)', '2026-08-04T01:43:21.962032');
@@ -7507,7 +7504,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (972
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9722, 'UC5OwlwvsVmf_lXHguB6OYFw', '[MV] lunCHbox(런치박스) _ Bella Noche(스르륵 겨울) (FEAT. SOMIN(소민) OF KARD)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9723, 'UC8HEl74jL3bLLwfDP1OALxw', '[MV] Jinyoung(진영(GOT7)) _ Cotton Candy', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9724, 'UCVaIiqzfKQsi7Qw4-X8TmmA', '[MV] YOO YEONJUNG(유연정(WJSN)) _ Secret Love', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9725, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] MONSTA X(몬스타엑스) _ Beautiful Liar', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9726, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] TAE JIN A(태진아) _ I have to live today, too(오늘도 살아야하니까)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9727, 'UCpUi7Q2h31gH7Kyliw_iu6A', '[MV] Min Kyung Hoon(민경훈) _ 오늘만 울자', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9728, 'UCpUi7Q2h31gH7Kyliw_iu6A', '[MV] Min Kyung Hoon(민경훈) _ 슬픈 바보 Pt. 02', '2026-08-04T01:49:23.205854');
@@ -8563,7 +8559,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (108
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10886, 'UCgB7A457ULlgm5c3948vr-w', '[MV] BTOB(비투비) _ Way Back Home(집으로 가는 길)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10887, 'UCK5fO9Q2gitao0M5yQvPnvw', '[MV] Swings(스윙스) _ Clock Out (Feat. Jay Park, Crush)(퇴근 (Feat. 박재범, Crush))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10889, 'UCO6E0ddL7e1iC_2DC7Po42w', 'THE BOYZ(더보이즈) Dance Performance (CAN’T STOP THE FEELING! 외 1곡)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10890, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] MONSTA X(몬스타엑스) _ DRAMARAMA(드라마라마)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10891, 'UCFjKZImEGGPqOz7P9UZ0IlQ', 'Paul Kim(폴킴)_''Game'' Lyric Video', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10892, 'UC0gpUnoyhu44aS3-NxYs7rg', '[MV] SEVENTEEN(세븐틴) _ CLAP(박수)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10893, 'UCQYDAmQ609uiogV9Bt5gRvQ', '[MV] JEON SOYEON(전소연) _ Jelly', '2026-08-04T01:49:23.205854');
@@ -8834,8 +8829,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (111
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11187, 'UCzd-QY2q6hFyNb_bn9vtWQw', '[MV] Chae Kyoung(채경), Chae Won(채원) (APRIL) _ Clock(시계) Music Theme', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11188, 'UCiYn3zssew9EZwtXvSeqv-g', '[슬릭(SLEEQ)] One and Only Live at MINISPOT LIVE 160514', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11189, 'UC-qYkzKFdekoEniRu_FS3zg', '[MV] OH MY GIRL(오마이걸) _ WINDY DAY', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11190, 'UCZvCP6sWj75MwpUP4LVtpNw', '[Mirrored] MONSTA X(몬스타엑스) _ 걸어(All in) Choreography(거울모드 안무영상)_1theK Dance Cover Contest', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11191, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] 몬스타엑스(MONSTA X) _ All in(걸어)', '2026-08-04T01:49:23.205854');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11190, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] 몬스타엑스(MONSTA X) _ All in(걸어)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11192, 'UCHMMStnbsv13tXigCkW_sBQ', '[MV] AOA(에이오에이) _ Good Luck(굿럭)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11193, 'UCzEOuYgVya3B0AVM5Q8KbLQ', 'LYRICINEMA(리릭시네마): 곽진언(KWAK JIN EON) _ 나랑 갈래(Go with me) [SUB]', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11194, 'UC-qYkzKFdekoEniRu_FS3zg', '[MV] OH MY GIRL(오마이걸) _ LIAR LIAR (ver.2)', '2026-08-04T01:49:23.205854');
