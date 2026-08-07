@@ -9599,7 +9599,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (127
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12796, 'UCwW6D9G9hegNPKYrQ0zivvQ', '권진아 ''흘러가자'' Live Clip | Kwon Jin Ah ''Just like this''', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12797, 'UCFipx49muiJ8-d2YsnLlNVw', '[#YESUNG Focus] 슈퍼주니어-K.R.Y. ''푸르게 빛나던 우리의 계절'' @SUPER JUNIOR-K.R.Y. THE STAGE', '2026-08-05T07:50:49.066773');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12798, 'UClcbcYLmTpDeuK1EFeqh5uA', 'The Rose (더로즈) – Cosmo | Official Audio', '2026-08-05T07:50:49.491451');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12799, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - DONE THINKING (Official Audio)(feat. Gen Neo & LXX)', '2026-08-05T07:50:49.042135');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12799, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - Done Thinking (Visualizer)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12801, 'UCepFAcPmJZz46lJN5gdv1Cg', '[MV] 브라운 아이드 걸스 Brown Eyed Girls - 원더우먼 Wonder Woman', '2026-08-05T07:50:49.397305');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12802, 'UCDBLl8TPgGzAzUGaqbpwAZA', 'B1A4(비원에이포) ''가위바위보(Rock Paper Scissors)'' Official MV', '2026-08-05T07:50:49.045924');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12803, 'UCfLAn71HQuv5vVte_85v5AQ', 'GROUP SHINHWA - ''열병 Crazy'' Official Music Video', '2026-08-05T07:50:49.405231');
@@ -11308,7 +11308,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (149
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14969, 'UCKTD_Rh7yAD5x9Snt4ZSJsw', '[MV] 체리필터 - 내게로 와 | Cherryfilter - Come to me', '2026-08-05T07:50:49.148997');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14970, 'UC2EeIV6pzZDIAgp8hV_MGew', '골든차일드(Golden Child) "LET ME + Genie" Dance Practice', '2026-08-05T07:50:48.942730');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14971, 'UCgdj5bL5_Il2tqsQ7J4k6zw', '온앤오프 (ONF) - Dam Dam Di Ram │ Dance Practice', '2026-08-05T07:50:49.439780');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14972, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - Done Thinking (Visualizer)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14973, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NiziU(니쥬) "LOVE LINE (운명선)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14975, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 일년이면 - Wheesung [2005.09.22]', '2026-08-05T07:50:49.229552');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14976, 'UCepFAcPmJZz46lJN5gdv1Cg', '[Dance Practice] 브라운 아이드 걸스 Brown Eyed Girls - Sixth Sense, Abracadabra, 원더우먼 Wonder Woman｜안무영상', '2026-08-05T07:50:49.397305');
@@ -11360,7 +11359,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (150
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15037, 'UCoQIdt0bWPv3-_xuybJvTjQ', '[M/V] 골든차일드(Golden Child) - 창밖으로 우리가 흘러 (DaeYeol Solo)', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15038, 'UCgdj5bL5_Il2tqsQ7J4k6zw', '(MV)온앤오프 (ONF)_누워서 세계 속으로 (Trip Advisor) with FUSE', '2026-08-05T07:50:49.439780');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15039, 'UCHGJwrjlY6rmZJInxRmiztA', '강다니엘(KANGDANIEL) - 깨워 (Who U Are) M/V', '2026-08-05T07:50:49.104709');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15040, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - Curiosity (Mandarin Ver.) [Traditional Chinese] (Official Video)', '2026-08-05T07:50:49.042135');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15040, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - Curiosity (Mandarin Ver.) [Simplified Chinese] (Official Video)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15042, 'UCYDmx2Sfpnaxg488yBpZIGg', 'MONSTA X 몬스타엑스 ''FIND YOU'' MV', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15044, 'UCXhj2pPWvONXmvgHX5wllCA', 'Stray Kids 『Fairytale』 Vertical Music Video', '2026-08-05T07:50:49.272598');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15046, 'UCVwEjskMa1m7ewjy0FGEHWQ', 'NATURE(네이처) POP COVER PROJECT #4 "Rhythm Nation" M/V', '2026-08-05T07:50:49.259327');
@@ -11374,7 +11373,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (150
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15061, 'UCdIhn-CHdSKAd7bFZ3UgE6Q', 'MBLAQ(엠블랙) - 모나리자(MONA LISA) M/V', '2026-08-05T07:50:49.369068');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15063, 'UCYDmx2Sfpnaxg488yBpZIGg', 'BOYFRIEND보이프렌드_내 여자 손대지마Choreography Practice ver.(안무영상)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15064, 'UCoCvj_VhZPOtttlJK7RCh2A', '권은비(KWON EUN BI) ''Glitch'' Dance Performance With Bellygom', '2026-08-05T07:50:49.539984');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15067, 'UCD-aVzvsQsFizfMSuUSN9cA', 'How The "Ride"  Got Ready... (Ready For The Ride MV BTS)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15069, 'UCYDmx2Sfpnaxg488yBpZIGg', 'CRAVITY 크래비티 ''Lemonade Fever'' MV', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15070, 'UCHGJwrjlY6rmZJInxRmiztA', '강다니엘(KANGDANIEL) - Waves (Feat. SIMON DOMINIC, JAMIE) M/V', '2026-08-05T07:50:49.104709');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15071, 'UC3SyT4_WLHzN7JmHQwKQZww', '[IU] ''겨울잠 (Winter Sleep)'' Live Clip', '2026-08-05T07:50:48.947530');
@@ -13331,7 +13329,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (178
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17858, 'UCBlc_bHXd4h_iIzjnPTREpw', 'CROSS GENE   ''Helicopter'' Lyric Video', '2026-08-05T07:50:49.020417');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17862, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL - Paradise (Official Audio)', '2026-08-05T07:50:49.591524');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17863, 'UC-CVBl3-ryi3GtZBXtc2_IA', '정용화 (JUNG YONG HWA) – 너의 도시 (Your City) LIVE CLIP @2024 JUNG YONG HWA LIVE ‘YOUR CITY’ IN SEOUL', '2026-08-05T07:50:48.901646');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17864, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - Curiosity (Mandarin Ver.) [Simplified Chinese] (Official Video)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17867, 'UCT86dWwZWeJWGQCDzbipU-A', 'LEE HI - ''BREATHE -Japanese Version-'' M/V', '2026-08-05T07:50:49.238742');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17868, 'UC-CVBl3-ryi3GtZBXtc2_IA', 'CNBLUE (씨엔블루) – 99% LIVE CLIP @2023 CNBLUE LIVE ‘CNBLUENTITY’', '2026-08-05T07:50:48.901646');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17870, 'UCaO6TYtlC8U5ttz62hTrZgg', 'TWICE “SCIENTIST” M/V', '2026-08-05T07:50:49.329788');
