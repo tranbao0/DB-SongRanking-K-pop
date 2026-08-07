@@ -8388,7 +8388,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (117
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11742, 'UCO6E0ddL7e1iC_2DC7Po42w', '[🌎ENG Lyrics] THE BOYZ (더보이즈) - Stylish | KBS WORLD TV 250801', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11752, 'UCFipx49muiJ8-d2YsnLlNVw', 'SUPER JUNIOR 슈퍼주니어 ''Express Mode'' Dance Practice', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11753, 'UC-6L6QIx3M6O_ROf7CP-pJg', '[🌎ENG Lyrics] H1-KEY (하이키) - Summer Was You | KBS WORLD TV 250711', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11764, 'UCfbYNlxgLuKJXQZEhkMmaCQ', '[🌎ENG Lyrics] izna (이즈나) - BEEP | KBS WORLD TV 250627', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11769, 'UCJsfO4nKS3_c24zLbF8rT0A', '[🌎ENG Lyrics] ITZY (있지) - Girls Will Be Girls | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11773, 'UC7Q3HUnJA3nvjZR2JeMn2Cw', '[🌎ENG Lyrics] Hearts2Hearts (하츠투하츠) - STYLE | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11780, 'UCTmx5ntaaBTrzThDw_exaMg', '[🌎ENG Lyrics] X:IN (엑신) - Attention Seeker | KBS WORLD TV 250530', '2026-08-04T01:51:17.935218');
@@ -8400,8 +8399,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (117
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11798, 'UCGdZ_-svzY_hPLYVSKvMFvw', '[MV] 하이라이트(HIGHLIGHT) - Chains', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11800, 'UC8C6QOPDVYwmuaSBZksefdg', '[🌎ENG Lyrics] TWS (투어스) - Countdown! | KBS WORLD TV 250509', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11804, 'UCxXgIeE5hxWxHG6dz9Scg2w', '[🌎ENG Lyrics] CHUU (츄) - Only cry in the rain | KBS WORLD TV 250502', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11815, 'UCfbYNlxgLuKJXQZEhkMmaCQ', '[🌎ENG Lyrics] izna (이즈나) - SIGN | KBS WORLD TV 250418', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11818, 'UCfbYNlxgLuKJXQZEhkMmaCQ', '[🌈Color Coded Lyric] SIGN - izna | KBS WORLD TV', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11821, 'UCaHwGJXFb28TekZMf7iFg5Q', '[🌎ENG Lyrics] KiiiKiii (키키) - BTG | KBS WORLD TV 250411', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11824, 'UCO6E0ddL7e1iC_2DC7Po42w', '더보이즈 (THE BOYZ) ''VVV'' DANCE PRACTICE', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11825, 'UCwc9eSwp1MAoToS9QUTRpDw', '[🌎ENG Lyrics] STAYC (스테이씨) - BEBE | KBS WORLD TV 250404', '2026-08-04T01:51:17.935218');
@@ -8427,7 +8424,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (118
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11880, 'UCyDd_CdcEtQk-jbmrBhBl5w', 'IRENE (아이린) - Like A Flower [Lyrics] | KBS WORLD TV 241206', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11882, 'UCCRb6nYKaT8tzLA8CwDdUtw', 'TWICE (트와이스) - Strategy [Lyrics] | KBS WORLD TV 241206', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11884, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN (배드빌런) - ZOOM [Lyrics] | KBS WORLD TV 241206', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11885, 'UCfbYNlxgLuKJXQZEhkMmaCQ', 'izna (이즈나) - IZNA [Lyrics] | KBS WORLD TV 241206', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11900, 'UCwc9eSwp1MAoToS9QUTRpDw', 'STAYC (스테이씨) - GPT [Lyrics] | KBS WORLD TV 241115', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11910, 'UCJsfO4nKS3_c24zLbF8rT0A', 'ITZY (있지) - Imaginary Friend [Lyrics] | KBS WORLD TV 241108', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11923, 'UCJsfO4nKS3_c24zLbF8rT0A', 'ITZY (있지) - GOLD [Lyrics] | KBS WORLD TV 241004', '2026-08-04T01:51:17.935218');
