@@ -2545,7 +2545,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (333
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3337, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet - IRENE & SEULGI ''TILT'' Dance Practice', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3338, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'SEULGI 슬기 ''Baby, Not Baby'' Dance Practice', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3339, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''빨간 맛 (Red Flavor)'' Stage @Red Velvet Happiness Diary : My Dear, ReVe1uv In Cinemas', '2026-08-04T01:34:04.432132');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3340, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''Psycho'' Stage @Red Velvet Happiness Diary : My Dear, ReVe1uv In Cinemas', '2026-08-04T01:34:04.432132');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3340, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''Psycho'' Performance Video', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3341, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''Night Drive'' (Official Audio)', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3342, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''Bubble'' (Official Audio)', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3343, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''Love Arcade'' (Official Audio)', '2026-08-04T01:34:04.432132');
@@ -2559,15 +2559,10 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (335
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3351, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'WENDY ''His Car Isn’t Yours'' (Official Audio)', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3353, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''Birthday'' Performance Video', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3354, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'SEULGI 슬기 ''28 Reasons'' Performance Video', '2026-08-04T01:34:04.432132');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3355, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet SEULGI ReactionㅣONEW ‘DICE’🎲 MV', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3356, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet レッドベルベット ''Color of Love'' Lyric Video', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3357, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'JOY 조이 ''안녕 (Hello)'' Dance Practice', '2026-08-04T01:34:04.432132');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3358, 'UCk9GmdlDTBfgGRb7vXeRMoQ', '두 번째 브이로그☀️ MV 촬영 in Jeju🏝 + 트랙 비디오 촬영🎥 + 보고 싶은 나디와 벤지, 조리퐁😢 / 안녕! 조이💚 (Hello! JOY) #2', '2026-08-04T01:34:04.432132');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3359, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet SEULGI ReactionㅣTAEMIN ‘Advice'' 🎹 MV', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3360, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet - IRENE & SEULGI ''놀이 (Naughty)'' Choreography Video', '2026-08-04T01:34:04.432132');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3361, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet - IRENE & SEULGI ''Monster'' (Top Note Ver.) @ IRENE & SEULGI THE STAGE', '2026-08-04T01:34:04.432132');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3370, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet - IRENE & SEULGI ''Monster'' Official Lyrics Eng', '2026-08-04T01:34:04.432132');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3371, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''Psycho'' Performance Video', '2026-08-04T01:34:04.432132');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3361, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet - IRENE & SEULGI ''Monster'' Official Lyrics Eng', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3372, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''음파음파 (Umpah Umpah)'' Dance Practice', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3373, 'UCKunGiPbDRvEq8GhnQTkh5g', 'WENDY (웬디) ''Believe'' Live Clip | 2025-26 WENDY 1st WORLD TOUR ''W:EALIVE'' ENCORE', '2026-08-04T01:34:05.728929');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3374, 'UCKunGiPbDRvEq8GhnQTkh5g', 'WENDY (웬디) ''Sunkiss'' MV', '2026-08-04T01:34:05.728929');
@@ -8727,7 +8722,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (119
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11972, 'UC-6L6QIx3M6O_ROf7CP-pJg', 'H1-KEY (하이키) - Let It Burn [Lyrics] | KBS WORLD TV 240712', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11980, 'UCNeLbWtlJzTsavMC70zY0dQ', 'WOOAH (우아) - POM POM POM [Lyrics] | KBS WORLD TV 240705', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11982, 'UCift-vAgTZ78TjyrHBhkGhQ', 'RIIZE (라이즈) - Boom Boom Bass [Lyrics] | KBS WORLD TV 240704', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11983, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet (레드벨벳) - Cosmic [Lyrics] | KBS WORLD TV 240704', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11986, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature (시그니처) - Poongdung [Lyrics] | KBS WORLD TV 240628', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11988, 'UC91GO3fs8uYWbJz1PBP92Ww', 'Candy Shop (캔디샵) - Don''t Cry [Lyrics] | KBS WORLD TV 240628', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11996, 'UCVXzBnzP5i5W-3snrxu8kfg', 'EVERGLOW (에버글로우) - ZOMBIE [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
