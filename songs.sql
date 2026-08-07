@@ -10313,8 +10313,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (145
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14502, 'UCoQIdt0bWPv3-_xuybJvTjQ', '[Golden Child] ''Fantasia'' Concert Live Clip (@ 2020 Golden Child 1st Concert ''FUTURE AND PAST'')', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14504, 'UCzIrJF-paJrXpvdYpS5LnTw', 'TEEN TOP - CLAP ENCORE (박수 앙코르) MV', '2026-08-05T07:50:49.659669');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14505, 'UCwW6D9G9hegNPKYrQ0zivvQ', '적재 ''너나 나나 (Feat. 샘김 (Sam Kim))'' Official Audio | JUKJAE ''Same Same (Feat. Sam Kim)''', '2026-08-05T07:50:49.611912');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14506, 'UCrN0o_aXofgjNGIMXM1Lsxw', 'KimJangHoon''s ''LIVE FROM''(#6) ''The most beautiful concerthall in the forest VA''', '2026-08-05T07:50:49.569201');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14507, 'UCrN0o_aXofgjNGIMXM1Lsxw', 'KimJangHoon''s ''LIVE FROM''(#9)''Be surprised in Toronto(before Concert)', '2026-08-05T07:50:49.569201');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14508, 'UCzw-C7fNfs018R1FzIKnlaA', 'BIGBANG - 눈물뿐인 바보(A FOOL OF TEARS) M/V', '2026-08-05T07:50:49.666256');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14510, 'UCYDmx2Sfpnaxg488yBpZIGg', '[Dance Practice] 몬스타엑스 (MONSTA X) - 히어로(HERO) Fix ver.', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14514, 'UChLhv-ieQocUpEOFv2rJyUA', 'KIMHYUNJOONG (김현중) - 08. 이별_A Bell of Blessing_Official Audio', '2026-08-05T07:50:49.446912');
@@ -11499,7 +11497,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (162
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16262, 'UCzw-C7fNfs018R1FzIKnlaA', 'BIGBANG - ''봄여름가을겨울 (Still Life)'' M/V', '2026-08-05T07:50:49.666256');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16263, 'UCzIrJF-paJrXpvdYpS5LnTw', 'C.A.P (캡) For M/V', '2026-08-05T07:50:49.659669');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16267, 'UCYDmx2Sfpnaxg488yBpZIGg', '[Special Clip] 정세운 - 내 이름을 부르면 Lyric Video', '2026-08-05T07:50:49.289014');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16268, 'UCrN0o_aXofgjNGIMXM1Lsxw', 'KimJangHoon''s ''LIVE FROM''(#4)Williamsburg, NY ''Welcome home.Awesome but inexpensive home!''', '2026-08-05T07:50:49.569201');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16269, 'UCaO6TYtlC8U5ttz62hTrZgg', 'TWICE "TT" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16270, 'UC7ukOKu7-6G-m5d4hOXrhfQ', 'SUZY (수지) ''다른사람을 사랑하고 있어'' M/V', '2026-08-05T07:50:48.989804');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16273, 'UCwW6D9G9hegNPKYrQ0zivvQ', '페퍼톤스 ''노를 저어라'' • Peppertones ‘row’ / Live Performance', '2026-08-05T07:50:49.611912');
@@ -12565,7 +12562,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (179
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17952, 'UCdIhn-CHdSKAd7bFZ3UgE6Q', 'Two X(투엑스) - Ring Ma Bell(링마벨) M/V', '2026-08-05T07:50:49.369068');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17954, 'UCGOdbVAc5qJ1BV3YoRZaeeA', '키세스(KISSXS) - ''Love is Callin'' MV', '2026-08-05T07:50:49.089984');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17956, 'UCmW1Pq56lA-k-GWpX1z8WPg', '허각 HuhGak ''1440'' MV (LITTLE GIANT)', '2026-08-05T07:50:49.497702');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17960, 'UCrN0o_aXofgjNGIMXM1Lsxw', 'KimJangHoon''s ''LIVE FROM'' nlvchurch.LA #2 ''I''m a singer but they sang and I''ve just cried''', '2026-08-05T07:50:49.569201');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17961, 'UCHs6VoM3HaRxaRlnvdtzDZQ', 'H.O.T. - 빛 (Hope) Dance practice (by A.C.E 에이스)', '2026-08-05T07:50:49.120949');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17962, 'UCiM8arBZ-GyuBFG3wy6fEgw', '화사 (HWASA) - ‘Good Goodbye (with. Duomo)’ Official Video', '2026-08-05T07:50:49.457222');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17963, 'UC0D7tPBhxeFxNDUrrT4JBcw', 'BADA[바다] Live Clip ''하나가 되는 세계’(2024 바다 콘서트 The Ocean | PINK SUMMER DREAM)', '2026-08-05T07:50:48.918653');
