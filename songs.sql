@@ -597,8 +597,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (940
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (941, 'UCNEjjFoX8M3aIz416Ep90XA', '레오(LEO) - 로맨티시즘 (Romanticism) Official M/V', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (942, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - The Closer Official M/V', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (943, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - Fantasy Official M/V', '2026-08-04T01:31:31.037996');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (944, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) ''Amnesia'' Dance Practice Video', '2026-08-04T01:31:31.037996');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (945, 'UCNEjjFoX8M3aIz416Ep90XA', 'VIXX ''Amnesia'' Official M/V', '2026-08-04T01:31:31.037996');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (944, 'UCNEjjFoX8M3aIz416Ep90XA', '[MV] VIXX _ Amnesia', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (946, 'UCNEjjFoX8M3aIz416Ep90XA', '켄(KEN) - ''Ditto + LOVE DIVE + OMG'' Dance Practice Video', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (947, 'UCNEjjFoX8M3aIz416Ep90XA', '켄(KEN) - ''다이너마이트 (Dynamite)'' Dance Practice Video', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (948, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - Gonna Be Alright Official Visualizer', '2026-08-04T01:31:31.037996');
@@ -626,17 +625,14 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (976
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (977, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스LR(VIXX LR) - ''Whisper'' Official M/V', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (979, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스 (VIXX) - 도원경(桃源境) (Shangri-La) Official M/V', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (981, 'UCNEjjFoX8M3aIz416Ep90XA', '라비 (RAVI)- BOMB Performance Practice Video', '2026-08-04T01:31:31.037996');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (982, 'UCNEjjFoX8M3aIz416Ep90XA', '라비 (RAVI) - BOMB (Feat. San E) Official MV', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (984, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - Milky Way Official M/V', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (986, 'UCNEjjFoX8M3aIz416Ep90XA', 'VIXX 빅스_다이너마이트 (Dynamite)_Music Video', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (987, 'UCNEjjFoX8M3aIz416Ep90XA', '라비(Ravi) - Ravi’s 1st Live party [R.EBIRTH] Lean on me(Stage with ESBEE)', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (988, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - 사슬 (Chained up) Official M/V', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (989, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스LR(VIXX LR) - ''Beautiful Liar'' Official M/V', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (990, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - 이별공식 (Love Equation) Official M/V', '2026-08-04T01:31:31.037996');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (991, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - ''Error'' MV 200만뷰 공약 안무영상(Errored(?) VIXX Ver.)', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (992, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - Error Official Music Video', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (994, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - 기적 (ETERNITY) Official Music Video', '2026-08-04T01:31:31.037996');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (995, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) ''기적(ETERNITY)'' MV 100만뷰 스페셜 영상', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (997, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - 태어나줘서 고마워 (Thank you for my love) Official Music Video', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (998, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - 저주인형 (VOODOO DOLL) Official Music Video', '2026-08-04T01:31:31.037996');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1000, 'UCNEjjFoX8M3aIz416Ep90XA', '빅스(VIXX) - 대답은 너니까 (ONLY U) Official Music Video', '2026-08-04T01:31:31.037996');
@@ -7275,7 +7271,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (949
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9501, 'UC8HNshpReWjQv1WpwzhPHjA', '[MV] INSEONG(인성) (SF9) _ Say I Love You(사랑한다는 말) (The Matchmakers(혼례대첩) OST Part.3)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9502, 'UCHs6VoM3HaRxaRlnvdtzDZQ', '[MV] A.C.E(에이스) _ Angel', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9503, 'UC4RAA8DTjbTlmZy561mmq4Q', '[MV] Dreamcatcher(드림캐쳐) _ OOTD', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9504, 'UCNEjjFoX8M3aIz416Ep90XA', '[MV] VIXX _ Amnesia', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9505, 'UCO6E0ddL7e1iC_2DC7Po42w', '[MV] THE BOYZ(더보이즈) _ WATCH IT', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9506, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Yoon Jisung, LEE JIN HYUK, LEE DAEHWI(AB6IX) _ Sun shower(여우비) (Music in the trip OST Part.3)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9507, 'UCj-dtq6jHfj4_fufifPzMEQ', '기욱(GIUK) ''내 영혼에 낸 Scratch'' MV', '2026-08-04T01:49:23.205854');
@@ -7454,7 +7449,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (972
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9726, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] TAE JIN A(태진아) _ I have to live today, too(오늘도 살아야하니까)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9727, 'UCpUi7Q2h31gH7Kyliw_iu6A', '[MV] Min Kyung Hoon(민경훈) _ 오늘만 울자', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9728, 'UCpUi7Q2h31gH7Kyliw_iu6A', '[MV] Min Kyung Hoon(민경훈) _ 슬픈 바보 Pt. 02', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9731, 'UCNEjjFoX8M3aIz416Ep90XA', '[MV] VIXX(빅스) _ Gonna Be Alright Official Visualizer', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9732, 'UCsV2Muttx7rV9s6mtHHwhHw', '[MV] MINSEO(민서) _ Goodbye To Romance(MINSEO(민서) X Kim Eana Project(김이나 프로젝트))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9733, 'UCs29NQY8SdvtjhxYxvy3Grg', '[MV] SOYOU(소유) _ ''Dolls(돌스)'' Lyric Video', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9734, 'UCPJAh8PJSgDk1aPsnDsxZ3g', '[MV] AleXa(알렉사) _ Midnight Sun(백야) (카카오 웹툰 ''이 결혼은 어차피 망하게 되어있다'' OST Part.1)', '2026-08-04T01:49:23.205854');
@@ -8564,7 +8558,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (109
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10971, 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink 에이핑크 ''FIVE'' M/V', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10972, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] MONSTA X (몬스타엑스) _ SHINE FOREVER', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10973, 'UCwgtORdDtUKhpjE1VBv6XfA', '[Mirrored] NCT 127_''Cherry Bomb'' Choreography(거울모드 안무영상)_1theK Dance Cover Contest', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10974, 'UCNEjjFoX8M3aIz416Ep90XA', 'Let''s Dance: Winners of VIXX(빅스)_''도원경(桃源境)'' Choreography Cover Contest', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10976, 'UCQB9WopIbwmBs48FM6BrfIQ', '[MV] Eddy Kim(에디킴) _ Heart pound (쿵쾅대)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10977, 'UCce16kLoyQ1LnfzjU2Zqt2Q', '[MV] G-reyish(그레이시) _ Johnny GoGo(쟈니고고)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10978, 'UCzd-QY2q6hFyNb_bn9vtWQw', '[Mirrored] APRIL(에이프릴)_''MAYDAY'' Choreography(거울모드 안무영상)_1theK Dance Cover Contest', '2026-08-04T01:49:23.205854');
@@ -8578,8 +8571,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (109
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10987, 'UCpUi7Q2h31gH7Kyliw_iu6A', '[MV] Yoo Yong Min(유용민) _ Nobody Knows', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10988, 'UC7iqA31KsHtVZ3L_riYR9BQ', '[MV]  YEZI(예지) _ Anck Su Namum(아낙수나문)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10989, 'UC0gpUnoyhu44aS3-NxYs7rg', '[MV] SEVENTEEN(세븐틴) _ 울고 싶지 않아(Don''t Wanna Cry)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10990, 'UCNEjjFoX8M3aIz416Ep90XA', '[Mirrored] VIXX(빅스)_''Shangri-La'' Choreography(도원경 거울모드 안무영상)_1theK Dance Cover Contest', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10991, 'UCNEjjFoX8M3aIz416Ep90XA', 'Let''s Dance: VIXX(빅스)_Shocking Performance with fans?!_도원경(桃源境)(Shangri-La)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10992, 'UC9Ozb41qlL1CTnlsaxmKaGw', '[MV] SOHEE(소희) _ Spotlight', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10993, 'UCiYn3zssew9EZwtXvSeqv-g', 'Live ONE(라이브원): CHEEZE(치즈)_Exclusive Live Performance!_''Be There''', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10995, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Jin Won(진원) _ Are You Still Up?(지금 뭐해, 자니?) (Feat. Tymee(타이미))', '2026-08-04T01:49:23.205854');
