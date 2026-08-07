@@ -264,7 +264,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (473
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (474, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Pocket (예지) (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (475, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - you And I (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (476, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Glitch (Audio Clip)', '2026-08-04T01:30:35.835554');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (479, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY "THAT''S A NO NO" Dance Practice Rehearsal (Drone Shot Ver.)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (480, 'UCDhM2k2Cua-JdobAh5moMFg', 'YUNA - Ice Cream (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (482, 'UCDhM2k2Cua-JdobAh5moMFg', 'YUNA - Hyper Dream (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (483, 'UCDhM2k2Cua-JdobAh5moMFg', 'YUNA - Blue Maze (Audio Clip)', '2026-08-04T01:30:35.835554');
@@ -284,16 +283,10 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (504
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (506, 'UCDhM2k2Cua-JdobAh5moMFg', 'YEJI - 258 (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (507, 'UCDhM2k2Cua-JdobAh5moMFg', 'YEJI - Can''t Slow Me, No (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (508, 'UCDhM2k2Cua-JdobAh5moMFg', 'YEJI - Invasion (Audio Clip)', '2026-08-04T01:30:35.835554');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (510, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY “Imaginary Friend” AUDIO CLIP | YUNA Ver.', '2026-08-04T01:30:35.835554');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (511, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY “Imaginary Friend” AUDIO CLIP | CHAERYEONG Ver.', '2026-08-04T01:30:35.835554');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (512, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY “Imaginary Friend” AUDIO CLIP | RYUJIN Ver.', '2026-08-04T01:30:35.835554');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (513, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY “Imaginary Friend” AUDIO CLIP | LIA Ver.', '2026-08-04T01:30:35.835554');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (514, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY “Imaginary Friend” AUDIO CLIP | YEJI Ver.', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (515, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY “Imaginary Friend” LIVE CLIP (4K)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (518, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY “GOLD” Dance Practice', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (520, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Dynamite (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (521, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Mr. Vampire (Audio Clip)', '2026-08-04T01:30:35.835554');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (522, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY "BORN TO BE" M/V Commentary', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (523, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY -  Escalator (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (524, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Yet, but (유나) (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (525, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Mine (채령) (Audio Clip)', '2026-08-04T01:30:35.835554');
@@ -308,7 +301,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (537
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (538, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Bratty (나쁜 애) (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (539, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - None of My Business (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (541, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - BET ON ME (Audio Clip)', '2026-08-04T01:30:35.835554');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (546, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY "Cheshire" Dance Practice (Christmas Ver.) | Amazon Music Specials @amazonmusic', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (547, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Boys Like You (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (548, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Freaky (Audio Clip)', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (549, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY - Snowy (Audio Clip)', '2026-08-04T01:30:35.835554');
