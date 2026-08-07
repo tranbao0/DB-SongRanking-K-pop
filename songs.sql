@@ -5644,15 +5644,13 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (734
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7349, 'UC8HEl74jL3bLLwfDP1OALxw', '[LYRIC ASMR] GOT7 "Miracle" (BamBam Ver.)', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7350, 'UC8HEl74jL3bLLwfDP1OALxw', '[LYRIC ASMR] GOT7 "Miracle" (Jackson Ver.)', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7351, 'UC8HEl74jL3bLLwfDP1OALxw', '[LYRIC ASMR] GOT7 "Miracle" (JB Ver.)', '2026-08-04T01:44:36.936580');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7353, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 "Lullaby" Dance Practice (Suit Ver.)', '2026-08-04T01:44:36.936580');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7353, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 X adidas "Lullaby" Performance Video', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7354, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 JB "Party" Solo Change M/V', '2026-08-04T01:44:36.936580');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7355, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 X adidas "Lullaby" Performance Video', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7357, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 BamBam "Sunrise" Solo Change M/V', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7358, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 Jackson "My Youth" Solo Change M/V', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7360, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 "THE New Era" M/V', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7361, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 "Never Ever" Dance Practice', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7362, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 "Look" Dance Practice (x2 Ver.)', '2026-08-04T01:44:36.936580');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7367, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 x adidas "Look" Performance Video (Full Ver.)', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7368, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 "If You Do(니가 하면)" Dance Practice', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7369, 'UC8HEl74jL3bLLwfDP1OALxw', '[Live Clip] GOT7 "Firework"', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7370, 'UC8HEl74jL3bLLwfDP1OALxw', '[Live Clip] GOT7 "Remember You"', '2026-08-04T01:44:36.936580');
@@ -5672,7 +5670,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (738
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7387, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7(갓세븐) "하드캐리" Dance Practice Video', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7388, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 "HOME RUN" Dance Practice', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7390, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 "Fly" Dance Practice', '2026-08-04T01:44:36.936580');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7391, 'UC8HEl74jL3bLLwfDP1OALxw', '[JB Fancam(직캠)] GOT7 "Fly" Stage @ MBC Show! Music Core', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7400, 'UC8HEl74jL3bLLwfDP1OALxw', 'JJ Project "BOUNCE" M/V', '2026-08-04T01:44:36.936580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7401, 'UCw4NcAAtRsjL-cGlBrUnMTQ', '후이(HUI) - ''흠뻑(Hmm BOP)'' Official Music Video', '2026-08-04T01:44:43.015494');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7402, 'UCw4NcAAtRsjL-cGlBrUnMTQ', '펜타곤(PENTAGON) - ''Feelin'' Like'' (Officail Audio)', '2026-08-04T01:44:43.015494');
@@ -7522,7 +7519,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (985
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9851, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] JO YEON HO(조연호) _ From The One(하나로부터 시작된 우리)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9852, 'UC7IR4SfiQGtmLKzSnC7CYww', '[MV] ICHILLIN''(아이칠린) _ Play Hide & Seek(꼭꼭 숨어라)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9854, 'UCdzXSux7OnRD1Cml-DQ416Q', '[THE ORIGIN] EP.06 STAGE | TEAM B ‘BTD’ (INFINITE) | THE ORIGIN - A, B, Or What? | 2022.04.23', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9855, 'UC8HEl74jL3bLLwfDP1OALxw', '[THE ORIGIN] EP.06 STAGE | TEAM A ‘하드캐리’ (GOT7) | THE ORIGIN - A, B, Or What? | 2022.04.23', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9856, 'UCmW1Pq56lA-k-GWpX1z8WPg', '[MV] Apink(에이핑크) _ I want you to be happy(나만 알면 돼)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9858, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Kwak Jin Eon(곽진언) _ Yours(그대의 것)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9861, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Jin Minho(진민호) _ Ordinary Day(보통의 하루)', '2026-08-04T01:49:23.205854');
@@ -8654,7 +8650,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (111
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11124, 'UCzAo9AuY0XacE2tvMgSHdSA', '[MV] KIXS(키스) _ Regret(시월의 첫날) (Feat. Uji(유지) of BESTie(베스티))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11126, 'UCymeXjTfl8hMGN7M357oX3g', '[MV] Ailee(에일리) _ Home (Feat. Yoonmirae(윤미래))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11127, 'UCZvCP6sWj75MwpUP4LVtpNw', '[MV] MONSTA X(몬스타엑스) _ Fighter', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11128, 'UC8HEl74jL3bLLwfDP1OALxw', 'WAITINGROOM LIVE: GOT7(갓세븐)_Who Hard Carried on live at the waitingroom? ''Hard Carry(하드캐리)''', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11129, 'UCgHmY5dcJghV7ZI3U6rh_Wg', '[MV] MOVNING(모브닝) _ You are a Rainbow', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11130, 'UCRDd3x33kfF0IW6g2MRUkRw', '[MV] UMJI(엄지) (GFRIEND(여자친구)) _ The Way(SHOPAHOLIC LOUIS(쇼핑왕 루이) OST Part.2)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11131, 'UCQB9WopIbwmBs48FM6BrfIQ', '[MV] Kanto(칸토) _ Lonely(센 척) (Feat. Eddy Kim(에디킴))', '2026-08-04T01:49:23.205854');
@@ -9176,7 +9171,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (118
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11861, 'UC-Fnix71vRP64WXeo0ikd0Q', 'IVE (아이브) - ATTITUDE [Lyrics] KBS WORLD TV 250214', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11864, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - LALALALA [Lyrics] KBS WORLD TV 250207', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11867, 'UCmq9jjpHA69PwAwlA0DwOsg', 'KickFlip (킥플립) - Umm Great [Lyrics] KBS WORLD TV 250124', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11869, 'UC8HEl74jL3bLLwfDP1OALxw', 'GOT7 (갓세븐) - PYTHON [Lyrics] KBS WORLD TV 250124', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11870, 'UC-Fnix71vRP64WXeo0ikd0Q', 'IVE (아이브) - REBEL HEART [Lyrics] KBS WORLD TV 250124', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11872, 'UCRDd3x33kfF0IW6g2MRUkRw', 'GFRIEND (여자친구) - Season of Memories [Lyrics] KBS WORLD TV 250110', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11873, 'UCQNQTozPwML5TEM4Tebj--g', 'XLOV (엑스러브) - I''mma Be [Lyrics] KBS WORLD TV 250110', '2026-08-04T01:51:17.935218');
