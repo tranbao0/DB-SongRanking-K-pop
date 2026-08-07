@@ -740,8 +740,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (119
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1194, 'UCjLZIdvRV7fQ3m_DA9NEkOg', '[Live Clip] 미친사랑의 노래 (SeeYa_씨야) - 김연지 Official', '2026-08-04T01:32:07.792308');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1196, 'UCjLZIdvRV7fQ3m_DA9NEkOg', '[Official Audio] 바람이 불면 - 김연지 Official', '2026-08-04T01:32:07.792308');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1198, 'UCjLZIdvRV7fQ3m_DA9NEkOg', '[Live Clip] 내 맘(Mom) - 김연지 Official', '2026-08-04T01:32:07.792308');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1199, 'UCjLZIdvRV7fQ3m_DA9NEkOg', '[Official Audio] 10년이나 버티니 - 김연지', '2026-08-04T01:32:07.792308');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1200, 'UCjLZIdvRV7fQ3m_DA9NEkOg', '[Live Clip] 김연지 - 10년이나버티니', '2026-08-04T01:32:07.792308');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1199, 'UCjLZIdvRV7fQ3m_DA9NEkOg', '[Live Clip] 김연지 - 10년이나버티니', '2026-08-04T01:32:07.792308');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1201, 'UCjLZIdvRV7fQ3m_DA9NEkOg', '김연지 - 도망쳐 [MP3 Audio]', '2026-08-04T01:32:07.792308');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1202, 'UCjLZIdvRV7fQ3m_DA9NEkOg', '김연지 - 우리 다시 만나요 [MP3 Audio]', '2026-08-04T01:32:07.792308');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1203, 'UC2tfQfxl_wmAosF4ES_zULw', 'HYERI Dance Performance Video', '2026-08-04T01:32:10.379411');
