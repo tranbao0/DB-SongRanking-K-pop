@@ -10517,7 +10517,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (145
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14527, 'UCzw-C7fNfs018R1FzIKnlaA', 'TAEYANG - WHITE NIGHT ''Intro'' M/V', '2026-08-05T07:50:49.666256');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14528, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'NCT 127 ''다시 만나는 날 (Promise You)'' (Official Audio) | Sticker - The 3rd Album', '2026-08-05T07:50:49.481227');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14529, 'UCrDkAvwZum-UTjHmzDI2iIw', 'PSY x Heize - ''우리의 밤은 하얗다'' (White Night) Official Audio', '2026-08-05T07:50:49.567035');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14531, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 안되나요...(립싱크버젼) Wheesung  - [2002.04.03]', '2026-08-05T07:50:49.229552');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14532, 'UCwW6D9G9hegNPKYrQ0zivvQ', '윤석철트리오 YUNSEOKCHEOL TRIO - ‘그의 걸음걸이는 이상해’ (Official Audio)', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14534, 'UChLhv-ieQocUpEOFv2rJyUA', 'KIM HYUN JOONG(김현중) ‘WHY’ Official Music Video', '2026-08-05T07:50:49.446912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14536, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL - ''LIFTED'' M/V', '2026-08-05T07:50:49.591524');
@@ -11000,7 +10999,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (151
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15198, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '폴킴 (Paul Kim) - 재수 좋은 날 [Performance Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15200, 'UCw-HcGlT9V7ErYfoAPvem4A', 'Girl''s Day(걸스데이) ''Female President(여자대통령)'' Official MV', '2026-08-05T07:50:49.599483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15201, 'UC5OwlwvsVmf_lXHguB6OYFw', '전지우 - Lily (Official Audio)', '2026-08-05T07:50:48.964302');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15202, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 가슴 시린 이야기(Feat  용준형 Of Beast) Ver 2 - Wheesung [2011.03.24]', '2026-08-05T07:50:49.229552');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15203, 'UCYDmx2Sfpnaxg488yBpZIGg', 'KiiiKiii 키키 ''DEBUT SONG'' MV', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15204, 'UCYfHTqPM-bgnBaQqzFjBogQ', 'Def. - HONEY (Official Lyric Video)', '2026-08-05T07:50:49.298028');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15205, 'UC3SyT4_WLHzN7JmHQwKQZww', '[선공개🎨] ''지구가 태양을 네 번'' IU Live Clip (With 넬)', '2026-08-05T07:50:48.947530');
