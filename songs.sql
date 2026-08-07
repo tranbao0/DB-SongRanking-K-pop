@@ -3121,11 +3121,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (413
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4134, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN (에잇턴) ''TIC TAC'' Official MV', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4136, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN (에잇턴) ‘BRUISE(불씨)’ M/V', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4137, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN (에잇턴) - TXT (투모로우바이투게더) ''Sugar Rush Ride'' Special Dance Practice', '2026-08-04T01:36:15.552911');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4138, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN (에잇턴) ‘BRUISE(불씨)’ Choreography Video (Character ver.) Behind [SUB]', '2026-08-04T01:36:15.552911');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4139, 'UCZzpLKZPTSNNycp-qQc2kLw', '[🍪🎱] 어떡해💦 저 못 나가겠어요!😭😢 | ‘BRUISE(불씨)’ Choreography Video (Character ver.) Cookie Clip', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4144, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) - ‘Sorry, Sorry+으르렁 (Growl)+I NEED U'' Special Dance Practice', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4145, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) ‘Close To Me’ Live Clip', '2026-08-04T01:36:15.552911');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4146, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) ‘360 Reality Audio’ 체험기🎶 [SUB]', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4147, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) - GOT7(갓세븐) ''딱 좋아'' Special Dance Practice', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4148, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) ''WALK IT OUT'' Performance Video', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4149, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) ''𝐘𝐨𝐮 𝐀𝐫𝐞 𝐌𝐲 𝐑𝐞𝐚𝐬𝐨𝐧'' Lyric Video', '2026-08-04T01:36:15.552911');
@@ -3134,13 +3131,11 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (415
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4152, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴 エイトターン) ''RU-PUM PUM Japanese ver.'' M/V', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4155, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) - 부석순 (SEVENTEEN) ''파이팅 해야지 (Feat. 이영지)'' Special Dance Practice', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4156, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) Performance Practice | INTRO+EXCEL in KCON SAUDI ARABIA 2023', '2026-08-04T01:36:15.552911');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4157, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) Performance Practice | EXCEL (Dance Break Ver.) in KCON LA 2023', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4158, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) - NCT DREAM(엔시티 드림) ''Beatbox'' Special Dance Practice', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4159, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) ‘SKETCH’ Choreography Video', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4160, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) ''ING'' for TURNING | FAN SONG Self MV [SUB]', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4161, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN(에잇턴) Performance Practice | TIC TAC+WORLD in KCON 2023 JAPAN', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4162, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN (에잇턴) Performance Practice | WONDER+WE in KCON 2023 THAILAND', '2026-08-04T01:36:15.552911');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4163, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN (에잇턴) Performance Practice | TIC TAC (Dance Break Ver.) in KCON 2023 THAILAND', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4164, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN (에잇턴) - 4minute(포미닛) ''미쳐 (Crazy)'' Special Dance Practice', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4166, 'UCZzpLKZPTSNNycp-qQc2kLw', '[Boys Of MNH] Trainee’s Performance #03', '2026-08-04T01:36:15.552911');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4167, 'UCZzpLKZPTSNNycp-qQc2kLw', '[Boys Of MNH] Trainee’s Performance #02 ''KINJAZ'' Performance Cover', '2026-08-04T01:36:15.552911');
