@@ -874,8 +874,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (136
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1362, 'UCcVqOMZoLmcuR2_DgKX7bxw', '투포케이(24K) - 너 하나면 돼 (ONLY YOU) MV', '2026-08-04T01:32:28.389351');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1363, 'UCcVqOMZoLmcuR2_DgKX7bxw', '투포케이(24K) 빙고(BINGO) MV', '2026-08-04T01:32:28.389351');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1365, 'UCcVqOMZoLmcuR2_DgKX7bxw', '투포케이(24K)-Still 24K MV', '2026-08-04T01:32:28.389351');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1366, 'UCcVqOMZoLmcuR2_DgKX7bxw', '투포케이(24K) 오늘예쁘네(HeyYou) 안무영상(수트버전) Dance Practice', '2026-08-04T01:32:28.389351');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1367, 'UCcVqOMZoLmcuR2_DgKX7bxw', '투포케이(24K) 오늘 예쁘네(Hey You) MV', '2026-08-04T01:32:28.389351');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1366, 'UCcVqOMZoLmcuR2_DgKX7bxw', '투포케이(24K) 오늘 예쁘네(Hey You) MV', '2026-08-04T01:32:28.389351');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1368, 'UCcVqOMZoLmcuR2_DgKX7bxw', '투포케이 24K Secret Love Full Ver. MV', '2026-08-04T01:32:28.389351');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1369, 'UCxxHFi5Hg1HFbLA_xzOZoGQ', '[M/V] LC9 - 에덴의 동쪽 (East of Eden)', '2026-08-04T01:32:29.665639');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1370, 'UCxxHFi5Hg1HFbLA_xzOZoGQ', 'LC9 MaMa Beat(feat.가인)  Music Video', '2026-08-04T01:32:29.665639');
@@ -7886,7 +7885,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (110
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11078, 'UCw4NcAAtRsjL-cGlBrUnMTQ', '[MV] PENTAGON(펜타곤) _ Can You Feel It(감이 오지)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11079, 'UC0gpUnoyhu44aS3-NxYs7rg', '[MV] SEVENTEEN(세븐틴) _ BOOMBOOM(붐붐)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11080, 'UCgHmY5dcJghV7ZI3U6rh_Wg', '[MV] Hareem(하림) _ Rainbow Bird (LISTEN 001)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11081, 'UCcVqOMZoLmcuR2_DgKX7bxw', '[MV] 24K(투포케이) _ BINGO(빙고)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11082, 'UCK3p1wDoQYOkxi414EvBlLw', '[MV] HAHA(하하), OH MY GIRL(오마이걸) _ White(화이트) (Feat. M.TySON(엠타이슨))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11083, 'UCDBLl8TPgGzAzUGaqbpwAZA', '[MV] B1A4 _ A lie(거짓말이야)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11084, 'UCiYn3zssew9EZwtXvSeqv-g', 'Live ONE(라이브원): Mad Clown(매드클라운)_Exclusive Live Performance!_Lie(거짓말)', '2026-08-04T01:49:23.205854');
@@ -7939,7 +7937,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (111
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11139, 'UCNEjjFoX8M3aIz416Ep90XA', '[MV] N(엔) (VIXX(빅스)) X YEOEUN(여은) (MelodyDay(멜로디데이)) _ Without You(니가 없는 난) (W OST Part.9)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11141, 'UCsmvlXuU-vTEjHwuLaLzNDw', '[MV] JUNIEL(주니엘) _ A Cute Guy(귀여운 남자)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11142, 'UCHMMStnbsv13tXigCkW_sBQ', 'AOA - GET OUT M/V', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11143, 'UCcVqOMZoLmcuR2_DgKX7bxw', '[MV] 24K(투포케이) _ Still 24K', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11145, 'UCUuyrV8JDv5UAMW2StsL-NA', '[MV] NU''EST(뉴이스트) _ Love Paint (every afternoon)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11146, 'UCiYn3zssew9EZwtXvSeqv-g', 'Live ONE(라이브원): Urban Zakapa(어반자카파)_Exclusive Live Performance!_목요일 밤(Thursday Night)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11148, 'UCymeXjTfl8hMGN7M357oX3g', '[MV] Ailee(에일리) _ If You', '2026-08-04T01:49:23.205854');
@@ -8146,7 +8143,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (113
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11383, 'UC-qYkzKFdekoEniRu_FS3zg', '(MV)오마이걸(OH MY GIRL)_CUPID', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11384, 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink 에이핑크 새끼손가락(Promise U) M/V', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11385, 'UCxXgIeE5hxWxHG6dz9Scg2w', '[MV] Ha Yang Su(하양수) _ Spring Rain(봄비가 내려요)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11386, 'UCcVqOMZoLmcuR2_DgKX7bxw', '[MV] 24K(투포케이) _ Hey You(오늘 예쁘네)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11388, 'UCiW5nHVAuZb2oN6zp0iBBag', '[MV] Kim Jinpyo(김진표) _ Romantic winter(로맨틱 겨울) (Feat. Kim Jin Ho(김진호) of SG Wannabe(SG워너비))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11389, 'UCKTD_Rh7yAD5x9Snt4ZSJsw', '[MV] Cherry Filter(체리필터) _ Feel it(느껴봐)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11390, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] TAKE(테이크) _ One Spring Day(어느 봄날에)', '2026-08-04T01:49:23.205854');
