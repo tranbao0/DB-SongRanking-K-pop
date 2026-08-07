@@ -5831,18 +5831,9 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (802
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8030, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''Stay WITH me'' Performance Video', '2026-08-04T01:45:48.246331');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8031, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''1 Thing'' Performance Video', '2026-08-04T01:45:48.246331');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8032, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ‘Flexing On My Ex’ Showcase Performance', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8033, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ‘stay WITH me’ Showcase Performance', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8034, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ‘1 Thing’ Showcase Performance', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8035, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ‘Cheeky Icy Thang’ Showcase Performance', '2026-08-04T01:45:48.246331');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8036, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''Not Like You'' Performance Video', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8037, 'UCod5V2dpnpJLklGvVOv5FcQ', '[클로즈업4K] STAYC(스테이씨) ''Bubble'' Performance Video in LOTTE WORLD🎠 | FACE CAM 🎬', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8038, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''Bubble'' Performance Video in LOTTE WORLD🎠', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8040, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''Teddy Bear'' Performance Video With #Bellygom 🧸💖', '2026-08-04T01:45:48.246331');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8041, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''Poppy'' Performance Video', '2026-08-04T01:45:48.246331');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8042, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''LOVE'' Live Clip', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8044, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''BEAUTIFUL MONSTER'' Performance LOVE Ver.', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8045, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''BEAUTIFUL MONSTER'' Performance POWER Ver.', '2026-08-04T01:45:48.246331');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8047, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ‘RUN2U’ Showcase Performance', '2026-08-04T01:45:48.246331');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8048, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''I''ll BE THERE'' Live Clip', '2026-08-04T01:45:48.246331');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8049, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''SLOW DOWN'' Dance Practice', '2026-08-04T01:45:48.246331');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8052, 'UCod5V2dpnpJLklGvVOv5FcQ', 'STAYC(스테이씨) ''사랑은 원래 이렇게 아픈 건가요'' Live Clip', '2026-08-04T01:45:48.246331');
