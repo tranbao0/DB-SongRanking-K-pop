@@ -3660,7 +3660,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (509
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5094, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR(82메이저) ‘뭘 봐 (TAKEOVER)’ MV CHOREOGRAPHY', '2026-08-04T01:39:18.348797');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5096, 'UC6H_3Rv-q8Z23jtMofgPGsw', '황성빈(82MAJOR) ‘Naughty’ (Prod. hukky shibaseki) MV', '2026-08-04T01:39:18.348797');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5097, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR(82메이저) ''혀끝(Stuck)'' MV', '2026-08-04T01:39:18.348797');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5098, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR(82메이저) ''혀끝(Stuck)'' MV CHOREOGRAPHY & EPILOGUE', '2026-08-04T01:39:18.348797');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5100, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR(82메이저) ’10 Minutes’ 워터밤 홍콩 2024 (Stage Cam ver.)', '2026-08-04T01:39:18.348797');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5101, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR(82메이저) ''Birthday'' LIVE Dance Practice', '2026-08-04T01:39:18.348797');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5102, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR(82메이저) ''촉(Choke)'' MV', '2026-08-04T01:39:18.348797');
@@ -8321,7 +8320,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (116
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11680, 'UCiYn3zssew9EZwtXvSeqv-g', 'ALPHA DRIVE ONE アルファドライブワン 알파드라이브원 - OMG! [Meet On Stage] | KBS WORLD TV 260529', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11682, 'UCJsfO4nKS3_c24zLbF8rT0A', 'ITZY イッジ 있지 - Motto [Meet On Stage] | KBS WORLD TV 260522', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11683, 'UCcSs_ahfAdcXif9ytpARdfQ', 'NMIXX エンミックス 엔믹스 - Heavy Serenade [Meet On Stage] | KBS WORLD TV 260522', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11695, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR エイティートゥーメジャー 에이티투메이저 - Sign [Meet On Stage] | KBS WORLD TV 260501', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11701, 'UCiM8arBZ-GyuBFG3wy6fEgw', 'HWASA ファサ 화사 - So Cute [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11702, 'UCyDd_CdcEtQk-jbmrBhBl5w', 'IRENE アイリーン 아이린 - Biggest Fan [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11703, 'UCiYn3zssew9EZwtXvSeqv-g', 'AMPERS&ONE アンパサンドワン 앰퍼샌드원 - GOD [Meet On Stage] | KBS WORLD TV 260410', '2026-08-04T01:51:17.935218');
