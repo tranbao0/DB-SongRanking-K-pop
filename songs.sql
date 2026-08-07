@@ -4306,7 +4306,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (568
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5688, 'UCcjV926qiLr_Ghw6A0lTNjA', 'Come ''Jopping'' with us on the day of SuperM''s debut stage!', '2026-08-04T01:41:10.379590');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5689, 'UCpjRrRDaEdAQK311HQJYsrw', '몬트 (M.O.N.T) - RUN Official Music Video', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5690, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T [몬트] - ''Keep It Slow'' OFFICIAL MV', '2026-08-04T01:41:14.081294');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5691, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T BEHINDㅣM.O.N.T [몬트] - ''History (더 멋진 날을 위해)'' OFFICIAL VIDEO BEHINDㅣEdited with 빛막내✨', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5692, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T [몬트] - ''History (더 멋진 날을 위해)'' OFFICIAL VIDEO', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5693, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T [몬트] - ''어딘가로 (OMW)'' OFFICIAL MV', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5694, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T [몬트] - ''겨울이 되면 (When Winter Comes)'' OFFICIAL MV', '2026-08-04T01:41:14.081294');
@@ -4321,10 +4320,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (570
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5703, 'UCpjRrRDaEdAQK311HQJYsrw', '빛새온 (M.O.N.T) - Moonlight (문라이트) Music Video', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5704, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T - BOOM BANG (붐뱅) Music Video', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5705, 'UCpjRrRDaEdAQK311HQJYsrw', '로다 (M.O.N.T) - ''무기력'' Music Video', '2026-08-04T01:41:14.081294');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5706, 'UCpjRrRDaEdAQK311HQJYsrw', '독도는 우리땅(The Korean Island Dokdo)'' M/V Hanbok ver.', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5707, 'UCpjRrRDaEdAQK311HQJYsrw', '몬트(M.O.N.T) - 피곤(Tired)'' Music video', '2026-08-04T01:41:14.081294');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5708, 'UCpjRrRDaEdAQK311HQJYsrw', '독도는 우리땅(The Korean Island Dokdo)'' Music video Performance Video', '2026-08-04T01:41:14.081294');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5709, 'UCpjRrRDaEdAQK311HQJYsrw', '몬트(M.O.N.T) - 독도는 우리땅(The Korean Island Dokdo)'' Music video', '2026-08-04T01:41:14.081294');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5709, 'UCpjRrRDaEdAQK311HQJYsrw', '독도는 우리땅(The Korean Island Dokdo)'' M/V Hanbok ver.', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5710, 'UCpjRrRDaEdAQK311HQJYsrw', '몬트(M.O.N.T) - ''가위바위보'' [Official music video]', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5711, 'UCpjRrRDaEdAQK311HQJYsrw', '몬트(M.O.N.T) - "Bae" [Official Music Video]', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5713, 'UCpjRrRDaEdAQK311HQJYsrw', '몬트(M.O.N.T) - ''대한민국만세'' [Official music video]', '2026-08-04T01:41:14.081294');
@@ -4339,9 +4336,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (572
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5722, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T Special Stage in Spain - Princesas', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5723, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T Special Stage in Paris - Papaoutai', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5724, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T Live in Nagaland, India 2018# The Aftermovie.', '2026-08-04T01:41:14.081294');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5725, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T몬트 - 사귈래말래(Will you be my girlfriend) Dance practice ver.', '2026-08-04T01:41:14.081294');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5726, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T(몬트) - "사귈래 말래" Tough dance practice ver.', '2026-08-04T01:41:14.081294');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5727, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T(몬트) - "사귈래 말래" Music Video', '2026-08-04T01:41:14.081294');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5725, 'UCpjRrRDaEdAQK311HQJYsrw', 'M.O.N.T(몬트) - "사귈래 말래" Music Video', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5728, 'UCpjRrRDaEdAQK311HQJYsrw', 'MONT 몬트 - ''Sorry'' official Music Video', '2026-08-04T01:41:14.081294');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5729, 'UCQT2CDn_eV3kpWp5lCszOAA', 'ANS - Wonderland(원더랜드) MV', '2026-08-04T01:41:15.088871');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5730, 'UCQT2CDn_eV3kpWp5lCszOAA', '[Special Clip] ANS ''Say My Name'' Dance Practice (한복 ver.)', '2026-08-04T01:41:15.088871');
@@ -7707,7 +7702,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (104
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10412, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Jin Won(진원) _ like a lie(장난) (Prod. 2soo)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10413, 'UCO6E0ddL7e1iC_2DC7Po42w', '[MV] THE BOYZ(더보이즈) _ D.D.D', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10415, 'UCsVpgRB8YHLWA0ZrkhtHvTA', '[MV] SUNMI(선미) _ LALALAY(날라리)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10416, 'UCpjRrRDaEdAQK311HQJYsrw', '[MV] M.O.N.T(몬트) _ Rock Paper Scissors(가위바위보)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10417, 'UCce16kLoyQ1LnfzjU2Zqt2Q', '[MV] G-reyish(그레이시) _ KKILI KKILI(끼리끼리)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10419, 'UCQT2CDn_eV3kpWp5lCszOAA', '[MV] ANS _ Wonderland', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10420, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] JuniorChef(주니어셰프) _ Situation (Feat. June One)', '2026-08-04T01:49:23.205854');
