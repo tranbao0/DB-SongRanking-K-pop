@@ -3949,19 +3949,15 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (536
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5365, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''INTRO+Attent!on+FLY!'' Dance Practice (서울가요대상 ver.)', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5366, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''FLY!'' Dance Practice (Pilot ver.)', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5368, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''INTRO+Heaven Smiles'' Dance Practice (ASEA ver.)', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5369, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ‘PUSH BACK’ Performance Video #2', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5370, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ‘PUSH BACK’ Performance Video #1', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5371, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''Rising Sun (순수)'' Dance Practice (가요대제전 ver.)', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5372, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''제멋대로 찬란하게'' Dance Practice (Fix ver.)', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5373, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''제멋대로 찬란하게 + PUSH BACK'' Dance Practice (MMA ver.)', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5375, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''Candy'' Dance Practice (Christmas ver.)', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5376, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''PUSH BACK'' Dance Practice (Fix ver.)', '2026-08-04T01:40:26.779483');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5376, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ‘PUSH BACK’ Performance Video #1', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5378, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''1theK Choreography by IDID'' Dance Practice (Fix ver.)', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5380, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ‘STEP IT UP’ Performance in LA', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5381, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ''STEP IT UP'' Dance Practice (Fix ver.)', '2026-08-04T01:40:26.779483');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5381, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID 아이딧 ‘STEP IT UP’ Performance in LA', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5382, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'Debut’s Plan : NewKids Special Stage ‘우주를 이대로’ (Full ver.)ㅣFINAL LIVE CLIP🔴', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5383, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'Debut’s Plan : NewKids Special Stage ‘ImPerfect’ (Full ver.)ㅣFINAL LIVE CLIP🔴', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5384, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'Debut’s Plan : NewKids Special Stage 「편지가 된 일기」 (Full ver.)ㅣSEMI FINAL LIVE CLIP🔴', '2026-08-04T01:40:26.779483');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5383, 'UC4Jxwum4U7lwpgdyPX0NvvA', '뉴키즈가 직접 그린 노래 그림ㅣ「ImPerfect」 그림 MV', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5385, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'NewKids 「둘만 아는 PASSWORD」 Lyric Video', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5386, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'NewKids 「너를 향한 내 설렘 STEP UP」 Lyric Video', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5387, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'NewKids 「STICKY BOMB」 Lyric Video', '2026-08-04T01:40:26.779483');
@@ -3971,8 +3967,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (539
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5391, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'Debut’s Plan : NewKids 「편지가 된 일기」 MV', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5392, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'NewKids 「DWN」 Lyric Video', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5393, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'NewKids 「New A.G.K.」 Lyric Video', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5394, 'UC4Jxwum4U7lwpgdyPX0NvvA', '뉴키즈가 직접 그린 노래 그림ㅣ「ImPerfect」 그림 MV', '2026-08-04T01:40:26.779483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5395, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'Debut’s Plan : 「ImPerfect」 Performance Video', '2026-08-04T01:40:26.779483');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5396, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ‘REDRED'' Live Performance @ 2026 Weverse Con Festival', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5397, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ‘FaSHioN’ + ‘REDRED’ + ‘What You Want’ Live Performance @ KYUNG HEE UNIV.', '2026-08-04T01:40:31.175821');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5398, 'UCZMYvSPulDSUdx7bdtTFdrg', 'CORTIS (코르티스) ‘YOUNGCREATORCREW’ Live Performance @ KOREA UNIV.', '2026-08-04T01:40:31.175821');
@@ -8563,7 +8557,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (116
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11677, 'UCfbYNlxgLuKJXQZEhkMmaCQ', 'izna イズナ 이즈나 - R.I.P.  & METRONOME [Meet On Stage] | KBS WORLD TV 260612', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11679, 'UCJsfO4nKS3_c24zLbF8rT0A', 'ITZY & TAEYONG [Meet On Stage] | KBS WORLD TV 260529', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11680, 'UCiYn3zssew9EZwtXvSeqv-g', 'ALPHA DRIVE ONE アルファドライブワン 알파드라이브원 - OMG! [Meet On Stage] | KBS WORLD TV 260529', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11681, 'UC4Jxwum4U7lwpgdyPX0NvvA', 'IDID アイディッド 아이딧 - FLY! [Meet On Stage] | KBS WORLD TV 260529', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11682, 'UCJsfO4nKS3_c24zLbF8rT0A', 'ITZY イッジ 있지 - Motto [Meet On Stage] | KBS WORLD TV 260522', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11683, 'UCcSs_ahfAdcXif9ytpARdfQ', 'NMIXX エンミックス 엔믹스 - Heavy Serenade [Meet On Stage] | KBS WORLD TV 260522', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11695, 'UC6H_3Rv-q8Z23jtMofgPGsw', '82MAJOR エイティートゥーメジャー 에이티투메이저 - Sign [Meet On Stage] | KBS WORLD TV 260501', '2026-08-04T01:51:17.935218');
@@ -8589,7 +8582,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (117
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11739, 'UCtKtCiaWRz-d3EZn2xd1mdA', '[4K 60p Dolby Vision] RESCENE リセンヌ - LOVE ATTACK STAGE W for Chungnam | KBS WORLD TV', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11741, 'UCwc9eSwp1MAoToS9QUTRpDw', '[🌎ENG Lyrics] STAYC (스테이씨) - I WANT IT | KBS WORLD TV 250801', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11742, 'UCO6E0ddL7e1iC_2DC7Po42w', '[🌎ENG Lyrics] THE BOYZ (더보이즈) - Stylish | KBS WORLD TV 250801', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11743, 'UC4Jxwum4U7lwpgdyPX0NvvA', '[🌎ENG Lyrics] IDID (아이딧) - STEP IT UP | KBS WORLD TV 250725', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11744, 'UCWFMjDuWKlct0jy89k2kkRA', '[🌎ENG Lyrics] VIVIZ (비비지) - La La Love Me | KBS WORLD TV 250725', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11752, 'UCFipx49muiJ8-d2YsnLlNVw', 'SUPER JUNIOR 슈퍼주니어 ''Express Mode'' Dance Practice', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11753, 'UC-6L6QIx3M6O_ROf7CP-pJg', '[🌎ENG Lyrics] H1-KEY (하이키) - Summer Was You | KBS WORLD TV 250711', '2026-08-04T01:51:17.935218');
