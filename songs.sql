@@ -10580,7 +10580,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (146
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14642, 'UCoQIdt0bWPv3-_xuybJvTjQ', '넬(NELL) "3인칭의 필요성" Official MV', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14643, 'UC3SyT4_WLHzN7JmHQwKQZww', 'IU ''관객이 될게 (I stan U)'' Live Clip (2024 IU HEREH WORLD TOUR CONCERT IN SEOUL)', '2026-08-05T07:50:48.947530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14644, 'UCw-HcGlT9V7ErYfoAPvem4A', 'Girl''s Day(걸스데이) ''Oh! my god'' Official MV', '2026-08-05T07:50:49.599483');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14645, 'UCeUgLKBHMTjpi2p4J1LbDoQ', '[M/V] 2023 김완선-YELLOW | 파리여행Ver | Travel in Paris', '2026-08-05T07:50:49.387807');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14646, 'UCnxbO5NL6FOaPFh-B2PSo_g', 'live in practice studio', '2026-08-05T07:50:49.536329');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14648, 'UCuis1ZmbYTt5GP6yszCC0EQ', '베리굿(BerryGood) - ''ANGEL'' 안무 영상 (Dance Practice)', '2026-08-05T07:50:49.593984');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14649, 'UCaO6TYtlC8U5ttz62hTrZgg', 'DAY6 "I Wait(아 왜)" M/V', '2026-08-05T07:50:49.329788');
@@ -11272,7 +11271,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (156
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15626, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V] 수안 (Swan) - Rough (영화 ''즐거운 나의 집'' Special Track. 5)', '2026-08-05T07:50:49.055371');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15627, 'UCy09Uze1QeJPWycuOMPhjsw', 'HYO 효연 ''Picture'' Performance Video', '2026-08-05T07:50:49.646358');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15628, 'UCxPnE6w_xDKKABa5PqvPRoQ', '먼데이 키즈(Monday Kiz) 이진성(Lee Jin Sung) - 한 사람 때문에(Because Of One Person) M/V', '2026-08-05T07:50:49.638153');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15633, 'UCeUgLKBHMTjpi2p4J1LbDoQ', '[M/V] 김완선 KIMWANSUN - Can only feel', '2026-08-05T07:50:49.387807');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15634, 'UC3lz95UPhKJW1aS3_za6SuQ', '후이(HUI) & 키노(KINO) - ''The Greatest Wall'' (Lyrics Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15635, 'UCUT58qBbE4Y3Y4FClOJOfrg', '[#GWSN_NOW] 민주의 Dance Practice ''Sexy Dirty Love - Demi Lovato'' (Choreography by Jojo Gomez)', '2026-08-05T07:50:49.249077');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15637, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[MV] 허영지(Hur Young Ji) - 추억시계 Music Video', '2026-08-05T07:50:49.055371');
