@@ -9449,7 +9449,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (136
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13642, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 안녕하신가영 - 꿈 속 (feat. 마인드유)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13643, 'UCepFAcPmJZz46lJN5gdv1Cg', '미료(MIRYO) 사랑해 사랑해(Feat. 써니_소녀시대) M/V', '2026-08-05T07:50:49.397305');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13645, 'UCzIrJF-paJrXpvdYpS5LnTw', 'TEEN TOP (틴탑) _ 술 마시지마 (Don`t drink) M/V', '2026-08-05T07:50:49.659669');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13648, 'UCa9FjC0Z0tMTLO1UAkPK5Wg', '선예(SUNYE) "Just A Dancer" Dance Practice with Dabin X Lia Kim', '2026-08-05T07:50:49.303530');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13648, 'UCa9FjC0Z0tMTLO1UAkPK5Wg', '[MV] 선예(SUNYE) "Just A Dancer"', '2026-08-05T07:50:49.303530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13649, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'NCT 127 「Neo Zone」 ''Day Dream (白日夢)'' #5 (Official Audio)', '2026-08-05T07:50:49.481227');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13650, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '안예은 (AHN YEEUN) - 영겁의 시간 (게임 ''천지겁(天地劫)'' OST) Official M/V', '2026-08-05T07:50:49.055371');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13652, 'UCHGJwrjlY6rmZJInxRmiztA', '강다니엘(KANGDANIEL) - 2U M/V', '2026-08-05T07:50:49.104709');
@@ -9600,7 +9600,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (138
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13841, 'UCTamE9g1cVy7hz4Q1bE56cQ', '전효성(JunHyoSeong) - 굿나잇키스(Good-night Kiss) New choreography', '2026-08-05T07:50:49.244250');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13842, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '원써겐 (1sagain) - 밤새도록 하고 싶은 말들 (Feat. 앤씨아) [Music Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13845, 'UCBpzJvEhkemwMOkYLq9yUsA', 'NICHKHUN (From 2PM) "Umbrella" M/V', '2026-08-05T07:50:49.025064');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13846, 'UCa9FjC0Z0tMTLO1UAkPK5Wg', '[MV] 선예(SUNYE) "Just A Dancer"', '2026-08-05T07:50:49.303530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13847, 'UCsVxMjz5rEFZ9OxNmOrFvpQ', '[M/V] 레인즈(RAINZ) - TURN IT UP', '2026-08-05T07:50:49.582840');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13848, 'UC3lz95UPhKJW1aS3_za6SuQ', '(여자)아이들((G)I-DLE) - ''LATATA'' (Choreography Practice Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13851, 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Kim Nam Joo (김남주) ''Bird'' MV', '2026-08-05T07:50:49.497702');
@@ -12331,7 +12330,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (180
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18097, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V] 김민울 - 아직은 놓지 못하는가 봐 (드라마 ''단죄'' OST Trace. 06)', '2026-08-05T07:50:49.055371');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18098, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '원써겐 (1sagain), 수안 (Swan) - 아무도 될 수 없다는 게 [Music Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18100, 'UC5OwlwvsVmf_lXHguB6OYFw', 'KARD - Pivot (Inst.) (Official Audio)', '2026-08-05T07:50:48.964302');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18101, 'UCa9FjC0Z0tMTLO1UAkPK5Wg', '뮤지컬 루쓰 MV "사랑은 아름다워" - 선예&김다현 (Love is Magnificent! Musical "Ruth")', '2026-08-05T07:50:49.303530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18104, 'UCUuyrV8JDv5UAMW2StsL-NA', '[M/V] NU''EST W(뉴이스트 W) - I Don''t Care (with Spoonz)', '2026-08-05T07:50:49.252931');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18105, 'UCji4MHZnUaijm2s3tpHOlJg', '백퍼센트(100%)_나 같은 놈(Guy like me) MV FULL', '2026-08-05T07:50:49.474232');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18106, 'UCSy5l865pfrmUCdpOyMqLpQ', 'HENRY LAU - ''JUST FOR THE NIGHT'' Official Visualizer', '2026-08-05T07:50:49.235964');
