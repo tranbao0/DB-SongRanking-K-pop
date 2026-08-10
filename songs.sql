@@ -3752,7 +3752,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (534
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5351, 'UCxUunHoL1gLzK_3m21bSUAA', '[Official Audio] 밤의 메아리 / Echo of the Night (Official Ver.)', '2026-08-04T01:40:16.186598');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5352, 'UCStX7ZS-N4xLuLiX5b_Y4lw', 'USPEER (유스피어) ''WICKED GAME'' MV', '2026-08-04T01:40:18.775505');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5353, 'UCStX7ZS-N4xLuLiX5b_Y4lw', 'USPEER (유스피어) ''ZOOM'' MV', '2026-08-04T01:40:18.775505');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5355, 'UCStX7ZS-N4xLuLiX5b_Y4lw', 'USPEER (유스피어) 2025 SBS 가요대전 Summer ''ZOOM'' Dance Practice', '2026-08-04T01:40:18.775505');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5356, 'UCStX7ZS-N4xLuLiX5b_Y4lw', 'USPEER (유스피어) ''Telepathy'' Dance Practice', '2026-08-04T01:40:18.775505');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5357, 'UCStX7ZS-N4xLuLiX5b_Y4lw', 'USPEER (유스피어) MEGA STAGE Clip #2 : Lil Nas X : Industry Baby', '2026-08-04T01:40:18.775505');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5358, 'UCStX7ZS-N4xLuLiX5b_Y4lw', 'USPEER (유스피어) MEGA STAGE Clip #1 : OH MY GIRL - 살짝 설렜어 (Nonstop)', '2026-08-04T01:40:18.775505');
@@ -5274,15 +5273,12 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (776
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7767, 'UCZFglJIUsaCPRE_3yzr8zzg', '赤頬思春期(BOL4) - 好きだと言って [Official Audio]', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7768, 'UCZFglJIUsaCPRE_3yzr8zzg', '[MV] 볼빨간사춘기(BOL4) - 별 보러 갈래? Official M/V', '2026-08-04T01:45:16.161285');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7773, 'UCs8mykFbrWX0BiyYKyX718Q', 'SoRi (소리) × Folded Dragons - "I Am Not Alone" Official Performance Music Video', '2026-08-04T01:45:17.423254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7774, 'UCs8mykFbrWX0BiyYKyX718Q', 'SoRi (소리) × Folded Dragons - "I Am Not Alone" dance practice @1Million Dance Studio', '2026-08-04T01:45:17.423254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7775, 'UCs8mykFbrWX0BiyYKyX718Q', 'SoRi(소리) - 터치 ''Touch (Feat. BASICK)'' Official MV', '2026-08-04T01:45:17.423254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7777, 'UCs8mykFbrWX0BiyYKyX718Q', '[Official MV] CoCo(코코) "Sugar Cake"Feat. Microdot  MV FULL VER.', '2026-08-04T01:45:17.423254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7778, 'UCs8mykFbrWX0BiyYKyX718Q', 'CoCoSoRi (코코소리) "Mi Amor"  Choreography Practice Video', '2026-08-04T01:45:17.423254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7779, 'UCs8mykFbrWX0BiyYKyX718Q', '[Official MV] CoCoSoRi (코코소리) "Mi Amor" MV FULL VER. (EN/ZH/ES/FR/BG/PT/VI/JA/HE/KO/FI/EL subs)', '2026-08-04T01:45:17.423254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7780, 'UCs8mykFbrWX0BiyYKyX718Q', '[Official MV]  CoCo - 오락가락해 (Wishy Washy)-ES sub-', '2026-08-04T01:45:17.423254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7781, 'UCs8mykFbrWX0BiyYKyX718Q', '[Official MV] 코코소리 CocoSori - 절묘해(exquisite!)', '2026-08-04T01:45:17.423254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7782, 'UCs8mykFbrWX0BiyYKyX718Q', '코코소리 CoCoSoRi - 다크서클 Dark Circle 안무영상 Dance Practice (HANBOK ver.)', '2026-08-04T01:45:17.423254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7783, 'UCs8mykFbrWX0BiyYKyX718Q', '[Official MV] 코코소리 CoCoSoRi - 다크서클 DarkCircle', '2026-08-04T01:45:17.423254');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7782, 'UCs8mykFbrWX0BiyYKyX718Q', '[Official MV] 코코소리 CoCoSoRi - 다크서클 DarkCircle', '2026-08-04T01:45:17.423254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7785, 'UConh1BwKagscq7EAP2Vng-g', 'ちゃんみな - ハレンチ (Official Music Video) -', '2026-08-04T01:45:19.128037');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7786, 'UConh1BwKagscq7EAP2Vng-g', 'ちゃんみな - 美人 (Official Music Video) -', '2026-08-04T01:45:19.128037');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7787, 'UConh1BwKagscq7EAP2Vng-g', 'ちゃんみな - FLIP FLAP (Official Music Video)', '2026-08-04T01:45:19.128037');
@@ -9476,7 +9472,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (136
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13694, 'UCbxYZzVHUrv-AhR6KZzGo0A', 'KARA - 루팡(Lupin) M/V', '2026-08-05T07:50:49.358014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13696, 'UCpUi7Q2h31gH7Kyliw_iu6A', 'Min - Boyfriend (Dance practice)', '2026-08-05T07:50:49.562015');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13697, 'UCuis1ZmbYTt5GP6yszCC0EQ', '베리굿 하트하트 - 난리가 난리가 났네 (Crazy, gone crazy) MV', '2026-08-05T07:50:49.593984');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13698, 'UCPENYtHg4Xhmm6oX8zaQA7Q', '태연 TAEYEON ''Weekend'' MV Commentary with 헤.메.스 쌤', '2026-08-05T07:50:49.177991');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13700, 'UC8qO5racajmy4YgPgNJkVXg', '프로미스나인 (fromis_9) ''Feel Good (SECRET CODE)'' M/V', '2026-08-05T07:50:49.005490');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13702, 'UCwW6D9G9hegNPKYrQ0zivvQ', '정승환 DS ''에필로그 (EPILOGUE)'' : MV Sketch Film | Jung Seung Hwan DS  ''EPILOGUE''', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13703, 'UCwW6D9G9hegNPKYrQ0zivvQ', '박새별 Park Sae Byul ‘또 사랑은 오겠지’ (Official Audio)', '2026-08-05T07:50:49.611912');
