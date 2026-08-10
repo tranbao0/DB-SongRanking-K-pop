@@ -4738,11 +4738,10 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (683
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6840, 'UCxuZNOyjmFDN2ZtSk81LErg', '다혜(Dahye) ‘Lemon Cherry Bomb’ MV', '2026-08-04T01:43:44.699571');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6841, 'UCxuZNOyjmFDN2ZtSk81LErg', '다혜 - 이대로 Visualizer', '2026-08-04T01:43:44.699571');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6842, 'UCxuZNOyjmFDN2ZtSk81LErg', '다혜 - 이별은 처음이라서 Visualizer', '2026-08-04T01:43:44.699571');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6843, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[DIA]다이아 - "감싸줄게요(Hug U)" Dance Practice', '2026-08-04T01:43:45.793523');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6844, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[DIA]다이아 - 우와(WOOWA) (Choreography ver.)', '2026-08-04T01:43:45.793523');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6843, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[MV] DIA(다이아) _ Hug U(감싸줄게요)', '2026-08-04T01:43:45.793523');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6844, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[MV] DIA(다이아) _ WOOWA(우와)', '2026-08-04T01:43:45.793523');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6845, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[DIA]다이아 - "눈부셨던 날" Official Music Video', '2026-08-04T01:43:45.793523');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6846, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[DIA YEBIN] 다이아 예빈 - "Yes I Know" Official Music Video', '2026-08-04T01:43:45.793523');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6847, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[DIA]다이아 - "감싸줄게요(Hug U)" M/V Commentary', '2026-08-04T01:43:45.793523');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6849, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[DIA EUNICE] Pussycat Dolls - Buttons (Cover) | (Performance ver.)', '2026-08-04T01:43:45.793523');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6850, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[DIA EUNICE] Billie Eilish - bad guy (Cover) | (Performance ver.)', '2026-08-04T01:43:45.793523');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (6851, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[DIA YEBIN] Zico - SoulMate (Cover) | (Audio ver.)', '2026-08-04T01:43:45.793523');
@@ -6750,7 +6749,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (977
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9780, 'UC8ApPB1oJZSBvGi-bqSPAmg', '[MV] Youngjae(영재), YERIN(예린) _ Colors', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9782, 'UCj-dtq6jHfj4_fufifPzMEQ', 'ONEWE(원위) ''기어이 또 (Still Here)'' MV', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9785, 'UCl6QWaTNqfu6mUSj2Rpcl2w', '[MV] mimiirose _ Rose', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9786, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[MV] DIA(다이아) _ The blinding past(눈부셨던 날)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9787, 'UCpUi7Q2h31gH7Kyliw_iu6A', '[MV] HWANG MIN HYUN(황민현) _ Again(다시 만나는 날에)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9788, 'UC-Dt221EKI3IlVRapNydByw', '[MV] Zia(지아),Huh Gak(허각) _ Drunken Night(술이 뭐길래)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9790, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] Chuu(츄) _ ONE AND A HALF(일과 이분의 일)', '2026-08-04T01:49:23.205854');
@@ -7145,7 +7143,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (102
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10271, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] SSaW(봄여름가을겨울) _ People All Change(사람들은 모두 변하나봐) (Concert for The One)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10272, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] SSaW(봄여름가을겨울) _ Beauty(미인) (Concert for The One)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10273, 'UCK5C7EGM0AX7_nV0v9IfioA', '[Lyric Video] M1NU _ Wings(날개) (Feat. BIG Naughty (서동현)) (Prod. SEONG GUK(성국))', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10274, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[MV] DIA(다이아) _ Hug U(감싸줄게요)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10275, 'UCVaIiqzfKQsi7Qw4-X8TmmA', '[MV] WJSN(우주소녀) _ BUTTERFLY', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10276, 'UC8vm0EzlH9mRHwnTLILpQjQ', '[MV] N.Flying(엔플라잉) _ Oh really.(아 진짜요.)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10277, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Jang Hye Jin(장혜진), Han Dong Geun(한동근) _ West Sea(서쪽 바다) LIVE CLIP', '2026-08-04T01:49:23.205854');
@@ -7367,7 +7364,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (105
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10524, 'UC5OwlwvsVmf_lXHguB6OYFw', '[MV] KARD _ Bomb Bomb(밤밤)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10525, 'UCDtL5zQzU2bp_CFF_gjPx-Q', '[MV] MOMOLAND(모모랜드) _ I''m So Hot', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10526, 'UCUT58qBbE4Y3Y4FClOJOfrg', '공원소녀(GWSN) - Growing~ for Groo MV', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10527, 'UCU22DE6WbPoOoXwvZBvLK7Q', '[MV] DIA(다이아) _ WOOWA(우와)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10528, 'UCPo532dDHpbKVhJyJseLVbw', '[MV] LEEGIKWANG(이기광) _ Don''t Close Your Eyes (D.C.Y.E) (Feat. Kid Milli)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10529, 'UCUT58qBbE4Y3Y4FClOJOfrg', '공원소녀(GWSN) - Pinky Star(RUN) MV', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10530, 'UCuLG9UmnqeR9MchwoAGBXvA', 'Winners of 체리블렛(Cherry Bullet) ''Q&A'' Choreography Cover Contest', '2026-08-04T01:49:23.205854');
