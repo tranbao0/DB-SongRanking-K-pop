@@ -4871,8 +4871,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (711
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7113, 'UC7iqA31KsHtVZ3L_riYR9BQ', '[Special Clip] YEZI(예지) - ''Secreto'' (Performance Ver.)', '2026-08-04T01:44:15.546838');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7114, 'UC7iqA31KsHtVZ3L_riYR9BQ', 'YEZI(예지) - ''Raining All Night'' MV', '2026-08-04T01:44:15.546838');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7116, 'UC7iqA31KsHtVZ3L_riYR9BQ', 'YEZI(예지) -''Home (Fenner Remix)’ MV', '2026-08-04T01:44:15.546838');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7118, 'UC7iqA31KsHtVZ3L_riYR9BQ', '[Story MV] 예지(YEZI) - ''My Gravity''', '2026-08-04T01:44:15.546838');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7119, 'UC7iqA31KsHtVZ3L_riYR9BQ', 'YEZI(예지) - ‘My Gravity’ MV', '2026-08-04T01:44:15.546838');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7118, 'UC7iqA31KsHtVZ3L_riYR9BQ', 'YEZI(예지) - ‘My Gravity’ MV', '2026-08-04T01:44:15.546838');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7120, 'UC9SeHmbiXijHuEcnmzCVxcQ', '[쩡''s MV] Precious🌟기적은 가까이있어 (자작곡)', '2026-08-04T01:44:17.072393');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7121, 'UC9SeHmbiXijHuEcnmzCVxcQ', '[ 쩡''s MV ] 지금 올해의 첫 눈꽃을 바라보며 ❄️ (눈의꽃 cover)', '2026-08-04T01:44:17.072393');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7122, 'UCZqY2yIsAM9wh3vvMwKd27g', 'ASTRO 아스트로 문빈&산하 - Bad Idea M/V', '2026-08-04T01:44:22.482675');
