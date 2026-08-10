@@ -2372,12 +2372,11 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (325
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3253, 'UC4Bjgi3Gd4bP8jkKhBj2eTw', 'N-SONIC 2ND SINGLE ALBUM "Lie" Dance Version 1', '2026-08-04T01:33:43.065091');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3256, 'UCK5C7EGM0AX7_nV0v9IfioA', '[WINGS] ''Hair Short'' 안무버젼 (Choreography ver.)', '2026-08-04T01:33:44.008932');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3257, 'UCq9TpLVIr4uCZgo83fpnYoQ', '''삐에로는 우리보고 웃지'' Lyric Video | 이수정(LEE SU JEONG)', '2026-08-04T01:33:45.413549');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3258, 'UCq9TpLVIr4uCZgo83fpnYoQ', '[Live Clip] ''COSMOS'' in 울산동구 | 이수정(LEE SU JEONG)', '2026-08-04T01:33:45.413549');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3258, 'UCq9TpLVIr4uCZgo83fpnYoQ', '''Cosmos'' Lyric Video | 이수정(LEE SU JEONG)', '2026-08-04T01:33:45.413549');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3259, 'UCq9TpLVIr4uCZgo83fpnYoQ', '''달을 걸어서'' Lyric Video | 이수정(LEE SU JEONG)', '2026-08-04T01:33:45.413549');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3260, 'UCq9TpLVIr4uCZgo83fpnYoQ', '''진작에 헤어질 걸 그랬어'' Lyric Video | 이수정(LEE SU JEONG)', '2026-08-04T01:33:45.413549');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3261, 'UCq9TpLVIr4uCZgo83fpnYoQ', '''체온'' Lyric Video | 이수정(LEE SU JEONG)', '2026-08-04T01:33:45.413549');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3262, 'UCq9TpLVIr4uCZgo83fpnYoQ', '''거울'' Lyric Video | 이수정(LEE SU JEONG)', '2026-08-04T01:33:45.413549');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3263, 'UCq9TpLVIr4uCZgo83fpnYoQ', '''Cosmos'' Lyric Video | 이수정(LEE SU JEONG)', '2026-08-04T01:33:45.413549');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3264, 'UCQB9WopIbwmBs48FM6BrfIQ', '[MV] 에디킴 (Eddy Kim) - 팔당댐(Feat. 빈지노) Dam ver.', '2026-08-04T01:33:46.259596');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3265, 'UC4fGYf1YTRcFtSZyX1odeZw', 'JJCC FREEDOM MV 공개', '2026-08-04T01:33:47.579875');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3267, 'UC4fGYf1YTRcFtSZyX1odeZw', '[MV] JJCC - 오늘 한 번', '2026-08-04T01:33:47.579875');
