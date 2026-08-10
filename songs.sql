@@ -2691,9 +2691,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (370
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3707, 'UCDi_DeMQ2EM2UbjCM62awcw', 'Serendipity Stage ’Who’s Next’ 교차 편집', '2026-08-04T01:34:49.385581');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3708, 'UCDi_DeMQ2EM2UbjCM62awcw', 'Lapillus ’INTRO+Who''s Next'' Dance Practice (2023 AAA.ver)', '2026-08-04T01:34:49.385581');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3709, 'UCDi_DeMQ2EM2UbjCM62awcw', 'Lapillus ''ULALA'' Dance Practice (Dramatizing ver.)', '2026-08-04T01:34:49.385581');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3710, 'UCDi_DeMQ2EM2UbjCM62awcw', 'Lapillus ''Who''s Next'' Dance Practice (FIX ver.)', '2026-08-04T01:34:49.385581');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3711, 'UCDi_DeMQ2EM2UbjCM62awcw', 'Lapillus ''GRATATA'' Dance Practice (FIX ver.)', '2026-08-04T01:34:49.385581');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3713, 'UCDi_DeMQ2EM2UbjCM62awcw', 'Lapillus ''HIT YA!'' Dance Practice (FIX ver.)', '2026-08-04T01:34:49.385581');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3715, 'UCpG7OL3gE5KIQvIhWdzWeEw', 'BLANK2Y(블랭키) ''FUEGO(Burn it up)'' M/V', '2026-08-04T01:34:50.895648');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3716, 'UCpG7OL3gE5KIQvIhWdzWeEw', 'BLANK2Y(블랭키) ''Thumbs Up'' ENG Ver Performance Video', '2026-08-04T01:34:50.895648');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3717, 'UCpG7OL3gE5KIQvIhWdzWeEw', 'BLANK2Y(블랭키) ''Touch'' Performance Video', '2026-08-04T01:34:50.895648');
