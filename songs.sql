@@ -3039,8 +3039,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (426
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4270, 'UCOnqUzQeSyCLwk1Z2Bk3-uA', 'KandiSilkWayStar | Live Performance | EP03 ''Kesh meni'' (Original song by ORDA)', '2026-08-04T01:36:38.717368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4271, 'UCOnqUzQeSyCLwk1Z2Bk3-uA', 'KandiSilkWayStar | Live Performance | EP02 ''Happy'' (Original song by Pharrell Williams)', '2026-08-04T01:36:38.717368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4272, 'UCOnqUzQeSyCLwk1Z2Bk3-uA', 'KandiSilkWayStar | Live Performance | EP01 ''Playground'' (Original song by Kandis)', '2026-08-04T01:36:38.717368');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4273, 'UCOnqUzQeSyCLwk1Z2Bk3-uA', 'Kandis | ''Alice'' Live in the room Behind [SUB]', '2026-08-04T01:36:38.717368');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4274, 'UCOnqUzQeSyCLwk1Z2Bk3-uA', 'KandiSessions | ''Alice'' Live in the room', '2026-08-04T01:36:38.717368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4275, 'UCOnqUzQeSyCLwk1Z2Bk3-uA', 'KandiSessions | ''BF'' Live in FAH', '2026-08-04T01:36:38.717368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4276, 'UCKDEv25BLSa7Ph2aNaBDiMQ', '미니마니(MINIMANI) ''신고할거야(LOCK HIM UP)'' MV', '2026-08-04T01:36:41.411020');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4277, 'UCKDEv25BLSa7Ph2aNaBDiMQ', '미니마니M (MINIMANI M) ''까맣게 타버린 내 맘(HEARTBREAK)'' MV', '2026-08-04T01:36:41.411020');
@@ -3352,7 +3350,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (473
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4738, 'UCGmfrZj3SSKTcVTSQEE-O5g', '[MV] High Tension  - Chemistry', '2026-08-04T01:38:04.006997');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4739, 'UCGmfrZj3SSKTcVTSQEE-O5g', '[MV] High Tension - High Mode', '2026-08-04T01:38:04.006997');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4740, 'UCGmfrZj3SSKTcVTSQEE-O5g', '[MV] High Tension - Trust Me', '2026-08-04T01:38:04.006997');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4741, 'UCGmfrZj3SSKTcVTSQEE-O5g', '[Special Project] Join our next music video !!! (English, Spanish, Turkish SUB)', '2026-08-04T01:38:04.006997');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4742, 'UCGmfrZj3SSKTcVTSQEE-O5g', '[MV] High Tension - Ready For', '2026-08-04T01:38:04.006997');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4743, 'UCGmfrZj3SSKTcVTSQEE-O5g', 'High Tension - Infectious [MV]', '2026-08-04T01:38:04.006997');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4744, 'UCGmfrZj3SSKTcVTSQEE-O5g', 'High Tension - Cray [MV]', '2026-08-04T01:38:04.006997');
