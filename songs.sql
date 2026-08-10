@@ -2434,8 +2434,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (332
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3328, 'UCNBqgJYMhqRm9HFvl2a3fzw', '[MV] 달수빈(DALsooobin)-눈 닮은 눈(Eyes like snow)', '2026-08-04T01:34:00.195753');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3329, 'UCNBqgJYMhqRm9HFvl2a3fzw', '[M/V] DALsooobin(달수빈) - DIVE (다이브)', '2026-08-04T01:34:00.195753');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3330, 'UCNBqgJYMhqRm9HFvl2a3fzw', '[DALsooobin] NIKITA - Katchup (Eng ver) MV', '2026-08-04T01:34:00.195753');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3331, 'UCNBqgJYMhqRm9HFvl2a3fzw', '[DALsooobin] ''Katchup'' 안무영상 Dance practice', '2026-08-04T01:34:00.195753');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3332, 'UCNBqgJYMhqRm9HFvl2a3fzw', '[MV] DALsooobin(달수빈)-Katchup(케첩)', '2026-08-04T01:34:00.195753');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3331, 'UCNBqgJYMhqRm9HFvl2a3fzw', '[MV] DALsooobin(달수빈)-Katchup(케첩)', '2026-08-04T01:34:00.195753');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3333, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'IRENE 아이린 ''Like A Flower'' Dance Practice', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3334, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'Red Velvet 레드벨벳 ''Feel My Rhythm'' Stage Video', '2026-08-04T01:34:04.432132');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3335, 'UCk9GmdlDTBfgGRb7vXeRMoQ', 'IRENE, SEULGI, KARINA, WINTER ''Chu~♡'' (f(x)) Cover Stage @SMTOWN LIVE 2025-26', '2026-08-04T01:34:04.432132');
@@ -8170,7 +8169,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (119
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11967, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'NCT 127 (엔시티 127) - Meaning of Love [Lyrics] | KBS WORLD TV 240719', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11972, 'UC-6L6QIx3M6O_ROf7CP-pJg', 'H1-KEY (하이키) - Let It Burn [Lyrics] | KBS WORLD TV 240712', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11982, 'UCift-vAgTZ78TjyrHBhkGhQ', 'RIIZE (라이즈) - Boom Boom Bass [Lyrics] | KBS WORLD TV 240704', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11988, 'UC91GO3fs8uYWbJz1PBP92Ww', 'Candy Shop (캔디샵) - Don''t Cry [Lyrics] | KBS WORLD TV 240628', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12000, 'UCCRb6nYKaT8tzLA8CwDdUtw', 'NAYEON(TWICE) - ABCD [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12013, 'UCK5fO9Q2gitao0M5yQvPnvw', 'Jay Park (박재범) - Taxi Blurr (Ft. Natty) - [Lyrics] | KBS WORLD TV 240531', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12015, 'UCNJofNT5w33_mycys970x8g', 'HYOLYN(효린) ''바다보러갈래 (SEE SEA)'' Official MV', '2026-08-04T01:51:17.935218');
@@ -8183,7 +8181,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (120
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12037, 'UCift-vAgTZ78TjyrHBhkGhQ', 'RIIZE (라이즈) - Impossible [Lyrics] | KBS WORLD TV 240426', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12040, 'UCift-vAgTZ78TjyrHBhkGhQ', 'RIIZE (라이즈) - Love 119 [Lyrics] | KBS WORLDTV 240105', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12041, 'UCKunGiPbDRvEq8GhnQTkh5g', 'Wendy (웬디) - Wish You Hell [Lyrics] | KBS WORLD TV 240322', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12044, 'UC91GO3fs8uYWbJz1PBP92Ww', 'Candy Shop (캔디샵) - Good Girl [Lyrics] | KBS WORLD TV 240412', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12048, 'UC0gpUnoyhu44aS3-NxYs7rg', 'SEVENTEEN (세븐틴) - Super [Lyrics] | KBS WORLD TV 230428', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12049, 'UCRm-0JVuUFh5HV7NGG7qXlQ', 'CRAVITY (크래비티) - C''est La Vie [Lyrics] | KBS WORLD TV 240412', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12064, 'UCXhj2pPWvONXmvgHX5wllCA', 'Stray Kids (스트레이키즈) - LALALALA (樂) [Lyrics] | KBS WORLD TV 231110', '2026-08-04T01:51:17.935218');
