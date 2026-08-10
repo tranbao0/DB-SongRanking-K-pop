@@ -5980,12 +5980,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (880
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8806, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) – 별꽃동화 (Twinkle Twinkle) MV', '2026-08-04T01:47:34.027254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8807, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) – Que Sera Sera(케세라세라) MV', '2026-08-04T01:47:34.027254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8808, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) | ''illang(Firework)'' Dance Practice', '2026-08-04T01:47:34.027254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8809, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) | 3rd Mini Album ''illang(Firework)'' MV', '2026-08-04T01:47:34.027254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8810, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) | 꽃이 피었습니다 (BLOSSOM) Choreography Video', '2026-08-04T01:47:34.027254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8811, 'UCpmWSme0G0rE3-H-SFL34iw', '[세로캠] 아일리원(ILY:1) - "Que Sera Sera(케세라세라)" Choreography 한복 ver.', '2026-08-04T01:47:34.027254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8813, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) l "사랑아 피어라(Love in Bloom)" Choreography Video (Pajamas ver.) BONUS!', '2026-08-04T01:47:34.027254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8814, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) l "사랑아 피어라(Love in Bloom)" Choreography Video', '2026-08-04T01:47:34.027254');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8816, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) - 사랑아 피어라(Love in Bloom) MV', '2026-08-04T01:47:34.027254');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8813, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) - 사랑아 피어라(Love in Bloom) MV', '2026-08-04T01:47:34.027254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8817, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) l Pre-Release "AZALEA(아젤리아)" Choreography Video', '2026-08-04T01:47:34.027254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8818, 'UCpmWSme0G0rE3-H-SFL34iw', '아일리원(ILY:1) l 이선희 - 인연 Dance Cover (VIXX N Performance ver.)', '2026-08-04T01:47:34.027254');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8819, 'UCbCyYn2M_1ccicwj-KU7t0Q', 'CLASSy(클라씨) ''눈물이 난 채로 걷는 게 나다운 거라서''_Tear drop M/V', '2026-08-04T01:47:39.228876');
@@ -9611,7 +9607,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (137
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13780, 'UCuis1ZmbYTt5GP6yszCC0EQ', '베리굿(BerryGood) - ANGEL MV', '2026-08-05T07:50:49.593984');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13781, 'UCBlc_bHXd4h_iIzjnPTREpw', '[SHINWONHO] ''Trust me'' MV', '2026-08-05T07:50:49.020417');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13782, 'UCwW6D9G9hegNPKYrQ0zivvQ', '적재 ''너 없이도'' (Official Audio)', '2026-08-05T07:50:49.611912');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13783, 'UCcADqTjMyMol8B8mWm9n6rA', 'SECHSKIES - BEHIND THE ‘COME BACK STAGE’', '2026-08-05T07:50:49.362075');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13784, 'UCJ_sOiMLKpEH39gESJCPmlw', '나인뮤지스[9MUSES] - 경리 X 최낙타 "봄봄" MV', '2026-08-05T07:50:49.131010');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13785, 'UCHs6VoM3HaRxaRlnvdtzDZQ', 'A.C.E (에이스) - TAKE ME HIGHER MV', '2026-08-05T07:50:49.120949');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13786, 'UCYDmx2Sfpnaxg488yBpZIGg', 'IVE 아이브 ''After LIKE'' MV', '2026-08-05T07:50:49.289014');
