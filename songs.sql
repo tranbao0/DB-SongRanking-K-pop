@@ -6921,7 +6921,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (101
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10132, 'UCiM8arBZ-GyuBFG3wy6fEgw', '[MV] HwaSa(화사) _ Play With Life', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10133, 'UC3SyT4_WLHzN7JmHQwKQZww', '[MV] IU(아이유) _ Celebrity', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10134, 'UC5cVWAEzenhFyup2kRcouhQ', '[MV] Raina(레이나), Ryu Sera(류세라), DALsooobin(달수빈), Gayoung(가영), Soyul(소율), 나다, 정유진 _ We Are The One', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10135, 'UC5cVWAEzenhFyup2kRcouhQ', '[MV] Raina(레이나), Ryu Sera(류세라), DALsooobin(달수빈), Gayoung(가영), Soyul(소율), 나다, 정유진 _ Finale', '2026-08-04T01:49:23.205854');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10135, 'UC5cVWAEzenhFyup2kRcouhQ', '''Finale'' Dance Practice | 아임레이나', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10136, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] One Punch(원펀치) _ 멍한 오후', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10137, 'UC2EeIV6pzZDIAgp8hV_MGew', '[MV] Golden Child(골든차일드) _ Burn It(안아줄게)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (10138, 'UCsV2Muttx7rV9s6mtHHwhHw', '[MV] MINSEO(민서) _ Who’s with me?(나랑 놀 사람)', '2026-08-04T01:49:23.205854');
@@ -8627,7 +8627,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (125
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12552, 'UCxXgIeE5hxWxHG6dz9Scg2w', 'RAIN/Bi] 1st - Bad Guy M/V Full version [2002.05.13]', '2026-08-05T07:50:49.645007');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12555, 'UC3lz95UPhKJW1aS3_za6SuQ', 'CLC(씨엘씨) - ''아니야(No oh oh)'' MV (Performance Ver.)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12556, 'UCGLXVdGDgXoUgDZnxCNPRog', '강다니엘(KANGDANIEL) -  Electric Shock  MV', '2026-08-05T07:50:49.083452');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12557, 'UC5cVWAEzenhFyup2kRcouhQ', '''Finale'' Dance Practice | 아임레이나', '2026-08-05T07:50:48.968137');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12558, 'UCrN0o_aXofgjNGIMXM1Lsxw', '[김장훈 김희철] 이별참나답다 공식 MV _ KimJangHoon & Super Junior Heelchul', '2026-08-05T07:50:49.569201');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12559, 'UCa9FjC0Z0tMTLO1UAkPK5Wg', 'MV “That’s me” 소녀램프라디오ost', '2026-08-05T07:50:49.303530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12560, 'UCop_-8RXaAEpatMq7scX_Gg', '''Get Ready'' Dance Practice Video | 하성운', '2026-08-05T07:50:49.552681');
