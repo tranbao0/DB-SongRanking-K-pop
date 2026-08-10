@@ -3606,7 +3606,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (515
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5158, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN - ''THRILLER'' Performance Video', '2026-08-04T01:39:33.275397');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5160, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN - ''숨(ZOOM)'' Dance Practice (Fix ver.)', '2026-08-04T01:39:33.275397');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5161, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN - ''HURRICANE'' Dance Practice (Fix ver.)', '2026-08-04T01:39:33.275397');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5164, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN - ''BADVILLAIN'' Dance Practice (Fix ver.)', '2026-08-04T01:39:33.275397');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5164, 'UCh0KpQuSJ9m0DaENZmnYwzw', '[MV] BADVILLIAN(배드빌런) _ BADVILLAIN', '2026-08-04T01:39:33.275397');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5165, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN - ''야호(BADTITUDE)'' Live Clip', '2026-08-04T01:39:33.275397');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5168, 'UCfbYNlxgLuKJXQZEhkMmaCQ', 'izna ''METRONOME'' MV', '2026-08-04T01:39:39.866264');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5169, 'UCfbYNlxgLuKJXQZEhkMmaCQ', 'izna(이즈나) ''R.I.P.'' Dance Practice (Fix ver.)', '2026-08-04T01:39:39.866264');
@@ -6349,7 +6349,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (939
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9396, 'UC-qYkzKFdekoEniRu_FS3zg', '(MV)오마이걸(OH MY GIRL)_비밀정원(Secret Garden)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9397, 'UCCGZK5dPJk6p6x2n6obqULg', '[MV] Weki Meki(위키미키) _ CoinciDestiny', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9400, 'UCdzXSux7OnRD1Cml-DQ416Q', '[MV] INFINITE(인피니트) _ Flower (Official Live Clip)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9401, 'UCh0KpQuSJ9m0DaENZmnYwzw', '[MV] BADVILLIAN(배드빌런) _ BADVILLAIN', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9402, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Jin uk(진욱) _ One star(별 하나)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9405, 'UCK5fO9Q2gitao0M5yQvPnvw', '[MV] BM _ Nectar (Feat. Jay Park(박재범))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9406, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Hyewon Jin(혜원진) _ Nothing Value', '2026-08-04T01:49:23.205854');
@@ -8168,7 +8167,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (118
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11878, 'UC69q_Edsjk-e_3fG0ntqu2A', '[ENG/IND] 2AM TALK & STAGE (The Seasons) | KBS WORLD TV 250110', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11880, 'UCyDd_CdcEtQk-jbmrBhBl5w', 'IRENE (아이린) - Like A Flower [Lyrics] | KBS WORLD TV 241206', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11882, 'UCCRb6nYKaT8tzLA8CwDdUtw', 'TWICE (트와이스) - Strategy [Lyrics] | KBS WORLD TV 241206', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11884, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN (배드빌런) - ZOOM [Lyrics] | KBS WORLD TV 241206', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11900, 'UCwc9eSwp1MAoToS9QUTRpDw', 'STAYC (스테이씨) - GPT [Lyrics] | KBS WORLD TV 241115', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11910, 'UCJsfO4nKS3_c24zLbF8rT0A', 'ITZY (있지) - Imaginary Friend [Lyrics] | KBS WORLD TV 241108', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11923, 'UCJsfO4nKS3_c24zLbF8rT0A', 'ITZY (있지) - GOLD [Lyrics] | KBS WORLD TV 241004', '2026-08-04T01:51:17.935218');
@@ -8186,7 +8184,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (119
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11972, 'UC-6L6QIx3M6O_ROf7CP-pJg', 'H1-KEY (하이키) - Let It Burn [Lyrics] | KBS WORLD TV 240712', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11982, 'UCift-vAgTZ78TjyrHBhkGhQ', 'RIIZE (라이즈) - Boom Boom Bass [Lyrics] | KBS WORLD TV 240704', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11988, 'UC91GO3fs8uYWbJz1PBP92Ww', 'Candy Shop (캔디샵) - Don''t Cry [Lyrics] | KBS WORLD TV 240628', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11998, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN (배드빌런) - BADVILLAIN [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12000, 'UCCRb6nYKaT8tzLA8CwDdUtw', 'NAYEON(TWICE) - ABCD [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12013, 'UCK5fO9Q2gitao0M5yQvPnvw', 'Jay Park (박재범) - Taxi Blurr (Ft. Natty) - [Lyrics] | KBS WORLD TV 240531', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12015, 'UCNJofNT5w33_mycys970x8g', 'HYOLYN(효린) ''바다보러갈래 (SEE SEA)'' Official MV', '2026-08-04T01:51:17.935218');
@@ -11263,7 +11260,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (163
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16353, 'UCRvzFS75A4NtZvhRQAd2u0A', 'MINZY (공민지) - Wild Side Performance video', '2026-08-05T07:50:49.225490');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16354, 'UCdk_-wGLorR0-81Nxj0w_VA', '김준수(XIA) ‘Slowly’ Live Clip (2026 XIA 6TH ASIA TOUR CONCERT ''GRAVITY'')', '2026-08-05T07:50:49.375930');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16355, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V] 로시 (Rothy) - 아직 그 꿈에 (일러스트 뮤직 콜라보 with 키크니 8)', '2026-08-05T07:50:49.055371');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16356, 'UCLg6pf9WliqkolDz1Ip52gA', '''STRESS'' COMEBACK STAGE 첫 컴백무대 쇼챔피언 대기실 BTS Video | EXP EDITION  이엑스피 에디션', '2026-08-05T07:50:49.153428');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16358, 'UCeU5qTuBiqTU5z-hyL6WITQ', 'G-DRAGON - GYRO-DROP (Official Audio)', '2026-08-05T07:50:49.383791');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16359, 'UCaO6TYtlC8U5ttz62hTrZgg', 'Xdinary Heroes "Happy Death Day" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16360, 'UCO6E0ddL7e1iC_2DC7Po42w', '더보이즈 (THE BOYZ) 2025 MBC 가요대제전 ''INTRO'' Dance Practice', '2026-08-05T07:50:49.168153');
