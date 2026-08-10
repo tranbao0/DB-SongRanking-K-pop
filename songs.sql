@@ -5612,8 +5612,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (828
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8286, 'UCIGW3eg-eTJtIzsBApiJGAw', 'NIK(니크)｜"Universe" Official M/V', '2026-08-04T01:46:19.948714');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8287, 'UCIGW3eg-eTJtIzsBApiJGAw', 'NIK(니크)｜"Santa Monica" Official M/V', '2026-08-04T01:46:19.948714');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8288, 'UCIGW3eg-eTJtIzsBApiJGAw', 'NIK / La Vida Loca (Official Video)', '2026-08-04T01:46:19.948714');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8290, 'UCIGW3eg-eTJtIzsBApiJGAw', '［Road to ZEPP］ NIK日向、K-Stage O!期間限定出演初日!!', '2026-08-04T01:46:19.948714');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8291, 'UCIGW3eg-eTJtIzsBApiJGAw', '[Off_the_NIK] Before shooting MV', '2026-08-04T01:46:19.948714');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8292, 'UCIGW3eg-eTJtIzsBApiJGAw', 'NIK(니크)｜"ANOTOKIE" Official M/V', '2026-08-04T01:46:19.948714');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8294, 'UCIGW3eg-eTJtIzsBApiJGAw', 'NIK(니크)｜"Santa Monica (Japanese Ver.)" Official M/V', '2026-08-04T01:46:19.948714');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8296, 'UCWFMjDuWKlct0jy89k2kkRA', 'VIVIZ (비비지) - ''Love or Die'' Dance Practice', '2026-08-04T01:46:23.685787');
@@ -11915,7 +11913,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (174
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17455, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NEXZ "Hellmate" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17456, 'UC3SyT4_WLHzN7JmHQwKQZww', 'IU ''네모의 꿈'' Live Clip', '2026-08-05T07:50:48.947530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17457, 'UC6Uol9FvyP87eJBWNvyq1FQ', '[SOOYOUNG] 겨울숨 (WINTER BREATH) LIVE CLIP', '2026-08-05T07:50:48.973684');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17458, 'UCqxW9ag8rCtIMfAHvOIEIQA', 'NOW - pickle (Performance Video) cover.', '2026-08-05T07:50:49.564818');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17459, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL - +처음으로(REWIND)170205+ (Official Video)', '2026-08-05T07:50:49.591524');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17461, 'UCepFAcPmJZz46lJN5gdv1Cg', '[MV] 제아 Jea - 겨울 너야 Winter, It''s You', '2026-08-05T07:50:49.397305');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17462, 'UClcbcYLmTpDeuK1EFeqh5uA', 'The Rose (더로즈) – Trauma | Official Video', '2026-08-05T07:50:49.491451');
