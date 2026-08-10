@@ -4112,7 +4112,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (595
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5954, 'UCAiJ79gAil8t-Vbn9LnMJzw', '나띠(NATTY) - ''NINETEEN'' M/V', '2026-08-04T01:41:54.368508');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5955, 'UCAiJ79gAil8t-Vbn9LnMJzw', '[NATTY CHOREOGRAPHY] UMI - Love Affair', '2026-08-04T01:41:54.368508');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5956, 'UCAiJ79gAil8t-Vbn9LnMJzw', '[NATTY CHOREOGRAPHY] Sam Smith - Lay Me Down (2020 ver.)', '2026-08-04T01:41:54.368508');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5958, 'UCAiJ79gAil8t-Vbn9LnMJzw', '[NATTY is NINETEEN] 나띠(NATTY) - ''NINETEEN'' DEBUT STAGE', '2026-08-04T01:41:54.368508');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5959, 'UCAiJ79gAil8t-Vbn9LnMJzw', '[NATTY CHOREOGRAPHY] NCT 127 - Simon Says (Dance Cover)', '2026-08-04T01:41:54.368508');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5960, 'UCNeLbWtlJzTsavMC70zY0dQ', 'WOOAH 우아 - ‘BLUSH'' M/V', '2026-08-04T01:41:58.318303');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5961, 'UCNeLbWtlJzTsavMC70zY0dQ', 'Dance Practice #wooah #SORA #LUCY #MINSEO', '2026-08-04T01:41:58.318303');
