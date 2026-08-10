@@ -9716,7 +9716,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (139
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13948, 'UC5OwlwvsVmf_lXHguB6OYFw', '[Lyric Video] KARD - Medication', '2026-08-05T07:50:48.964302');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13950, 'UCzIrJF-paJrXpvdYpS5LnTw', 'NIEL(니엘) X JUSTHIS(저스디스)_잘 지내? (What''s good?) M/V', '2026-08-05T07:50:49.659669');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13951, 'UCop_-8RXaAEpatMq7scX_Gg', '''그 섬 (Forbidden Island)'' Dance Practice Video | 하성운', '2026-08-05T07:50:49.552681');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13953, 'UCT86dWwZWeJWGQCDzbipU-A', 'LEE HI - ''IT''S OVER'' SBS KpopStar2 Comeback Stage', '2026-08-05T07:50:49.238742');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13953, 'UCT86dWwZWeJWGQCDzbipU-A', 'LEE HI - ''IT''S OVER'' M/V', '2026-08-05T07:50:49.238742');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13954, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V] 베이비블루 (BABY BLUE) - Can''t Stop (언제나 다시 만나 OST Part. 4)', '2026-08-05T07:50:49.055371');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13955, 'UCYDmx2Sfpnaxg488yBpZIGg', '[Dance Practice] 보이프렌드(BOYFRIEND) - 너란여자(OBSESSION) 안무영상', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13957, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - Other People (Official Video)', '2026-08-05T07:50:49.042135');
@@ -10579,7 +10579,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (152
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15209, 'UCwW6D9G9hegNPKYrQ0zivvQ', '정승환 Jung Seung Hwan - ‘옥련동’ / Live Performance', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15210, 'UCXURHJRGr4-EB3l87kcbElw', 'NCT DREAM ''Off The Wall'' (Official Audio)', '2026-08-05T07:50:49.267495');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15211, 'UClcbcYLmTpDeuK1EFeqh5uA', 'The Rose (더로즈) – Childhood | Official Video', '2026-08-05T07:50:49.491451');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15212, 'UCT86dWwZWeJWGQCDzbipU-A', 'LEE HI - ''IT''S OVER'' M/V', '2026-08-05T07:50:49.238742');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15215, 'UCDXkn3VPpnQzWN6Xx3OgVQQ', '[M/V] 채인 (Chaein) - Day by Day (영화 ''열여덟 청춘'' Special Track. 2)', '2026-08-05T07:50:49.055371');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15216, 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Jeong Eun Ji (정은지) ''나에게로 떠나는 여행'' MV', '2026-08-05T07:50:49.497702');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15218, 'UCwZMmIVr07VLAfNcuqg9LZA', '다비치 (DAVICHI) - 매일 크리스마스 (Everyday Christmas) Official MV', '2026-08-05T07:50:49.620486');
