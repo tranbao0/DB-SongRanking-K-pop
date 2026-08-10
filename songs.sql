@@ -635,9 +635,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (107
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1077, 'UCGZqzaAnwEVYAMyQod7I2sA', 'EUNHYUK ‘UP N DOWN’ MV', '2026-08-04T01:31:58.542190');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1080, 'UCGZqzaAnwEVYAMyQod7I2sA', 'SUPER JUNIOR-D&E ‘Go High’ MV', '2026-08-04T01:31:58.542190');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1083, 'UCGZqzaAnwEVYAMyQod7I2sA', 'SUPER JUNIOR-D&E JAPAN Digital Single 『僕らのStory』 Official Lyric Video', '2026-08-04T01:31:58.542190');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1084, 'UCGZqzaAnwEVYAMyQod7I2sA', 'SUPER JUNIOR-D&E "GGB" OFFICIAL DANCE PRACTICE (Fix Ver.)', '2026-08-04T01:31:58.542190');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1086, 'UCGZqzaAnwEVYAMyQod7I2sA', 'SUPER JUNIOR-D&E "GGB" OFFICIAL NEW LYRICS VIDEO', '2026-08-04T01:31:58.542190');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1087, 'UCGZqzaAnwEVYAMyQod7I2sA', 'SUPER JUNIOR-D&E ''지지배(GGB)'' MV', '2026-08-04T01:31:58.542190');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1084, 'UCGZqzaAnwEVYAMyQod7I2sA', 'SUPER JUNIOR-D&E ''지지배(GGB)'' MV', '2026-08-04T01:31:58.542190');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1088, 'UCGZqzaAnwEVYAMyQod7I2sA', 'SUPER JUNIOR-D&E ''ROSE'' MV', '2026-08-04T01:31:58.542190');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1089, 'UCEdc9bL-ketM9H6hIxChEPg', '[Dance Practice] 2세대 아이돌 ''FINALE'' 안무 연습 -filmed and edited by KAI', '2026-08-04T01:32:02.796907');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1090, 'UCEdc9bL-ketM9H6hIxChEPg', '[Digital Single] One More Time Lyrics Video 류세라 디지털싱글', '2026-08-04T01:32:02.796907');
@@ -2399,8 +2397,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (327
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3280, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 그냥가면 어쩌나 official video', '2026-08-04T01:33:49.353134');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3281, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 아이야(iya) official video', '2026-08-04T01:33:49.353134');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3282, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 가지마오 official video', '2026-08-04T01:33:49.353134');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3283, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 천치바보야 official video', '2026-08-04T01:33:49.353134');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3284, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 천치바보야 Lyrics', '2026-08-04T01:33:49.353134');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3283, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 천치바보야 Lyrics', '2026-08-04T01:33:49.353134');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3285, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 가슴 떨릴 때 official video', '2026-08-04T01:33:49.353134');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3286, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 못 견디게 official video', '2026-08-04T01:33:49.353134');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3287, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 오빠는 몰라 official video', '2026-08-04T01:33:49.353134');
