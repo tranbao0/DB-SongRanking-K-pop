@@ -5879,17 +5879,15 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (850
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8502, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) ‘XL (Extra Love)’ MV', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8503, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) KICK-START MV', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8504, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN’(아이칠린) ‘Siren’ MV', '2026-08-04T01:46:46.468971');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8505, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN’(아이칠린) ‘Draw (MY TIME)’ MV', '2026-08-04T01:46:46.468971');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8506, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) ''꼭꼭 숨어라 (Play Hide & seek)'' M/V', '2026-08-04T01:46:46.468971');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8505, 'UC7IR4SfiQGtmLKzSnC7CYww', '[MV] ICHILLIN''(아이칠린) _ Draw', '2026-08-04T01:46:46.468971');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8506, 'UC7IR4SfiQGtmLKzSnC7CYww', '[MV] ICHILLIN''(아이칠린) _ Play Hide & Seek(꼭꼭 숨어라)', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8507, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN’(아이칠린) ''GOT’YA'' M/V', '2026-08-04T01:46:46.468971');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8508, 'UC7IR4SfiQGtmLKzSnC7CYww', '[CHILLIN’ TIME] ‘Official’ Dance Practice (2024 Christmas ver.) 💖🎄', '2026-08-04T01:46:46.468971');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8509, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) ‘Official’ MV', '2026-08-04T01:46:46.468971');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8508, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) ‘Official’ MV', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8510, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) ON MY LIPS MV', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8511, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) ''DEMIGOD'' MV', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8513, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) La Luna(달의 아이) DANCE PRACTICE', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8515, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN’(아이칠린) ‘Alarm’ MV', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8516, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN’(아이칠린) ‘Random Beat'' Dance Practice (Draft Ver.)', '2026-08-04T01:46:46.468971');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8518, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) l ''La Luna(달의 아이)'' Dance Practice (Dance Break Remix ver.)', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8521, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN''(아이칠린) ''FRESH'' M/V', '2026-08-04T01:46:46.468971');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8522, 'UCnUAyD4t2LkvW68YrDh7fDg', 'NMIXX(엔믹스) “Heavy Serenade” Stage Practice', '2026-08-04T01:46:54.020428');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8523, 'UCnUAyD4t2LkvW68YrDh7fDg', 'NMIXX(엔믹스) “Crescendo” Dance Practice', '2026-08-04T01:46:54.020428');
@@ -6625,7 +6623,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (958
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9581, 'UC0gpUnoyhu44aS3-NxYs7rg', '[MV] JOSHUA(조슈아) (SEVENTEEN), HOSHI(호시) (SEVENTEEN) _ SHINGIRU(신기루)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9582, 'UCxXgIeE5hxWxHG6dz9Scg2w', '[MV] V.O.S _ Love Rain(사랑비)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9583, 'UCs29NQY8SdvtjhxYxvy3Grg', '[MV] SOYOU(소유) _ ALOHA (Feat. Bora(보라))', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9584, 'UC7IR4SfiQGtmLKzSnC7CYww', '[MV] ICHILLIN''(아이칠린) _ KICK-START(킥스타트)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9585, 'UC69BwS3bTHSVsv8mrg0muqw', '[MV] MAMAMOO+(마마무+) _ Save Me(지구에 혼자 남게 된다면)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9586, 'UC-Fnix71vRP64WXeo0ikd0Q', '[MV] IVE(아이브) _ I WANT', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9587, 'UCX4uTPyZkp1d0ogkNNp8LtA', '[MV] Sandara Park(산다라박) _ FESTIVAL', '2026-08-04T01:49:23.205854');
@@ -6750,7 +6747,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (974
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9754, 'UCepFAcPmJZz46lJN5gdv1Cg', '[MV] Brown eyed Girls(브라운아이드걸스) _ SECOND', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9755, 'UCepFAcPmJZz46lJN5gdv1Cg', '[MV] ZoPD(조PD), Brown eyed Girls(브라운아이드걸스) _ Hold the line', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9756, 'UC_tzz4dbs-OxjdrxxSRU45A', '[MV] IM, Yuri, Narsha(IM, 유리, 나르샤) _ Be My 1004 (Feat. 나르샤)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9757, 'UC7IR4SfiQGtmLKzSnC7CYww', '[MV] ICHILLIN''(아이칠린) _ Draw', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9758, 'UC8ApPB1oJZSBvGi-bqSPAmg', '[MV] JUKJAE(적재) _ Lights(빛) (Feat. Yerin Baek(백예린))', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9759, 'UC-Dt221EKI3IlVRapNydByw', '허각 (HUHGAK) ‘압구정로데오’ LLL Live Clip', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9760, 'UCZqY2yIsAM9wh3vvMwKd27g', '[MV] Cha Eun-Woo(차은우 (ASTRO)) _ Love Sailing(항해)', '2026-08-04T01:49:23.205854');
@@ -6817,7 +6813,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (984
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9849, 'UCsV2Muttx7rV9s6mtHHwhHw', '[MV] MINSEO(민서) _ #Self_Trip(내 맘대로)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9850, 'UCs29NQY8SdvtjhxYxvy3Grg', '[MV] SOYOU(소유) _ Business (Feat. BE''O)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9851, 'UCiYn3zssew9EZwtXvSeqv-g', '[MV] JO YEON HO(조연호) _ From The One(하나로부터 시작된 우리)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9852, 'UC7IR4SfiQGtmLKzSnC7CYww', '[MV] ICHILLIN''(아이칠린) _ Play Hide & Seek(꼭꼭 숨어라)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9854, 'UCdzXSux7OnRD1Cml-DQ416Q', '[THE ORIGIN] EP.06 STAGE | TEAM B ‘BTD’ (INFINITE) | THE ORIGIN - A, B, Or What? | 2022.04.23', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9856, 'UCmW1Pq56lA-k-GWpX1z8WPg', '[MV] Apink(에이핑크) _ I want you to be happy(나만 알면 돼)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9858, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Kwak Jin Eon(곽진언) _ Yours(그대의 것)', '2026-08-04T01:49:23.205854');
