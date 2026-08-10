@@ -3075,7 +3075,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (424
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4252, 'UCTmx5ntaaBTrzThDw_exaMg', 'X:IN (엑신) ‘ACHA(%)’ DANCE PRACTICE', '2026-08-04T01:36:35.571894');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4254, 'UCTmx5ntaaBTrzThDw_exaMg', 'X:IN (엑신) ''NEVER SORRY'' M/V', '2026-08-04T01:36:35.571894');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4255, 'UCTmx5ntaaBTrzThDw_exaMg', 'X:IN (엑신) ''WITHDRAW'' Performance Video', '2026-08-04T01:36:35.571894');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4261, 'UCTmx5ntaaBTrzThDw_exaMg', 'X:IN (엑신) KEEPING THE FIRE M/V ''100만 뷰'' 축하 영상', '2026-08-04T01:36:35.571894');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4262, 'UCTmx5ntaaBTrzThDw_exaMg', 'X:IN (엑신) ''Who Am I’ Performance Video', '2026-08-04T01:36:35.571894');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4263, 'UCOnqUzQeSyCLwk1Z2Bk3-uA', 'Kandis | ''Playground'' Official M/V', '2026-08-04T01:36:38.717368');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (4264, 'UCOnqUzQeSyCLwk1Z2Bk3-uA', 'Kandis | ''Alice'' Lyric Video', '2026-08-04T01:36:38.717368');
@@ -8290,7 +8289,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (117
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11752, 'UCFipx49muiJ8-d2YsnLlNVw', 'SUPER JUNIOR 슈퍼주니어 ''Express Mode'' Dance Practice', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11753, 'UC-6L6QIx3M6O_ROf7CP-pJg', '[🌎ENG Lyrics] H1-KEY (하이키) - Summer Was You | KBS WORLD TV 250711', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11769, 'UCJsfO4nKS3_c24zLbF8rT0A', '[🌎ENG Lyrics] ITZY (있지) - Girls Will Be Girls | KBS WORLD TV 250620', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11780, 'UCTmx5ntaaBTrzThDw_exaMg', '[🌎ENG Lyrics] X:IN (엑신) - Attention Seeker | KBS WORLD TV 250530', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11782, 'UCyDd_CdcEtQk-jbmrBhBl5w', '[🌎ENG Lyrics] IRENE & SEULGI (아이린 & 슬기) - TILT | KBS WORLD TV 250530', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11783, 'UCift-vAgTZ78TjyrHBhkGhQ', '[🌎ENG Lyrics] RIIZE (라이즈) - Fly Up | KBS WORLD TV 250530', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11784, 'UCritGVo7pLJLUS8wEu32vow', 'i-dle (아이들) ''Good Thing'' Official Music Video', '2026-08-04T01:51:17.935218');
