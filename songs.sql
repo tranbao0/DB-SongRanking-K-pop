@@ -596,7 +596,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (103
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1037, 'UC8ezR7kE4zVbRi-DxN6nzjw', '김성규 (KIM SUNG KYU) ''Dreaming'' [Official Audio]', '2026-08-04T01:31:45.347009');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1038, 'UC8ezR7kE4zVbRi-DxN6nzjw', '김성규 (KIM SUNG KYU) ''그림'' [Official Audio]', '2026-08-04T01:31:45.347009');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1039, 'UC8ezR7kE4zVbRi-DxN6nzjw', '김성규 (KIM SUNG KYU) ''Over It'' [Official Audio]', '2026-08-04T01:31:45.347009');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1040, 'UC8ezR7kE4zVbRi-DxN6nzjw', '[Official Video] 김성규 (KIM SUNG KYU) ''Over It'' Pre-Release', '2026-08-04T01:31:45.347009');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1041, 'UC8ezR7kE4zVbRi-DxN6nzjw', '[Official Live Clip] 김성규(Kim Sung Kyu) ''바람이 분다(The Wind Is Blowing)‘', '2026-08-04T01:31:45.347009');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1042, 'UC8ezR7kE4zVbRi-DxN6nzjw', '[Special Clip] 김성규(Kim Sung Kyu) ‘I Dare You’ Dance Practice LV Ⅱ Concert ver.', '2026-08-04T01:31:45.347009');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (1043, 'UCSlRx9W1-ns1agj2_xiXyoQ', 'A Million Dreams Lyrics Young Angels Choir & Orchestra Zipper Hall 2023', '2026-08-04T01:31:46.945017');
@@ -3928,8 +3927,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (560
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5605, 'UCz39fXOBeGVe6OGUUL6v7Og', '3YE(써드아이) - STALKER | M/V', '2026-08-04T01:41:01.870215');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5608, 'UCz39fXOBeGVe6OGUUL6v7Og', '2020│3YE TRIANGLE PERFORMANCE SET', '2026-08-04T01:41:01.870215');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5609, 'UCz39fXOBeGVe6OGUUL6v7Og', '하은(3YE) - 첫눈 오는 날(Be there)(feat.딘딘) | LIVE CLIP', '2026-08-04T01:41:01.870215');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5610, 'UCz39fXOBeGVe6OGUUL6v7Og', '3YE(써드아이) - ON AIR / DIY M/V (Produced by 3YE)', '2026-08-04T01:41:01.870215');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5611, 'UCz39fXOBeGVe6OGUUL6v7Og', '3YE(써드아이) - ON AIR / CHOREOGRAPHY ver.', '2026-08-04T01:41:01.870215');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5610, 'UCz39fXOBeGVe6OGUUL6v7Og', '3YE(써드아이) - ON AIR / CHOREOGRAPHY ver.', '2026-08-04T01:41:01.870215');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5612, 'UCz39fXOBeGVe6OGUUL6v7Og', '3YE(써드아이) - YESSIR | M/V', '2026-08-04T01:41:01.870215');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5616, 'UCz39fXOBeGVe6OGUUL6v7Og', '3YE(써드아이)- ''QUEEN''(퀸) M/V', '2026-08-04T01:41:01.870215');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5618, 'UCz39fXOBeGVe6OGUUL6v7Og', 'MY OH MY & WOW. | choreography by 3YE(써드아이) YUJI(유지) | Camila Cabello & Post Malone', '2026-08-04T01:41:01.870215');
@@ -5492,10 +5490,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (806
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8062, 'UC2dshAPWPLAOdNKl_Aglmhw', 'T1419 "아수라발발타(ASURABALBALTA)" Dance Practice (''Keep your hat on!'' ver.)', '2026-08-04T01:45:51.935518');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8063, 'UC2dshAPWPLAOdNKl_Aglmhw', 'T1419 "KHALID - Talk" Dance Cover Performance Video', '2026-08-04T01:45:51.935518');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8064, 'UC2dshAPWPLAOdNKl_Aglmhw', 'T1419 "ROW" Dance Practice', '2026-08-04T01:45:51.935518');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8065, 'UC2dshAPWPLAOdNKl_Aglmhw', 'T1419 "Dracula" Dance Practice ver.3', '2026-08-04T01:45:51.935518');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8066, 'UC2dshAPWPLAOdNKl_Aglmhw', 'T1419 Dracula Dance Practice ver.2', '2026-08-04T01:45:51.935518');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8067, 'UC2dshAPWPLAOdNKl_Aglmhw', 'T1419 "Dracula" Dance Practice ver.1', '2026-08-04T01:45:51.935518');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8068, 'UC2dshAPWPLAOdNKl_Aglmhw', 'T1419 "Dracula" M/V', '2026-08-04T01:45:51.935518');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8065, 'UC2dshAPWPLAOdNKl_Aglmhw', 'T1419 "Dracula" M/V', '2026-08-04T01:45:51.935518');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8069, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Mine (DASH Remix) (Official Audio)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8070, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Mine (Channel Tres Remix) (Official Audio)', '2026-08-04T01:45:54.035420');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (8071, 'UCVBd2J4W-a_pJNk2OvKzSWw', 'AUDREY NUNA - Mine (Official Audio)', '2026-08-04T01:45:54.035420');
