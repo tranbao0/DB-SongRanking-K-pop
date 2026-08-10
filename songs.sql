@@ -4074,10 +4074,9 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (573
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5742, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature Debut 4th Anniversary : LIVE CLIP "어젯밤 이야기(Mess With My Mind)"', '2026-08-04T01:41:18.995232');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5743, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature Debut 4th Anniversary : LIVE CLIP "Little Me"', '2026-08-04T01:41:18.995232');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5744, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature(시그니처) - ''Sorry So Sorry'' Dance Practice (FIX ver.)', '2026-08-04T01:41:18.995232');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5748, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature(시그니처) - ''오로라(AURORA)'' Special Dance Practice (FIX ver.)', '2026-08-04T01:41:18.995232');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5748, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature(시그니처) - 오로라(AURORA) M/V', '2026-08-04T01:41:18.995232');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5750, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature Debut 3rd Anniversary : Performance "I''m Okay" (FIX ver.)', '2026-08-04T01:41:18.995232');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5752, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature Debut 3rd Anniversary : LIVE Clip "PALACE" & "PARADE"', '2026-08-04T01:41:18.995232');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5753, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature(시그니처) - 오로라(AURORA) M/V', '2026-08-04T01:41:18.995232');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5758, 'UCaRdmTJgO6w0esJPZUOzXrw', '시그니처(cignature) - Sirius Live Performance', '2026-08-04T01:41:18.995232');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5762, 'UCCwfiPqSomsqZkkmbjPK5wg', 'DKB(다크비) - Flirting X Performance Video', '2026-08-04T01:41:28.099170');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (5763, 'UCCwfiPqSomsqZkkmbjPK5wg', 'DKB(다크비) - What The Hell Performance Video', '2026-08-04T01:41:28.099170');
@@ -6473,7 +6472,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (939
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9395, 'UCkrPHMhmCmFOvO9aJE5-43g', '[MV] Zhoumi(조미), Zhang Li Yin(장리인) _ Please don''t go today(오늘은 가지마)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9396, 'UC-qYkzKFdekoEniRu_FS3zg', '(MV)오마이걸(OH MY GIRL)_비밀정원(Secret Garden)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9397, 'UCCGZK5dPJk6p6x2n6obqULg', '[MV] Weki Meki(위키미키) _ CoinciDestiny', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9399, 'UCaRdmTJgO6w0esJPZUOzXrw', '[MV] cignature(시그니처) _ Poongdung(﻿풍덩)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9400, 'UCdzXSux7OnRD1Cml-DQ416Q', '[MV] INFINITE(인피니트) _ Flower (Official Live Clip)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9401, 'UCh0KpQuSJ9m0DaENZmnYwzw', '[MV] BADVILLIAN(배드빌런) _ BADVILLAIN', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9402, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Jin uk(진욱) _ One star(별 하나)', '2026-08-04T01:49:23.205854');
@@ -8349,7 +8347,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (119
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11967, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'NCT 127 (엔시티 127) - Meaning of Love [Lyrics] | KBS WORLD TV 240719', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11972, 'UC-6L6QIx3M6O_ROf7CP-pJg', 'H1-KEY (하이키) - Let It Burn [Lyrics] | KBS WORLD TV 240712', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11982, 'UCift-vAgTZ78TjyrHBhkGhQ', 'RIIZE (라이즈) - Boom Boom Bass [Lyrics] | KBS WORLD TV 240704', '2026-08-04T01:51:17.935218');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11986, 'UCaRdmTJgO6w0esJPZUOzXrw', 'cignature (시그니처) - Poongdung [Lyrics] | KBS WORLD TV 240628', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11988, 'UC91GO3fs8uYWbJz1PBP92Ww', 'Candy Shop (캔디샵) - Don''t Cry [Lyrics] | KBS WORLD TV 240628', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11998, 'UCh0KpQuSJ9m0DaENZmnYwzw', 'BADVILLAIN (배드빌런) - BADVILLAIN [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12000, 'UCCRb6nYKaT8tzLA8CwDdUtw', 'NAYEON(TWICE) - ABCD [Lyrics] | KBS WORLD TV 240621', '2026-08-04T01:51:17.935218');
