@@ -8437,7 +8437,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (123
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12370, 'UCaO6TYtlC8U5ttz62hTrZgg', 'Bernard Park, Hye Rim(Wonder Girls) "With You(니가 보인다)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12371, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV ] Good bye Luv - Wheesung [2005.09.22]', '2026-08-05T07:50:49.229552');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12372, 'UC6dXhxQtzjlEGauwEGtLuSw', 'U-KNOW 유노윤호 ''Body Language'' Dance Practice', '2026-08-05T07:50:48.976447');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12373, 'UC0Hi7aNozLenAXTXQ1coBzQ', '[MV] 일급비밀 (TST) - 낙원(PARADISE)', '2026-08-05T07:50:48.921431');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12374, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NiziU(니쥬) 「♡Emotion」 M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12375, 'UCrDkAvwZum-UTjHmzDI2iIw', 'PSY - 예술이야(IT''S ART) M/V', '2026-08-05T07:50:49.567035');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12376, 'UCSy5l865pfrmUCdpOyMqLpQ', 'Henry x Far East Movement x Aluna George - Nice Things (Official Audio)', '2026-08-05T07:50:49.235964');
@@ -9170,7 +9169,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (132
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13288, 'UCoQIdt0bWPv3-_xuybJvTjQ', '김성규(Kim Sung Kyu) ''I''m Cold'' MV', '2026-08-05T07:50:49.548375');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13290, 'UCaO6TYtlC8U5ttz62hTrZgg', '2PM "A.D.T.O.Y.(하.니.뿐.)" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13292, 'UCnsQjCVzmEd-YvlQZbo6zCg', '2NE1 - 그리워해요(MISSING YOU) M/V', '2026-08-05T07:50:49.534257');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13293, 'UC0Hi7aNozLenAXTXQ1coBzQ', '[choreography] 일급비밀 (TST) - WAKE UP 안무영상 사복 Ver.', '2026-08-05T07:50:48.921431');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13294, 'UCUuyrV8JDv5UAMW2StsL-NA', '[MV] 2013.08.22 NU''EST The 3rd Mini Album ''Fine Girl''_M/V', '2026-08-05T07:50:49.252931');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13296, 'UCHs6VoM3HaRxaRlnvdtzDZQ', '이동훈&박제업 - 참아본다 M/V', '2026-08-05T07:50:49.120949');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13297, 'UCj-dtq6jHfj4_fufifPzMEQ', '[WE : Dream Chaser] ONEWE(원위) ''Alice'' │Highlight LIVE CLIP', '2026-08-05T07:50:49.468310');
@@ -12281,7 +12279,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (180
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18038, 'UCGOdbVAc5qJ1BV3YoRZaeeA', '길구봉구(GB9) - 다시, 우리(We''d) Music Video', '2026-08-05T07:50:49.089984');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18042, 'UCwW6D9G9hegNPKYrQ0zivvQ', '페퍼톤스(Peppertones) - 몰라요(MOLLAYO: I DON''T KNOW) M/V', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18043, 'UC3SyT4_WLHzN7JmHQwKQZww', '[조각집🎨] ''을의 연애'' IU Live Clip (With WOODZ)', '2026-08-05T07:50:48.947530');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18049, 'UC0Hi7aNozLenAXTXQ1coBzQ', '일급비밀 (TST) - WAKE UP MV 안무영상 Full Ver.', '2026-08-05T07:50:48.921431');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18050, 'UCFBr_RTe9eJPsISi_yPl65g', '원더나인(1THE9) - ''세어봐(Count)'' Official Music Video', '2026-08-05T07:50:49.061940');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18051, 'UCaO6TYtlC8U5ttz62hTrZgg', 'GIRLSET "Tweak" Music Video', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18052, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'NCT 127 ''DJ'' (Official Audio) | Ay-Yo - The 4th Album Repackage', '2026-08-05T07:50:49.481227');
