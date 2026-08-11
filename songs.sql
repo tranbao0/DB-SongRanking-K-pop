@@ -7766,7 +7766,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (112
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11206, 'UCpUi7Q2h31gH7Kyliw_iu6A', '[MV] LEE JONG MIN(이종민) _ Gotta Go(가겠소)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11207, 'UCLkAepWjdylmXSltofFvsYQ', '[MV] BTS(방탄소년단) _ EPILOGUE : Young Forever', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11208, 'UCmW1Pq56lA-k-GWpX1z8WPg', '[MV] Apink(에이핑크) _ The Wave(네가 손짓해주면)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11210, 'UCmDsW_Obqk3XyZwgINdLrYg', '[Mirrored] HISTORY(히스토리) _ Queen Choreography(거울모드 안무영상)_1theK Dance Cover Contest', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11211, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Jin Won(진원) _ Confession of love(고백하는 말)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11212, 'UCJrAMBpZRosiTIGp4dy-sHQ', '[MV] Bracelet _ Breakaway (Feat. ZELO Of B.A.P) (band ver.)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (11213, 'UC-CVBl3-ryi3GtZBXtc2_IA', 'CNBLUE (씨엔블루) – 이렇게 예뻤나 (YOU’RE SO FINE) MV', '2026-08-04T01:49:23.205854');
