@@ -10193,7 +10193,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (147
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14755, 'UCYDmx2Sfpnaxg488yBpZIGg', 'IVE 아이브 ''Accendio'' MV', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14756, 'UC3lz95UPhKJW1aS3_za6SuQ', 'PENTAGON(펜타곤) - ''신토불이(SHA LA LA)'' (Choreography Practice Video)', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14757, 'UCO6E0ddL7e1iC_2DC7Po42w', '더보이즈 (THE BOYZ) 주연&큐&선우 ‘Like I Love You'' Dance Practice｜2025 KBS 가요대축제', '2026-08-05T07:50:49.168153');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14758, 'UCAdBcGoINKGqFybrRljEsAA', '[MVPLAYER] MVP(엠브이피) ''선택해'' Music Video Making', '2026-08-05T07:50:49.016844');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14759, 'UCritGVo7pLJLUS8wEu32vow', '(여자)아이들((G)I-DLE) - ''Allergy'' LIVE CLIP', '2026-08-05T07:50:49.576443');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14760, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NEXZ(넥스지) "Mmchk" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14762, 'UCaO6TYtlC8U5ttz62hTrZgg', 'NEXZ Pre-Release Song "Miracle" Performance Video', '2026-08-05T07:50:49.329788');
@@ -10596,7 +10595,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (153
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15342, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 산이 X 매드클라운(San E X Mad Clown) _ 못먹는 감 (Sour grapes)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15343, 'UCsVpgRB8YHLWA0ZrkhtHvTA', '[Official Lyric Video] 선미(SUNMI) - Black Pearl', '2026-08-05T07:50:49.581339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15345, 'UCoQIdt0bWPv3-_xuybJvTjQ', 'INFINITE "BTD(Before the Dawn) Inst Ver." Official Music Video', '2026-08-05T07:50:49.548375');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15347, 'UCbUprAQrminyRhZ6kkyBf5g', '쥬얼리(Jewelry) :: Hot & Cold Music Video Making.', '2026-08-05T07:50:49.344099');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15348, 'UC2EeIV6pzZDIAgp8hV_MGew', '골든차일드(Golden Child) "내 눈을 의심해 (What Happened?)" Dance Practice', '2026-08-05T07:50:48.942730');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15349, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 사랑은 맛있다♡ -  Wheesung [2007.09.11]', '2026-08-05T07:50:49.229552');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15350, 'UCUT58qBbE4Y3Y4FClOJOfrg', '공원소녀(GWSN) - Recipe ~ for Simon OFFICIAL AUDIO', '2026-08-05T07:50:49.249077');
@@ -12230,7 +12228,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (179
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17977, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '픽보이 (Peakboy) - Kelly [Music Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17978, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - hatemyself (Official Video)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17979, 'UCrDkAvwZum-UTjHmzDI2iIw', 'PSY (ft. HYUNA) - 오빤 딱 내 스타일 M/V', '2026-08-05T07:50:49.567035');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17981, 'UCAdBcGoINKGqFybrRljEsAA', 'MVP(엠브이피) ''선택해(Take It)'' MV Choreography Ver.', '2026-08-05T07:50:49.016844');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17983, 'UCGLXVdGDgXoUgDZnxCNPRog', '강다니엘 (KANGDANIEL)-Losing Myself Concert Live Clip (@2024 KANGDANIEL CONCERT [ACT])', '2026-08-05T07:50:49.083452');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17984, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 Jay Park ''Welcome'' [Official Music Video]', '2026-08-05T07:50:49.141352');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17985, 'UCYDmx2Sfpnaxg488yBpZIGg', '크래비티 (CRAVITY) ''Ohh Ahh'' Performance Video', '2026-08-05T07:50:49.289014');
