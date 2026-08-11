@@ -12399,3 +12399,4 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (182
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18300, 'UCsV2Muttx7rV9s6mtHHwhHw', '[MV] MINSEO(민서) _ Growing Up(성장) (LISTEN 032)', '2026-08-10T08:45:52.535');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18301, 'UCPJAh8PJSgDk1aPsnDsxZ3g', '[MV] AleXa(알렉사) _ Midnight Sun(백야) (Eng ver.) (카카오 웹툰 ''이 결혼은 어차피 망하게 되어있다'' OST Part.1)', '2026-08-11T06:12:55.580');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18302, 'UCdZ26bjV4LnhTTdB1nTAD8w', 'Maywish(메이위시)-스르르(srr) instrumental [Audio]', '2026-08-11T06:16:11.680');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18303, 'UCGLbzguvN00c5-4ZAP6Vnww', '주은 (JUEUN) ''Stay'' (Sped Up / Official Lyric Video)', '2026-08-11T06:18:11.087');
