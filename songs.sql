@@ -236,9 +236,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (452
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (453, 'UC4t_pYSKIhLWFgutdzIK66Q', 'VERIVERY - "도원경 (Shangri-La)" (Original Song by VIXX) Performance Video', '2026-08-04T01:30:25.453493');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (455, 'UC4t_pYSKIhLWFgutdzIK66Q', 'VERIVERY - Alright! Performance Video', '2026-08-04T01:30:25.453493');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (457, 'UC4t_pYSKIhLWFgutdzIK66Q', 'VERIVERY - 불러줘 (Ring Ring Ring) DIY M/V (Produced by VERIVERY)', '2026-08-04T01:30:25.453493');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (462, 'UCJOaa3zUvqfVYQfHD6tj8Ag', '샤플라(ShaFLA) - "뚜루뚜빠라빠" Dance Practice Ver.2', '2026-08-04T01:30:26.486632');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (463, 'UCJOaa3zUvqfVYQfHD6tj8Ag', '샤플라(ShaFLA) - "뚜루뚜빠라빠" Dance Practice', '2026-08-04T01:30:26.486632');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (464, 'UCJOaa3zUvqfVYQfHD6tj8Ag', '샤플라(ShaFLA)  "뚜루뚜 빠라빠"  M/V', '2026-08-04T01:30:26.486632');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (462, 'UCJOaa3zUvqfVYQfHD6tj8Ag', '샤플라(ShaFLA)  "뚜루뚜 빠라빠"  M/V', '2026-08-04T01:30:26.486632');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (465, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY "Not Shy" Dance Practice', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (466, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY "WANNABE" Dance Practice', '2026-08-04T01:30:35.835554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (467, 'UCDhM2k2Cua-JdobAh5moMFg', 'ITZY "ICY" Dance Practice', '2026-08-04T01:30:35.835554');
@@ -4813,7 +4811,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (706
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7067, 'UCSN5ywQds0YaUywVSql1C6Q', '정예인(Yein) - ‘Landing'' M/V', '2026-08-04T01:44:02.707804');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7068, 'UCSN5ywQds0YaUywVSql1C6Q', '정예인(Yein) ''내가 너의 봄이 되어줄게'' Live Clip', '2026-08-04T01:44:02.707804');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7069, 'UCuvGWG4P77X1m3Um19hsD6A', '[UNIQ_圣柱] Sung Joo(성주) - ''你懂就好了'' MV', '2026-08-04T01:44:03.668090');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7070, 'UCFcTm68PF0OQbr3JwX_SRsw', '[SUB] ''너라는 이유'' 뮤비 촬영 Get Ready With Me | ''BUT YOU'' M/V Shoot Get Ready With Me', '2026-08-04T01:44:06.066838');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7071, 'UCx89yX7v37cQ7fchXjqt_mQ', 'MiSO(미소) ''Spotlight'' MV', '2026-08-04T01:44:07.716681');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7072, 'UCx89yX7v37cQ7fchXjqt_mQ', '[MV] MiSO(미소) _ BLESSED(블래스)', '2026-08-04T01:44:07.716681');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (7074, 'UCx89yX7v37cQ7fchXjqt_mQ', '[MV] MiSO(미소) _ ON N ON(온앤온)', '2026-08-04T01:44:07.716681');
@@ -9499,7 +9496,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (137
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13771, 'UCwW6D9G9hegNPKYrQ0zivvQ', '정재형 Jung Jae Hyung - ‘Le Mont’ (Official Audio)', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13775, 'UC76q5di__eRuM1_kMArvKKQ', '서태지(SEOTAIJI) - 크리스말로윈(Christmalo.win) Band Ver. M/V', '2026-08-05T07:50:48.983828');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13776, 'UCaO6TYtlC8U5ttz62hTrZgg', 'DAY6 "I Loved You" M/V', '2026-08-05T07:50:49.329788');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13777, 'UCxMdO8z6xdaT_LvCbdWZE5Q', 'KANGTA 강타 ''Slow Dance'' MV Commentary', '2026-08-05T07:50:49.627443');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13778, 'UCaO6TYtlC8U5ttz62hTrZgg', 'JUNHO (준호) Of 2PM "CANVAS" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13780, 'UCuis1ZmbYTt5GP6yszCC0EQ', '베리굿(BerryGood) - ANGEL MV', '2026-08-05T07:50:49.593984');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13781, 'UCBlc_bHXd4h_iIzjnPTREpw', '[SHINWONHO] ''Trust me'' MV', '2026-08-05T07:50:49.020417');
@@ -9676,7 +9672,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (140
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14007, 'UCj-dtq6jHfj4_fufifPzMEQ', '기욱(GIUK) ''LOVE VIRUS❤ (Feat. SUNWOO) (2050)'' Special MV', '2026-08-05T07:50:49.468310');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14008, 'UCwpmEwAbLPUHH_9y8JazVnA', 'BEAST - ''숨 (Breath)'' (BTS: Music Video)', '2026-08-05T07:50:49.625739');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14010, 'UCb_gdTMC2xeuO1p8lKkZHHQ', '포레스텔라(Forestella) ''Nella Notte'' Lyric Video', '2026-08-05T07:50:49.349956');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14011, 'UCUA04fEHEuuEhlaM7aC5HjQ', '유선호(YOO SEONHO) - 1st mini album "봄, 선호" Audio snippet', '2026-08-05T07:50:49.245745');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14012, 'UCaO6TYtlC8U5ttz62hTrZgg', 'Park Ji Yoon (박지윤) - Can You? (할줄 알어?) (Official Music Video)', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14013, 'UCwW6D9G9hegNPKYrQ0zivvQ', '정승환 ''그런 사람'' (Official Audio)', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (14014, 'UChLhv-ieQocUpEOFv2rJyUA', 'KIMHYUNJOONG (김현중) - NEW WAY 09. PARADISE_Official Audio', '2026-08-05T07:50:49.446912');
