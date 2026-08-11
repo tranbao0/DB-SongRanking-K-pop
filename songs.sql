@@ -2394,7 +2394,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (328
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3289, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 사진첩 official video', '2026-08-04T01:33:49.353134');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3290, 'UCKdOqSsLXwMFyOMf5iy8ADQ', '강혜연 (Kang Hyeyeon) _ 척하면 척 official video', '2026-08-04T01:33:49.353134');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3291, 'UC4qYx0MtuCxz4f0aU6RVFXw', 'EMERGENCY_Y&Z PROJECT/DRUM DUO PROJECT LIVE CLIP', '2026-08-04T01:33:52.481388');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3292, 'UC4qYx0MtuCxz4f0aU6RVFXw', '구독자 5만 달성! 감사합니다+유즈드럼의 팬네임을 지어주세요..!+축하무대(Please give a fanname for you’s drum/Congratulatory stage)', '2026-08-04T01:33:52.481388');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3293, 'UCpIoLNkDt__JCSuIkUy2IYA', '혜린(Hyelin) - My Oh My (Camila Cabello) Cover & Choreography', '2026-08-04T01:33:54.836330');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3296, 'UCJS0K01yC8BmQtSuRdqqo3w', 'Jackson Wang - GBAD (Performance Video)', '2026-08-04T01:33:56.862508');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (3297, 'UCJS0K01yC8BmQtSuRdqqo3w', 'Jackson Wang - Cruel (MV Demo)', '2026-08-04T01:33:56.862508');
