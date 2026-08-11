@@ -11033,7 +11033,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (160
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16091, 'UCnSNrN9e2UlPhLVHS60akuA', 'WONHO 원호 ''CRAZY'' MV', '2026-08-05T07:50:49.503004');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16092, 'UCGOdbVAc5qJ1BV3YoRZaeeA', 'Baek Z Young (백지영) - 여전히뜨겁게 (Still in Love) M/V', '2026-08-05T07:50:49.089984');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16095, 'UCwpmEwAbLPUHH_9y8JazVnA', 'BEAST - ''아름다운 밤이야 (Beautiful Night)'' (Official Music Video)', '2026-08-05T07:50:49.625739');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16096, 'UCowTHOjp47dzNxR8cz83LGA', '이준호 SOLO CONCERT HISTORY : 100th Stage Special Clip', '2026-08-05T07:50:49.554410');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16097, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 Jay Park - ''All Day (Flex) (Feat. HAON(김하온) & 염따) (Prod. By OkayJJack)'' Official MV (ENG/CHN)', '2026-08-05T07:50:49.141352');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16100, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 Jay Park - ''Feng Shui (Prod. By Cha Cha Malone)'' Official Music Video (KOR/CHN)', '2026-08-05T07:50:49.141352');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16101, 'UCYPtgd76D-o15reXD94BIoQ', 'BoA 보아 ''Crazier'' Live Clip', '2026-08-05T07:50:49.295288');
@@ -11913,7 +11912,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (175
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17518, 'UC3lz95UPhKJW1aS3_za6SuQ', 'HyunA(현아) - ''어때? (How''s this?)'' Choreography Practice Video', '2026-08-05T07:50:48.956200');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17519, 'UCwW6D9G9hegNPKYrQ0zivvQ', '적재 ''알아 (With. 나원주)'' (Official Audio)', '2026-08-05T07:50:49.611912');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17521, 'UC5OwlwvsVmf_lXHguB6OYFw', 'BM - STRANGERS _ VISUALIZER', '2026-08-05T07:50:48.964302');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17522, 'UCowTHOjp47dzNxR8cz83LGA', '발라드 감성에서 우당탕탕으로 끝나는 2am M/V 촬영기 · Behind', '2026-08-05T07:50:49.554410');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17523, 'UC76q5di__eRuM1_kMArvKKQ', 'BTS(방탄소년단) - 컴백홈(Come Back Home) M/V', '2026-08-05T07:50:48.983828');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17524, 'UCSskZ5Xy7KIqauRYG_s-rLQ', 'Tiffany Young - Runaway (ft Babyface, Chloe Flower) | Korean Remix Music Video', '2026-08-05T07:50:49.232957');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17528, 'UCK5fO9Q2gitao0M5yQvPnvw', '그레이 Gray ''위험해 Dangerous (feat. 박재범 Jay Park)'' [Official Music Video]', '2026-08-05T07:50:49.141352');
