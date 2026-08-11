@@ -9066,7 +9066,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (131
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13190, 'UCBlc_bHXd4h_iIzjnPTREpw', 'CROSS GENE「BILLION DOLLA」M/V Full ver.', '2026-08-05T07:50:49.020417');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13191, 'UC0D7tPBhxeFxNDUrrT4JBcw', 'BADA[바다] - ''핑(feat.트루디) PING'' - Lua Ver. Official M/V', '2026-08-05T07:50:48.918653');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13192, 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink 에이핑크 ‘Candy’ 안무 연습 영상 (Choreography Practice Video)', '2026-08-05T07:50:49.497702');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13194, 'UCILjsW6iPv90_mLgBSEm3Uw', '니콜(Nicole) - MAMA 안무영상(Dance Practice)', '2026-08-05T07:50:49.124252');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13194, 'UCILjsW6iPv90_mLgBSEm3Uw', '니콜(Nicole) - MAMA Music Video', '2026-08-05T07:50:49.124252');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13195, 'UCaO6TYtlC8U5ttz62hTrZgg', 'GOT7 "Lullaby" M/V', '2026-08-05T07:50:49.329788');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13198, 'UCUT58qBbE4Y3Y4FClOJOfrg', '[#GWSN_NOW] ''Criminal'' Choreography Cover by Miya of Girls in the Park', '2026-08-05T07:50:49.249077');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (13199, 'UCzlpmIJE0yzuc1f4EFQYRJQ', '박지훈(PARK JIHOON) ''Serious'' M/V', '2026-08-05T07:50:49.662439');
@@ -10831,7 +10831,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (157
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15747, 'UCS9uMkZehofiwCx7WcvOIPA', '[MV] 세상이 우릴 갈라도 - Wheesung [2010.07.01]', '2026-08-05T07:50:49.229552');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15749, 'UCa9FjC0Z0tMTLO1UAkPK5Wg', '선예(SUNYE) "Genuine" Dance Practice', '2026-08-05T07:50:49.303530');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15750, 'UCYDmx2Sfpnaxg488yBpZIGg', 'IVE 아이브 ''Off The Record'' MV', '2026-08-05T07:50:49.289014');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15752, 'UCILjsW6iPv90_mLgBSEm3Uw', '니콜(Nicole) - MAMA Music Video', '2026-08-05T07:50:49.124252');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15753, 'UCYDmx2Sfpnaxg488yBpZIGg', '[MV] 케이윌(K.will)-  눈물연못 (영화 웨딩드레스中)', '2026-08-05T07:50:49.289014');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15755, 'UCi00aT1kuoR7QNa45Xnwd7Q', 'FTISLAND - 천둥 M/V', '2026-08-05T07:50:49.453003');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (15756, 'UCuX8lXIexG8dRXFx54CVm2Q', 'CL - +DONE161201+ (Official Video)', '2026-08-05T07:50:49.591524');
@@ -11662,7 +11661,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (170
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17093, 'UCK5fO9Q2gitao0M5yQvPnvw', '박재범 (Jay Park) - ‘Recall’ Official Audio', '2026-08-05T07:50:49.141352');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17096, 'UCD-aVzvsQsFizfMSuUSN9cA', 'Amber Liu - Closed Doors (Audio)', '2026-08-05T07:50:49.042135');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17097, 'UCaO6TYtlC8U5ttz62hTrZgg', '[Nizi Project Season 2] Part 2 - 1st Stage / ソウダイ(SODAI) ♬DJ Got Us Fallin'' In Love', '2026-08-05T07:50:49.329788');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17098, 'UCILjsW6iPv90_mLgBSEm3Uw', '니콜(Nicole) - MAMA 안무영상(Dance Practice) Ver.2', '2026-08-05T07:50:49.124252');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17103, 'UCi00aT1kuoR7QNa45Xnwd7Q', 'FTISLAND - 행복합니다 M/V', '2026-08-05T07:50:49.453003');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17104, 'UCYfHTqPM-bgnBaQqzFjBogQ', '(Live Clip) Def. - 왜그래?(why?)', '2026-08-05T07:50:49.298028');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (17105, 'UCy09Uze1QeJPWycuOMPhjsw', 'HyoYeon_효연_Locking rehearsal _hit the stage', '2026-08-05T07:50:49.646358');
