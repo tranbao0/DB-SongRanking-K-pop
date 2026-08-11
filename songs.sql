@@ -6108,7 +6108,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (909
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9099, 'UCj-dtq6jHfj4_fufifPzMEQ', 'ONEWE(원위) ''관람차 (Ferris wheel)'' MV', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9100, 'UCzEOuYgVya3B0AVM5Q8KbLQ', '[MV] Jeon Yu Jin(전유진) _ If Only In My Dreams(하루만 나의 꿈속에 다녀가세요)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9101, 'UC-Dt221EKI3IlVRapNydByw', '[MV] Huh Gak(허각) _ When the First Snow Falls(첫눈이 오면 잊을 수 있을까)', '2026-08-04T01:49:23.205854');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9102, 'UC_V_FDh1B4-LS_813MjS2tA', '[MV] LATENCY(레이턴시) _ It Was Love(사랑이었는데) (Live Clip)', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9103, 'UC-CVBl3-ryi3GtZBXtc2_IA', 'CNBLUE (씨엔블루) ''Killer Joy'' MV', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9104, 'UC-CVBl3-ryi3GtZBXtc2_IA', 'CNBLUE (씨엔블루) ''그러나 꽃이었다 (Still, a Flower)'' LYRIC VIDEO', '2026-08-04T01:49:23.205854');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (9105, 'UCxXgIeE5hxWxHG6dz9Scg2w', '[MV] Sugar Rain(슈가레인)_ I am a cat(나는 고양이)', '2026-08-04T01:49:23.205854');
