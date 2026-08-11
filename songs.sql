@@ -8788,7 +8788,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (128
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12830, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '픽보이 (Peakboy) - Anywhere [Music Video]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12831, 'UCHGJwrjlY6rmZJInxRmiztA', '[Dance Practice] 강다니엘(KANGDANIEL) - Parade', '2026-08-05T07:50:49.104709');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12834, 'UCwW6D9G9hegNPKYrQ0zivvQ', '이진아 ''캔디 피아니스트'' (Official Audio)', '2026-08-05T07:50:49.611912');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12835, 'UCC-T9oEDks9HX5Pm-66hViQ', '가을로 가는 기차(A train to autumn) - ''네가 있던 계절(That Season You Were In)'' Official Music Video', '2026-08-05T07:50:49.029050');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12837, 'UCGLXVdGDgXoUgDZnxCNPRog', '강다니엘(KANGDANIEL) - Backseat Promises Live Clip', '2026-08-05T07:50:49.083452');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12838, 'UCFBr_RTe9eJPsISi_yPl65g', '*Official MV* [UNB]유앤비 "블랙하트(BLACK HEART)"', '2026-08-05T07:50:49.061940');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (12839, 'UCji4MHZnUaijm2s3tpHOlJg', '[DANCE PRACTICE] ''퇴근길'' 라이브 안무 연습영상', '2026-08-05T07:50:49.474232');
@@ -11051,7 +11050,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (160
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16081, 'UCy09Uze1QeJPWycuOMPhjsw', 'HYO 효연 ''DEEP'' Dance Practice', '2026-08-05T07:50:49.646358');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16083, 'UCsVpgRB8YHLWA0ZrkhtHvTA', '선미(SUNMI) ''Tuberose'' (Official Audio)', '2026-08-05T07:50:49.581339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16086, 'UCuis1ZmbYTt5GP6yszCC0EQ', '[M/V] 베리굿 (Berry Good) - 요즘 너 때문에 난... (Because of you)', '2026-08-05T07:50:49.593984');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16088, 'UCC-T9oEDks9HX5Pm-66hViQ', '가을로 가는 기차(A train to autumn) - ''다시 이별(Farewell Again)'' Official Music Video', '2026-08-05T07:50:49.029050');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16089, 'UCFjKZImEGGPqOz7P9UZ0IlQ', '원써겐 (1sagain), 팻두 (Fatdoo) - 기억을 지워주는 병원2 (Feat.주보라) [Music Video | 4K 리마스터]', '2026-08-05T07:50:49.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16090, 'UCrDkAvwZum-UTjHmzDI2iIw', 'PSY - ''GANJI'' feat. Jessi Performance Video', '2026-08-05T07:50:49.567035');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (16091, 'UCnSNrN9e2UlPhLVHS60akuA', 'WONHO 원호 ''CRAZY'' MV', '2026-08-05T07:50:49.503004');
