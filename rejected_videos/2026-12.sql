@@ -32155,3 +32155,6 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('L
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('TvJUiNzkDQ8', 'UCwW6D9G9hegNPKYrQ0zivvQ', '잠깐 거기 당신‼️ 페퍼톤스 콘서트 안 오면 체포하겠어👀🚔  #페퍼톤스 #PEPPERTONES #OVERDRIVE', '2026-12-01T00:23:06.278307');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('ZXssdxu9Lv4', 'UCesY-UN9tgibpFJ-lw3y_1A', '[제41회 골든디스크어워즈 with MBBank] 개최 고지📣 2027.01.09-01.10 HANOI', '2026-12-01T00:23:07.657662');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('WRnZLgo5DC0', 'UCesY-UN9tgibpFJ-lw3y_1A', '[DAY 1 ARTIST] #KiiiKiii 키키 레전드 무대 복습하며 이번 골디를 기다림…🧎‍♀️', '2026-12-01T00:23:07.657662');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('JxgKHaqFfe8', 'UCpVAQ0XOruoDl64x97LHAHA', '김필(Kim Feel) - 처음 만난 그때처럼 MV 현장 스케치 영상', '2026-12-01T00:30:24.432377');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('z6WwC9nSUnM', 'UCrhgVHA_uAiT9BoGV9qRKvg', 'San E(산이) Mohae모해 M/V 댓글 읽기', '2026-12-01T00:31:07.081311');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('A1aLZO1VAyA', 'UCvPKkNfyatun20bfcXegt1g', '이무진 (LEE MU JIN) - ‘밤무대’ MV / Jacket Behind', '2026-12-01T00:31:40.822222');
