@@ -14382,3 +14382,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (206
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20661, 'UCFPI8MI3zmzTlV4W-oSy-Ig', 'TAEYEON 태연 ''Unspecial'' MV', '2026-12-01T00:32:49.148273');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20662, 'UC4UqcHiuMVMtmerrSayWIQA', '[MV] MIGYO(미교)_이 사랑', '2026-12-01T00:32:56.385261');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20663, 'UCj-dtq6jHfj4_fufifPzMEQ', '[MV] YongHoon(용훈 (ONEWE)) _ Always(늘)', '2026-12-01T00:32:56.385261');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20664, 'UCyazYa-DPYe9QdUFKWl3k_w', '[SPECIAL VIDEO] 황민현 (HWANG MIN HYUN) - ‘Know You Better’ Stage Cam @ 2026 황민현 팬미팅 ‘도원경’', '2026-12-01T23:29:23.455005');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20665, 'UCHD1jo5RhijLfx5-0Ehe_cg', '&TEAM ''Accelerate'' Dance Practice (Fix ver.)', '2026-12-01T23:29:28.612209');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20666, 'UCeQlMQ-4cedE7SNmF5JsdsA', 'LIGHTSUM (ライトサム) - 「メリキス (Merry Kiss)」Dance Performance Video', '2026-12-01T23:29:48.177481');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20667, 'UCHp2q2i85qt_9nn2H7AvGOw', 'NiziU(니쥬) "Jolly Jolly" M/V', '2026-12-01T23:30:07.306213');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20668, 'UCzCedBCSSltI1TFd3bKyN6g', 'EXO-KASE 엑소-카이세훈 ''Waking Up The City'' MV', '2026-12-01T23:30:13.376498');
