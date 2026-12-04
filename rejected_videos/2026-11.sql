@@ -2933,7 +2933,9 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('b
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('YRCF30-dBmQ', 'UCHD1jo5RhijLfx5-0Ehe_cg', '[&DAY ON] 思い出でいっぱいの僕たちのLA日記 | &TEAM', '2026-11-29T20:57:47.144891');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('dq4oVfo0UVg', 'UCHD1jo5RhijLfx5-0Ehe_cg', '『ワンダンス』ジャパンプレミア behind the scene🎥 #andTEAM #エンティーム #JO #ワンダンス #映画ワンダンス', '2026-11-29T20:57:47.144894');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('8VlAp6ht2cg', 'UCHD1jo5RhijLfx5-0Ehe_cg', '𝓜𝓻.𝓜𝓻. #andTEAM #EJ #의주', '2026-11-29T20:57:47.144895');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('RvK9RWEwpdA', 'UCHD1jo5RhijLfx5-0Ehe_cg', '′Cause it''s waiting for us💙#For_us_andTEAM #andTEAM #エンティーム#映画ワンダンス #ワンダンス', '2026-11-29T20:57:47.144896');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('RvK9RWEwpdA', 'UCHD1jo5RhijLfx5-0Ehe_cg', '′Cause it''s waiting for us💙#For_us_andTEAM 
+#andTEAM #エンティーム
+#映画ワンダンス #ワンダンス', '2026-11-29T20:57:47.144896');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('t3cKKLyEWTw', 'UCHD1jo5RhijLfx5-0Ehe_cg', '러브장 with #NANO  📖✒️ @issue_is_coming #ISSUE #LoveJang #andTEAM #HARUA', '2026-11-29T20:57:47.144897');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('v9Yfv1B1dfc', 'UCHD1jo5RhijLfx5-0Ehe_cg', '映画『ワンダンス』主題歌「For us」Recording Behind', '2026-11-29T20:57:47.144897');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('RBBpxFpZOBc', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'ܸᐢ. ̫.ᐢ ܸ#andTEAM #HARUA', '2026-11-29T20:57:47.144898');
@@ -3234,7 +3236,8 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('8
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('A3D5r-R-F2E', 'UCHD1jo5RhijLfx5-0Ehe_cg', '紙風船を狙え！対決ガチ勢のほのぼのバトル [GRandSLAM! | &TEAM]', '2026-11-29T20:57:47.145250');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('rRq57K5oYwE', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'mini vlog in INCHEON 🐱 #andTEAM #ASIATOUR_BLAZETHEWAY_INCHEON #ASIATOUR_BLAZETHEWAY #YUMA', '2026-11-29T20:57:47.145251');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('6j3OoGpqJRY', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'make a 𝓫𝓲𝓻𝓽𝓱𝓭𝓪𝔂 wish 🕯️✨#NICHOLAS #HAPPY_NICHOLAS_DAY #andTEAM #エンティーム', '2026-11-29T20:57:47.145252');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('GIL2myFBJEI', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'レッドカーペット衣装が一瞬で授業参観ルックに…？ #andTEAM #エンティーム', '2026-11-29T20:57:47.145253');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('GIL2myFBJEI', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'レッドカーペット衣装が
+一瞬で授業参観ルックに…？ #andTEAM #エンティーム', '2026-11-29T20:57:47.145253');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('ljXs3R-paSM', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'It''s JO''s BD 🎂 ⋆☾✩⁺₊❷②#JO #HAPPY_JO_DAY #andTEAM #エンティーム', '2026-11-29T20:57:47.145254');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('p9HqguBvrfM', 'UCHD1jo5RhijLfx5-0Ehe_cg', '[EPISODE] &TEAM ASEA 2026 Behind', '2026-11-29T20:57:47.145254');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('siSnr3FwGJM', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'Bring us back to life 🌙#andTEAM #エンティーム #앤팀 #ASIATOUR_BLAZETHEWAY_INCHEON #ASIATOUR_BLAZETHEWAY', '2026-11-29T20:57:47.145255');
@@ -3632,7 +3635,9 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('a
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('AvZ2K0ntfQs', 'UCHD1jo5RhijLfx5-0Ehe_cg', '#OTAKEBIチャレンジ 🏀 ​⁠@BLEAGUE @GRe4NBOYZ ⁩#OTAKEBI #GRe4NBOYZ #Bリーグ #andTEAM', '2026-11-29T20:57:47.145739');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('lTCNyTrCWZU', 'UCHD1jo5RhijLfx5-0Ehe_cg', '#OTAKEBIチャレンジ 🏀 @BLEAGUE @GRe4NBOYZ ⁩#OTAKEBI #GRe4NBOYZ #Bリーグ #andTEAM', '2026-11-29T20:57:47.145740');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('Ih68zf1OPTw', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'I''m so lucky lucky🍀🧡#andTEAM #앤팀 #EJ #의주', '2026-11-29T20:57:47.145743');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('WMHg-TNNRCA', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'been wanting to do this one#inourbabygirlerafr#freezingourahhsoff #andTEAM #JO #MAKI', '2026-11-29T20:57:47.145744');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('WMHg-TNNRCA', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'been wanting to do this one
+#inourbabygirlerafr
+#freezingourahhsoff #andTEAM #JO #MAKI', '2026-11-29T20:57:47.145744');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('0MTl7vtkIZk', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'Do we mismatch❓🖤 with #岩田剛典 #GAN #andTEAM #앤팀 #FUMA #후마 #MISMATCH #MISMATCH_Challenge', '2026-11-29T20:57:47.145745');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('35ySX-z1Los', 'UCHD1jo5RhijLfx5-0Ehe_cg', '[&DAY OFF] 하루아 브이로그 with 니콜라스🐱 | 하루라스의 한강 산책🌉 | 빠질 수 없는 먹방까지🍗🍜 | &TEAM', '2026-11-29T20:57:47.145746');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('EzMXSkK5rbY', 'UCHD1jo5RhijLfx5-0Ehe_cg', '[&TEAM COURSE] 막으실 수 있겠어요? 시작되는 앤팀 매력 풀코스🍽️ TEASER | &TEAM', '2026-11-29T20:57:47.145746');
@@ -3688,7 +3693,8 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('H
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('mShwsvRc1SM', 'UCHD1jo5RhijLfx5-0Ehe_cg', '余裕すぎ〰️😮‍💨 #andTEAM #FUMA', '2026-11-29T20:57:47.145797');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('oOahB1Cr2fY', 'UCHD1jo5RhijLfx5-0Ehe_cg', '[EPISODE] 앤팀 한국 컴백 기원 정권 찌르기 1일차 | ''Back to Life'' 음방 3주차 | &TEAM', '2026-11-29T20:57:47.145798');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('VFrbbYdUfz4', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'try this🫶👍💕#andTEAM #앤팀 #HARUA #하루아 #MISMATCH #MISMATCH_Challenge', '2026-11-29T20:57:47.145801');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('lUqle0hqJpU', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'that ain’t my giirrrllllll🥀🥀#06 #wasian #thisdancewaskindahardngl #tstootuff#andTEAM #MAKI', '2026-11-29T20:57:47.145802');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('lUqle0hqJpU', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'that ain’t my giirrrllllll🥀🥀
+#06 #wasian #thisdancewaskindahardngl #tstootuff#andTEAM #MAKI', '2026-11-29T20:57:47.145802');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('3ie-THTit-o', 'UCHD1jo5RhijLfx5-0Ehe_cg', '💘🎶#andTEAM #앤팀#MISMATCH #MISMATCH_Challenge', '2026-11-29T20:57:47.145803');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('-MuNRYQVb2M', 'UCHD1jo5RhijLfx5-0Ehe_cg', '잡았다😼#andTEAM #FUMA #YUMA #TAKI', '2026-11-29T20:57:47.145804');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('Mq47u1QdcRo', 'UCHD1jo5RhijLfx5-0Ehe_cg', 'handle since 2022 😺😼#andTEAM #NICHOLAS #YUMA', '2026-11-29T20:57:47.145805');
@@ -6645,33 +6651,6 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('c
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('RX0LHWYU50o', 'UCaAwiz2aP0JqDJ_izMXL7_w', '"SO DI TING SET" - Millon stylez ReggaeHiphop Choreography by Z.SUN', '2026-11-29T20:58:20.849122');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('92TSyCAPMtA', 'UCaAwiz2aP0JqDJ_izMXL7_w', '"Log on" - Elephantman ReggaeHiphop Choreography by Z.SUN', '2026-11-29T20:58:20.849123');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('ujoK_u8fe4c', 'UCaAwiz2aP0JqDJ_izMXL7_w', '"Burn it" - Elephantman ReggaeHiphop Choreography by Z.SUN', '2026-11-29T20:58:20.849123');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('lxwwVO9UUeA', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', '🏔️🇯🇵 **FUJI CYBERPUNK SYMPHONY | GLOBAL SYMPHONY COLLECTION — CHAPTER VI**🌸⚡ #markusvmg #ai #fyp #dc', '2026-11-29T20:58:23.994902');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('c8O682JPtAw', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Fuji Cyberpunk Symphony — Japanese Release Announcement.    #markusvmg #music #ai #melodictechno #dc', '2026-11-29T20:58:23.994905');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('gZWSXt1LRyE', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'CZARNY PIĄTEK – Markus VMG | Industrial Techno | Oficjalny teledysk', '2026-11-29T20:58:23.994906');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('6-yYzS7_UhI', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'CZARNY PIĄTEK – Zakupowy amok nadchodzi! 🛒🔥 | Markus VMG  #music #dc #markusvmg #newmusic #ai #fyp', '2026-11-29T20:58:23.994907');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('kxp7srcp1os', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', '광화문 네온 오버처 🇰🇷 일요일 대공개! #shorts  #music #ai #electronicmusic #markusvmg #newmusic  #melodictechno', '2026-11-29T20:58:23.994908');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('cduGqRqxrig', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG – 電子の夢    #markusvmg #電子の夢 #シンスポップ #レトロウェーブ #シティポップ #新曲2026 #ai #fyp', '2026-11-29T20:58:23.994909');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('_XyBqSBxJY8', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG – 新曲『電子の夢』11月8日プレミア公開決定！ #shorts  #music #markusvmg #newmusic #ai #dance #dc #fyp', '2026-11-29T20:58:23.994910');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('eyMFwYyJgXQ', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG - "Tym, co odeszli" /Full Instrumental EP - Przedpremiera/ #premiera #dc #fyp #pamięć #ai', '2026-11-29T20:58:23.994911');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('OhpN--pzM3s', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Niespodzianka dla moich Fanów! 🍂 A surprise for my Fans! 🍂 #newmusic #ai #dc #music #markusvmg #fyp', '2026-11-29T20:58:23.994912');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('psnPDfQ26gk', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG - 네 안의 그 힘             #댄스팝 #kpopstyle #신곡 #걸파워 #2026신곡 #동기부여음악 #시네마틱팝 #인기팝 #epicpop', '2026-11-29T20:58:23.994913');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('Sa5HBiyl_no', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', '인생의 폭풍 속에서 기억해야 할 한 가지 #shorts  #newmusic #ai #네 안의 그 힘 #동기부여 #댄스 팝 #마인드셋 #멘토링 #신곡 추천 #10월 25일 #한국 팝', '2026-11-29T20:58:23.994914');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('YYfvpwo614Y', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG - "Redentor Ocean Resonance"   #tribaltechno #melodictechno #progressivehouse #ai #nova', '2026-11-29T20:58:23.994915');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('5MHRd0QVkvc', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', '"Redentor Ocean Resonance" 🇧🇷 ¡Estreia 18 de Outubro! #shorts  #ai #newmusic #dc #tribaltechno', '2026-11-29T20:58:23.994916');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('l7vNaPGR7h0', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Sagrada Sacred Overture 🇪🇸 ¡Estreno 11 de Octubre!    #shorts  #ai #newmusic #dc #fyp  #music  #song', '2026-11-29T20:58:23.994916');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('wE2WI5IdrmQ', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Premiera już 4 października!  #newmusic #music #dc #ai #folksong #pop #fyp #shorts #jesień #premiera', '2026-11-29T20:58:23.994917');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('8HoKW3l9vb0', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG - "Westminster Clockwork Symphony"  #bigben #music #markusvmg #fyp #dc #techno #ai', '2026-11-29T20:58:23.994918');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('6-c7Y3kIxMw', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Westminster Clockwork Symphony 🇬🇧 Out September 27th! #shorts  #ai #dc #music #newmusic #spotify', '2026-11-29T20:58:23.994919');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('jdI0SqSTGeE', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Premiera pierwszego rozdziału GLOBAL SYMPHONY COLLECTION! 🏛️✨ #instrumental #ai #wawel #dc #fyp', '2026-11-29T20:58:23.994920');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('vb82c7HL8Cg', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Wawel Symphony in Minor 🏛️ Premiera 20.09! #shorts #ai #dc #music #fyp #youtubeshorts #techno', '2026-11-29T20:58:23.994921');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('AOke5wW67Rw', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG – The Wedding (Out Now!) #shorts #newmusic #dance  #ai #music #pop #folksong #fup #140', '2026-11-29T20:58:23.994922');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('8ByPte4ndIQ', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'The countdown begins! 🎻 #dance #music #dc #ai #fyp #folk #pop #popular #shorts #markusvmg #newmusic', '2026-11-29T20:58:23.994923');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('RoGvKxYizzA', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG – Wesele  (PREMIERA!) #shorts #dance  #ai #music #dc #fyp #pop #folksong #dance #gipsy', '2026-11-29T20:58:23.994923');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('cPdKuE4uNik', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Wielka premiera już 13 września! 🎻 #dance #music #dc #ai #disco #shorts #fyp #pop #folk #new #music', '2026-11-29T20:58:23.994924');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('qekT11lNI_8', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Markus VMG - "O Verão de 89" #synthwave #retromusic #anos80 #nostalgia #musicaromantica #newmusic', '2026-11-29T20:58:23.994925');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('JYZfYG7PZ8Y', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', '🔥 WIRUJĄCY OGIEŃ, SKRZYPCE I EMOCJE! 🔥   #dance #music #dc #ai #disco', '2026-11-29T20:58:23.994926');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('xidfpX38fGc', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', 'Ty stałaś przy fliperze... 🕹️✨  #lata80 #muzyka #shorts #disco #fyp #dc #ai #dlaciebie #dance #song', '2026-11-29T20:58:23.994927');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('702SsdHFtZA', 'UCGZg4ZMd0Xr4Q8W42N9d5Kw', '"Jutro Las" - Markus VMG', '2026-11-29T20:58:23.994928');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('2u9jH92J7uQ', 'UCw98hcIDLRffhOC1_ttd4Zg', 'A2O LITE 가을 소풍? LIKE THAT! 🧺 Ep.1', '2026-11-29T20:58:27.132540');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('_h0M0VuPDbY', 'UCw98hcIDLRffhOC1_ttd4Zg', 'Happy XILI‘s Day 🎂🎉', '2026-11-29T20:58:27.132545');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('JIGv271tWRE', 'UCw98hcIDLRffhOC1_ttd4Zg', 'A2O LITE ''NEON'' INFINITE CLIP 3', '2026-11-29T20:58:27.132546');
@@ -8037,7 +8016,8 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('G
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('BoLyW9m8kH0', 'UCHx0MD2c0DTNGAtc0Yq6YPQ', '[LUN:BOOK📖] ''SNEAKERS'' 활동 비하인드 ①', '2026-11-29T20:59:02.789407');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('kRB95ZZEPus', 'UCHx0MD2c0DTNGAtc0Yq6YPQ', '럽럽럽 🤍ྀི⋆˚࿔ #루네이트 #LUN8 #카엘 #Chael', '2026-11-29T20:59:02.789407');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('7LpHHWQbIKU', 'UCHx0MD2c0DTNGAtc0Yq6YPQ', '리더 앤나 맏형 #루네이트 #LUN8 #진수 #유우마', '2026-11-29T20:59:02.789408');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('PVDPhMt_A8o', 'UCHx0MD2c0DTNGAtc0Yq6YPQ', '˚₊‧꒰ა ♡ ໒꒱ ‧₊˚#루네이트 #LUN8 #유우마 #Yuma', '2026-11-29T20:59:02.789409');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('PVDPhMt_A8o', 'UCHx0MD2c0DTNGAtc0Yq6YPQ', '˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
+#루네이트 #LUN8 #유우마 #Yuma', '2026-11-29T20:59:02.789409');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('4ggKlvufMLA', 'UCHx0MD2c0DTNGAtc0Yq6YPQ', 'Nyang〰️#루네이트 #LUN8', '2026-11-29T20:59:02.789410');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('48OfuWQhRSQ', 'UCHx0MD2c0DTNGAtc0Yq6YPQ', 'LUN8 루네이트 - ‘TO THE MOON’ @2026 LUN8 FANCON ‘OFF-ZONE’', '2026-11-29T20:59:02.789411');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('owYkCdcMjGA', 'UCHx0MD2c0DTNGAtc0Yq6YPQ', '측측측면샷 찍기 #루네이트 #LUN8 #진수 #준우', '2026-11-29T20:59:02.789412');
@@ -11645,9 +11625,6 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('8
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('N4rKu6rPO3o', 'UCMqkl3MPfMH1JWQhwmdfkSw', 'HIGH BEAM OUTFIT CHANGE XngHan&Xoul The 1st Japan Single 【HIGH BEAM】 ➫ 2026.09.30 0AM (JST/KST)', '2026-11-29T21:00:06.908446');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('K3xOUmPDL8M', 'UCMqkl3MPfMH1JWQhwmdfkSw', 'XngHan&Xoul日本デビュー記念ショーケース 『XngHan&Xoul JAPAN DEBUT SHOWCASE 2026 -IGNITE-』開催決定！🔥', '2026-11-29T21:00:06.908448');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('L6D_x97zxs4', 'UCMqkl3MPfMH1JWQhwmdfkSw', 'Kicau Kicau~~ with @Rianibramofficial @MarshelWidiantoChannel', '2026-11-29T21:00:06.908449');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('Uy-nULKIFWo', 'UC-6lK20fJE_YVW_nshsDwaA', 'Ni todo el amor ni todo el dinero por que Todas Mienten💔 #youtubeshorts #bogueto #elbogueto', '2026-11-29T21:00:09.760829');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('AQXwZ434u2s', 'UC-6lK20fJE_YVW_nshsDwaA', 'Pa que flores amarillas ? Si T💔das Mienten 🖕🏼', '2026-11-29T21:00:09.760837');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('UZ6i0uexras', 'UC-6lK20fJE_YVW_nshsDwaA', 'El Bogueto - Todas Mienten 💔 ( Video Oficial )', '2026-11-29T21:00:09.760838');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('uBhQyX2Ta2Y', 'UCHWhn9xw7x8NPPnV6eWQDQA', '🩷&💛 keep 멍밍 Awoo! #XLOV #엑스러브 #RUI #루이 #HARU #하루 #투스젬치와와 #XLOV_투스젬치와와 #i_equals_i', '2026-11-29T21:00:10.539930');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('aT9ER6fxShI', 'UCHWhn9xw7x8NPPnV6eWQDQA', '❤️&💙 keep 멍밍 Awoo! #XLOV #엑스러브 #WUMUTI #우무티 #HYUN #현 #투스젬치와와 #XLOV_투스젬치와와 #i_equals_i', '2026-11-29T21:00:10.539933');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('lq1no3QREc8', 'UCHWhn9xw7x8NPPnV6eWQDQA', '#투스젬치와와 with #츠키 선배님🐾 @Billlie #XLOV #엑스러브 #WUMUTI #우무티 #Billlie #빌리 #TSUKI #i_equals_i', '2026-11-29T21:00:10.539934');
@@ -13756,19 +13733,6 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('G
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('qx3xN7oDz9k', 'UCHU0lDQyK9y17-HoROj9gWw', '사랑을 했⊂ト..🩵#DAILYDIRECTION #DD #데일리디렉션#KIMJOOHYOUNG #김주형', '2026-11-29T21:00:49.075839');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('rsWAuaLvEJw', 'UCHU0lDQyK9y17-HoROj9gWw', '𝖱𝖺𝗇𝖽𝗈𝗆 𝖲𝗐𝗂𝗍𝖼𝗁 🕶️#DAILYDIRECTION #DD #데일리디렉션#KIMJOOHYOUNG #김주형', '2026-11-29T21:00:49.075840');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('nUCL59p5cRw', 'UCHU0lDQyK9y17-HoROj9gWw', '𝐼𝑠 𝑡ℎ𝑖𝑠 𝑦𝑜𝑢𝑟𝑠?#DAILYDIRECTION #DD #데일리디렉션#LEEWONWOO #이원우', '2026-11-29T21:00:49.075841');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('u_vjYDFKPuk', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'Stellar Blade Music: Blood Rain | Train Graveyard (Vocal Cover OST) | Eve Rak', '2026-11-29T21:00:52.295148');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('UWFNKOe_i5k', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'Final Fantasy 7 Remake: Hollow (Vocal Cover OST) | FF7 Ending Theme', '2026-11-29T21:00:52.295152');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('kRnYFd1XsgM', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'GTA 6 Main Menu Music (Vocal Cover) | Eve Rak', '2026-11-29T21:00:52.295153');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('0TX1L4X8zew', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'Stellar Blade: Blood Rain | Don''t Forget Me (Deep House Vocal Cover) | Eve Rak', '2026-11-29T21:00:52.295154');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('iaFEEXRh9Bc', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'Doro''s Revenge Is Not What You Expect #cosplay #shorts', '2026-11-29T21:00:52.295154');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('k-Y66Ms1m68', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'Stellar Blade: Wasteland (Vocal Cover OST) | Beats to Chill To | Eve Rak', '2026-11-29T21:00:52.295155');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('TDWszEhLL20', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'Eve Rak Hits Different in Silent Street 🖤 #stellarblade #eve', '2026-11-29T21:00:52.295156');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('MTB7JYxQfWw', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', '🔴 Stellar Blade — HARD MODE Boss Fights + New Music | Eve Rak', '2026-11-29T21:00:52.295157');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('q8wxa5PjxFI', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'Stellar Blade: Eidos 7 Silent Street | Korean & English (Cinematic Vocal Cover OST) | Eve Rak', '2026-11-29T21:00:52.295158');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('4XE1AsHIAeY', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', '🔴 Stellar Blade — HARD MODE Boss Fights + New Music | Eve Rak', '2026-11-29T21:00:52.295159');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('e4d7uUupcic', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', '🔴 Stellar Bladee + New Music | Eve Rak', '2026-11-29T21:00:52.295160');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('gdxoFGl3-vE', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', '🔴 Castlevania: Belmont''s Curse LIVE | Lost in the Castle? Day 3 | Eve Rak', '2026-11-29T21:00:52.295161');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('fPnO3NAkqc4', 'UCmge8Zf3Pu4pmWdpDDBG1Qw', 'Castlevania: Belmont''s Curse | Rose''s Theme (Vocal Cover OST) | Eve Rak', '2026-11-29T21:00:52.295162');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('Il-DqddWi90', 'UCWm4zhM8taEEFfYpp-eaAGQ', '미국 브이로그 | 따뜻한 플로리다에서 겨울 뉴욕까지, 미국의 두 가지 매력 🇺🇸', '2026-11-29T21:00:54.785700');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('BPnS39RjsfU', 'UCqRpXkNqKMorR8zq8KofcSg', '(동굴부대 콘크를 향한 발걸음 3편) 동굴부대 콜 오브 듀티', '2026-11-29T21:00:55.011879');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('iCKN35KaQwo', 'UCqRpXkNqKMorR8zq8KofcSg', '(동굴부대 콘크를 한한 발걸음) 2편: 홍보영상 / 쇼츠 #mp #동굴부대 #홍보영상  #roblox', '2026-11-29T21:00:55.011884');
@@ -22669,8 +22633,12 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('n
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('KN3GMjKvGpY', 'UCi00aT1kuoR7QNa45Xnwd7Q', 'FTISLAND (FT아일랜드) – ''アリガト'' LIVE CLIP HIGHLIGHT', '2026-11-29T21:04:13.438204');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('s4tcqruiIqc', 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink (에이핑크) 2027 SEASON''S GREETINGS [Secret Garden] 🌿D-day', '2026-11-29T21:04:13.689070');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('DsvBrrHC-9Q', 'UCmW1Pq56lA-k-GWpX1z8WPg', '에이핑크가 2027학년도 수능을 응원합니다💌｜Apink supports the 2027 College Scholastic Ability Test', '2026-11-29T21:04:13.689077');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('APWH-oAJcgQ', 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink (에이핑크)2027 SEASON''S GREETINGS[Secret Garden] 🌿D-1', '2026-11-29T21:04:13.689078');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('E1uoDcmAjWc', 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink (에이핑크)2027 SEASON''S GREETINGS[Secret Garden] 🌿 D-2', '2026-11-29T21:04:13.689079');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('APWH-oAJcgQ', 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink (에이핑크)
+2027 SEASON''S GREETINGS
+[Secret Garden] 🌿D-1', '2026-11-29T21:04:13.689078');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('E1uoDcmAjWc', 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink (에이핑크)
+2027 SEASON''S GREETINGS
+[Secret Garden] 🌿 D-2', '2026-11-29T21:04:13.689079');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('lJkqKLLa2mo', 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink (에이핑크) 2027 SEASON''S GREETINGS [Secret Garden] 🌿D-3', '2026-11-29T21:04:13.689080');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('D4mt3we0dWk', 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink (에이핑크) 2027 SEASON''S GREETINGS [Secret Garden] 🌿D-4', '2026-11-29T21:04:13.689081');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('QBF60SD2k50', 'UCmW1Pq56lA-k-GWpX1z8WPg', 'Apink (에이핑크) 2027 SEASON''S GREETINGS [Secret Garden] 🌿D-5', '2026-11-29T21:04:13.689081');
@@ -23607,14 +23575,6 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('N
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('tCmY6ZiYAwU', 'UC5OwlwvsVmf_lXHguB6OYFw', '𝕀''𝕞𝕒 𝕝𝕖𝕒𝕕 𝕪𝕠𝕦 #KARD #카드 #BackToLife', '2026-11-29T21:05:18.520573');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('oGYf4C385Do', 'UC5OwlwvsVmf_lXHguB6OYFw', 'Back To Life w/ #BadaLee #KARD #카드 #BackToLife', '2026-11-29T21:05:18.520574');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('vDzK7QixDJQ', 'UC5OwlwvsVmf_lXHguB6OYFw', 'Back To Life w/ #idntt #leehwanhee #KARD #카드 #BackToLife', '2026-11-29T21:05:18.520575');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('v_VUYGf13vE', 'UCES2WzhPIl9BkvA2nnCRGlw', 'Eurovision star. Arena filler. Backdrop holder. A man of many talents. One week of Dopp i grytan! ❤', '2026-11-29T21:05:19.047419');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('vL_oAzJ7kkM', 'UCES2WzhPIl9BkvA2nnCRGlw', '24 november 2026', '2026-11-29T21:05:19.047423');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('ARRsV9P7Nc8', 'UCES2WzhPIl9BkvA2nnCRGlw', 'We know where your minds went. Keep it clean, people 😏', '2026-11-29T21:05:19.047424');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('Sj9yMbKq19k', 'UCES2WzhPIl9BkvA2nnCRGlw', 'A peek behind the scenes of the making of Dopp i grytan! 🔥🥣✨', '2026-11-29T21:05:19.047425');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('nZCiwWo5w6Y', 'UCES2WzhPIl9BkvA2nnCRGlw', 'Dip happens. Dopp i grytan is out. Go give it a listen! 🎅🏽🎄✨', '2026-11-29T21:05:19.047426');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('85JwaKGZlpo', 'UCES2WzhPIl9BkvA2nnCRGlw', 'Come along on our Swedish tour! 🇸🇪 A little luxury, a little confusion and plenty of adventures.', '2026-11-29T21:05:19.047427');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('MZ7ADgUBXjo', 'UCES2WzhPIl9BkvA2nnCRGlw', 'We’ve been cooking something. ”Dopp i grytan” is out now, wherever you listen to music! 🥣🎅🏽✨', '2026-11-29T21:05:19.047428');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('aZhtH4wtJZs', 'UCES2WzhPIl9BkvA2nnCRGlw', 'We got the honor to perform as Benjamin Ingrosso’s surprise guests. SO MUCH FUN 🔥', '2026-11-29T21:05:19.047429');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('Kn2RWHmBiHk', 'UCnSNrN9e2UlPhLVHS60akuA', 'look at my cleats ⚾️', '2026-11-29T21:05:19.834241');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('MQLlxxfCYDM', 'UCnSNrN9e2UlPhLVHS60akuA', 'how to serve in tennis:', '2026-11-29T21:05:19.834245');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('d73D2Fdvn9I', 'UCnSNrN9e2UlPhLVHS60akuA', 'round one 🥊', '2026-11-29T21:05:19.834247');
@@ -25032,8 +24992,10 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('K
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('SWReFejHvi0', 'UCkrDEGNM3mqZXHk2MfnOjMw', '부산 사랑한데이 #최예나 #YENA #LOVE_CATCHER #캐치캐치 #YENA_CatchCatch', '2026-11-29T21:05:31.176643');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('wf1E-_0wTa8', 'UCkrDEGNM3mqZXHk2MfnOjMw', 'WATERBOMB 💛 #최예나 #YENA #LOVE_CATCHER #캐치캐치 #YENA_CatchCatch', '2026-11-29T21:05:31.176644');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('DO_8J3A1pPw', 'UCkrDEGNM3mqZXHk2MfnOjMw', 'YENA(최예나) - 2026 ENCORE LIVE [네모로부터 시작된, 잡힐 듯 말 듯 한 이세계 : 극장판] Behind', '2026-11-29T21:05:31.176645');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('tTufJRQclN0', 'UCkrDEGNM3mqZXHk2MfnOjMw', '[네모로부터 시작된, 잡힐 듯 말 듯 한 이세계 : 극장판] The End #최예나 #YENA #YENA_ENCORE_LIVE #FNtoATW#네모로부터_이세계_극장판', '2026-11-29T21:05:31.176646');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('ziiDch53Pxc', 'UCkrDEGNM3mqZXHk2MfnOjMw', '앙💕 잘 놀다 갑니다#최예나 #YENA #YENA_ENCORE_LIVE #FNtoATW #네모로부터_이세계_극장판', '2026-11-29T21:05:31.176646');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('tTufJRQclN0', 'UCkrDEGNM3mqZXHk2MfnOjMw', '[네모로부터 시작된, 잡힐 듯 말 듯 한 이세계 : 극장판] The End #최예나 #YENA #YENA_ENCORE_LIVE #FNtoATW
+#네모로부터_이세계_극장판', '2026-11-29T21:05:31.176646');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('ziiDch53Pxc', 'UCkrDEGNM3mqZXHk2MfnOjMw', '앙💕 잘 놀다 갑니다#최예나 #YENA #YENA_ENCORE_LIVE #FNtoATW
+ #네모로부터_이세계_극장판', '2026-11-29T21:05:31.176646');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('0gftNJ3VlLc', 'UCkrDEGNM3mqZXHk2MfnOjMw', '지구미드라을라 #최예나 #YENA #YENA_ENCORE_LIVE #FNtoATW #네모로부터_이세계_극장판', '2026-11-29T21:05:31.176647');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('zvBqJMPngps', 'UCkrDEGNM3mqZXHk2MfnOjMw', '𝘿-3 #최예나 #YENA #YENA_ENCORE_LIVE #FNtoATW #네모로부터_이세계_극장판', '2026-11-29T21:05:31.176648');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('4BNw3aCfl8s', 'UCkrDEGNM3mqZXHk2MfnOjMw', '행운의 여신 #최예나 #YENA #YENA_ENCORE_LIVE #FNtoATW #네모로부터_이세계_극장판', '2026-11-29T21:05:31.176649');
