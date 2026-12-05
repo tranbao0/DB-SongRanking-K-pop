@@ -13589,3 +13589,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (208
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20811, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] KCM _ If You Love(사랑하면)', '2026-12-04T01:11:11.619193');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20812, 'UC-Fnix71vRP64WXeo0ikd0Q', 'THE SQUAD | IVE - Renegade MV', '2026-12-04T01:11:13.767961');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20813, 'UCEf_Bc-KVd7onSeifS3py9g', '[SM Classics] 서울시립교향악단 ''첫 눈 (Orchestra Ver.)'' MV', '2026-12-04T01:11:15.967753');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20815, 'UCyazYa-DPYe9QdUFKWl3k_w', '[SPECIAL VIDEO] 황민현 (HWANG MIN HYUN) - ‘Hotline’ Stage Cam @ 2026 황민현 팬미팅 ‘도원경’', '2026-12-05T03:21:08.706811');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20816, 'UC6dXhxQtzjlEGauwEGtLuSw', 'MAX CHANGMIN 최강창민 ''Sleeping By The Phone'' Live Stage @MAX CHANGMIN LIVE SESSION : RESONANCE in SEOUL', '2026-12-05T03:21:24.064174');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20819, 'UC_pwIXKXNm5KGhdEVzmY60A', '[100일의 거짓말 (100 Days of Deception) OST Part 2] 이소라 - 널 MV|기쁨의 정원에서 당신과 함께 영원히 살고 싶었어요', '2026-12-05T03:21:43.209433');
