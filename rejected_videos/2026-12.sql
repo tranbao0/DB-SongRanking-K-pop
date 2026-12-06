@@ -33950,3 +33950,9 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('u
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('xhXoiQDloV8', 'UCEf_Bc-KVd7onSeifS3py9g', '[SM Classics] 서울시립교향악단 ''다시 만난 세계 (Into The New World) (Orchestra Ver.)'' MV', '2026-12-05T04:23:31.049670');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('xv4g_FVlJi8', 'UC5OwlwvsVmf_lXHguB6OYFw', 'KARD - Pivot (Inst.) (Official Audio)', '2026-12-05T04:23:31.049670');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('yE8MAZPJuXM', 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] INFINITE(인피니트) _ BTD (Before The Dawn) (Inst Version)', '2026-12-05T04:23:31.049670');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('0l_0lyisBGo', 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] Bancha Bara(반차바라) - The Final Final Final(진짜리얼최최종Final)', '2026-12-06T01:10:56.487987');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('3UL0Xxt06K0', 'UCd-OrgPLrnQiQBcq19j5oEQ', 'BARA - 광명진언 Mantra of Light (Jazz Ver.) Official M/V', '2026-12-06T01:10:56.487987');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('IITVGXwbxzs', 'UC7m9K8lcptwUpt9UoNh5Xgg', '클로드한테 뮤비를 통째로 맡겼더니 | 신동댕동 ''왕관 대신 체크'' MV', '2026-12-06T01:10:56.487987');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('hVOdHfUU-40', 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] SENTIMENTAL SQUAD(감성단속반) - under the BLUE UMBRELLA(하얀선물)', '2026-12-06T01:10:56.487987');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('iWd3GVTnbe0', 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 밴더러스 - 사랑은 위험하고 이별은 아름답다', '2026-12-06T01:10:56.487987');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('k7YEz2ffv80', 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] Bancha Bara(반차바라) - Worked on My Machine(내 로컬에선 됐는데)', '2026-12-06T01:10:56.487987');

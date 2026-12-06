@@ -11665,7 +11665,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (188
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18808, 'UC4t_pYSKIhLWFgutdzIK66Q', 'VERIVERY - ''Touch (Y2K Unit)'' Dance Practice Video (Moving ver.)', '2026-11-29T22:45:59.162050');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18809, 'UC4t_pYSKIhLWFgutdzIK66Q', 'VERIVERY - ''눈 마주쳤지 (DYG Unit)'' Dance Practice Video (Moving ver.)', '2026-11-29T22:45:59.162050');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18810, 'UC4t_pYSKIhLWFgutdzIK66Q', 'VERIVERY - ''Way to Zero'' Dance Practice Video', '2026-11-29T22:45:59.162050');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18811, 'UC7m9K8lcptwUpt9UoNh5Xgg', '클로드한테 뮤비를 통째로 맡겼더니 | 신동댕동 ''왕관 대신 체크'' MV', '2026-11-29T22:46:17.088947');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18812, 'UC8TL_tJdbQDZcyfIRkjJldw', 'AIMERS 에이머스 ‘100’ MV', '2026-11-29T22:46:43.845070');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18813, 'UC8vm0EzlH9mRHwnTLILpQjQ', '엔플라잉 (N.Flying) - 우주먼지 (Fading Away) LIVE CLIP @2026 N.Flying LIVE ''&CON5 : into REM''', '2026-11-29T22:46:59.418764');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18814, 'UC8vm0EzlH9mRHwnTLILpQjQ', '엔플라잉 (N.Flying) ‘잔불 (Still)’ MV', '2026-11-29T22:46:59.418764');
@@ -13446,8 +13445,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (206
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20686, 'UCKunGiPbDRvEq8GhnQTkh5g', 'WENDY (웬디) ''Shadows'' Live Clip', '2026-12-04T01:10:52.183464');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20687, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '버벌진트 ‘PINKBLACK (feat. 도은 (YOUNG POSSE))’ Official MV', '2026-12-04T01:10:55.170339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20688, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '버벌진트 ‘딴소리 (feat. 안신애)’ Official MV', '2026-12-04T01:10:55.170339');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20689, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] SENTIMENTAL SQUAD(감성단속반) - under the BLUE UMBRELLA(하얀선물)', '2026-12-04T01:10:55.170339');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20690, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] Bancha Bara(반차바라) - Worked on My Machine(내 로컬에선 됐는데)', '2026-12-04T01:10:55.170339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20692, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] CHUHWAJEONG(추화정) - I Was Lonely Either Way(혼자 있을 땐 항상 불안했었고, 함께 있을 땐 외로웠어)', '2026-12-04T01:10:55.170339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20693, 'UC_tzz4dbs-OxjdrxxSRU45A', '[MV] Narsha(나르샤) - What Planet Are You From?(어느 별에서 왔길래)', '2026-12-04T01:10:55.170339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20694, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] #Annyeong(#안녕) - Piano(피아노(2026) : 저 사람을 원하고 사모하다.)', '2026-12-04T01:10:55.170339');
@@ -13457,7 +13454,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (206
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20698, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] PLAT9(플랏나인) - #RealEstate#Stocks#Crypto#Cash(#아파트#주식#코인#달러)', '2026-12-04T01:10:55.170339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20699, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] DREAMELO(꿈의음) - THE AUTUMN WE HAVE LEFT(우리에게 남은 시간은 가을이야)', '2026-12-04T01:10:55.170339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20700, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] South Carnival(사우스 카니발) - 비오람쪄', '2026-12-04T01:10:55.170339');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20701, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] Bancha Bara(반차바라) - The Final Final Final(진짜리얼최최종Final)', '2026-12-04T01:10:55.170339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20702, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] DUALÉ(듀알레) - AFTERGLOW', '2026-12-04T01:10:55.170339');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20703, 'UCAkWpyeieFjzS7GzSJMArhQ', '범키 ‘No Need (feat. Gianni)’ Official MV', '2026-12-04T01:10:55.890740');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20705, 'UCAkWpyeieFjzS7GzSJMArhQ', '한동근 ''얘기해 주고 싶었어'' Live Clip', '2026-12-04T01:10:55.890740');
@@ -13506,7 +13502,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (207
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20749, 'UCd-OrgPLrnQiQBcq19j5oEQ', '야수 (YASU) - 집 Home (feat. Lil′ Wu) Official M/V', '2026-12-04T01:11:01.170221');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20750, 'UCd-OrgPLrnQiQBcq19j5oEQ', '순순희 (기태) gitae, 백예슬 Baek Yeseul - 흰눈 White Snow(2027) Official M/V', '2026-12-04T01:11:01.170221');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20751, 'UCd-OrgPLrnQiQBcq19j5oEQ', '초원 CHOWON - 괜찮다고 말해줘 Tell Me It′s Okay Official M/V', '2026-12-04T01:11:01.170221');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20752, 'UCd-OrgPLrnQiQBcq19j5oEQ', 'BARA - 광명진언 Mantra of Light (Jazz Ver.) Official M/V', '2026-12-04T01:11:01.170221');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20753, 'UCd-OrgPLrnQiQBcq19j5oEQ', 'BEGRITZ(비그릿츠) - X도 Back Do Official M/V', '2026-12-04T01:11:01.170221');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20754, 'UCd-OrgPLrnQiQBcq19j5oEQ', '정가이 Jeong Gayi (와인루프) - 그 겨울에 살아 Still in That Winter (Live Clip)', '2026-12-04T01:11:01.170221');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20755, 'UCd-OrgPLrnQiQBcq19j5oEQ', '양정승 (Kiroy Y) - 한편의 예쁜 그림처럼 (Feat. 임재현) Official M/V', '2026-12-04T01:11:01.170221');
@@ -13524,7 +13519,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (207
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20768, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 쿄(Kyo) - Ooo', '2026-12-04T01:11:08.971615');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20769, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 이파란 - 상상기행', '2026-12-04T01:11:08.971615');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20770, 'UC3sD74RWobiMupYcfZL8h_A', '[MV] siso(시소) - 어른스런 사랑 (웹툰 벙커의 낮 OST X siso(시소))', '2026-12-04T01:11:08.971615');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20771, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 밴더러스 - 사랑은 위험하고 이별은 아름답다', '2026-12-04T01:11:08.971615');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20772, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 루트(ROUTE) - 파도', '2026-12-04T01:11:08.971615');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20773, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 이츠 - 내일의 미소 (웹툰 벙커의 낮 OST X It''s (이츠))', '2026-12-04T01:11:08.971615');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20774, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 윌콕스 - Maybe We''re Just Close (웹툰 벙커의 낮 OST X 윌콕스)', '2026-12-04T01:11:08.971615');
