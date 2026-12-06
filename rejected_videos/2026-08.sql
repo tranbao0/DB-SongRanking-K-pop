@@ -101269,7 +101269,6 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('T
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('pq1mx78jWf8', 'UCLkAepWjdylmXSltofFvsYQ', 'Jin''s Special Challenge for ARMY Teaser | 진 (Jin) ''The Astronaut'' Official Merch.', '2026-08-04T01:32:41.891362');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('Wmm_UJPf_Zo', 'UCLkAepWjdylmXSltofFvsYQ', '[EPISODE] j-hope @ Lollapalooza 2022 - BTS (방탄소년단)', '2026-08-04T01:32:41.891364');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('7ddN2icSFRA', 'UCLkAepWjdylmXSltofFvsYQ', 'Run BTS! 2022 Special Episode - ''RUN BTS TV'' On-air Part 1', '2026-08-04T01:32:41.891365');
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('jEdfjuG0Fx4', 'UCLkAepWjdylmXSltofFvsYQ', '정국 (Jung Kook) ''Dreamers'' @ FIFA World Cup Qatar 2022 Opening Ceremony', '2026-08-04T01:32:41.891366');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('3HVIQUe8XY0', 'UCLkAepWjdylmXSltofFvsYQ', 'Me, Myself, and Jin ‘Sea of JIN island’ Production Film', '2026-08-04T01:32:41.891368');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('zVKX6VRMzxs', 'UCLkAepWjdylmXSltofFvsYQ', '[BTS 진 with 백종원] 취중진담 EP.4', '2026-08-04T01:32:41.891369');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at) VALUES ('xBrxoby158I', 'UCLkAepWjdylmXSltofFvsYQ', '[BTS 진 with 백종원] 취중진담 EP.3', '2026-08-04T01:32:41.891370');
