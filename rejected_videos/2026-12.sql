@@ -55953,3 +55953,4 @@ INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VA
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VALUES ('n6mw1ulV4_w', 'UCzd-QY2q6hFyNb_bn9vtWQw', 'Feeling (Inst.)', '2026-12-07T04:09:33.840426', 'metadata');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VALUES ('oO_KiaUZ-aA', 'UCzd-QY2q6hFyNb_bn9vtWQw', 'Tinker Bell (inst)', '2026-12-07T04:09:33.840426', 'metadata');
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VALUES ('sLe3jT5sIQs', 'UCzd-QY2q6hFyNb_bn9vtWQw', 'PARADISE (Inst.)', '2026-12-07T04:09:33.840426', 'metadata');
+INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VALUES ('CmXgCT4TwbY', 'UCpiXCVf9CaYppJQDDyiD6nA', 'aespa 에스파 ''Dreams come true'' Dance performance 클립 공연', '2026-12-07T10:17:20.024905', 'grouping');
