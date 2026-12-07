@@ -14388,3 +14388,9 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (217
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21752, 'UC7yQCrSgQGyDUgJlPPOIm2g', 'FANTASY BOYS (판타지보이즈) - Pitter-Patter-Love [Lyrics] | KBS WORLD TV 240503', '2026-12-06T17:12:41.376489');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21753, 'UC5BMQOsAB8hKUyHu9KI6yig', '[ENG/IND] ZICO TALK & STAGE (The Seasons) | KBS WORLD TV 240503', '2026-12-06T17:12:41.376489');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21754, 'UCNf1JFLCOec-SUhREgZaR6w', 'DRIPPIN (드리핀) - Beautiful MAZE [Lyrics] | KBS WORLD TV 240426', '2026-12-06T17:12:41.376489');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21755, 'UCkESNFwX4QMvnu53UpAA5Lg', '우진영 - 방패 (Official Audio)', '2026-12-07T00:03:53.331085');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21756, 'UCkESNFwX4QMvnu53UpAA5Lg', '우진영 - 팔레트 (Official Audio)', '2026-12-07T00:03:53.331085');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21757, 'UCkESNFwX4QMvnu53UpAA5Lg', '우진영 - Best time (Official Audio)', '2026-12-07T00:03:53.331085');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21758, 'UCkESNFwX4QMvnu53UpAA5Lg', '우진영 - 절친 (Official Audio)', '2026-12-07T00:03:53.331085');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21759, 'UC_pwIXKXNm5KGhdEVzmY60A', '강다윤 (Kang Dayoon) - What I like MV', '2026-12-07T00:04:20.120098');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (21760, 'UCd-OrgPLrnQiQBcq19j5oEQ', 'Angella Kim (안젤라 김) - Christmas in Gaza Official M/V', '2026-12-07T00:04:20.582682');
