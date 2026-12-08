@@ -589,7 +589,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('0zGKZnAAxqg
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('0zN2YxoPnD8', '2026-11-29', 6847520);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('0zXpWJVb7m8', '2026-11-29', 1346956);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('0zZyrJDnaXI', '2026-11-29', 365070);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('0zn7m3vhUVI', '2026-11-29', 90991);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1-1TGNmQqZA', '2026-11-29', 32019408);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1-LCMeGrpDE', '2026-11-29', 205364);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1-rD_vr_2xQ', '2026-11-29', 23247058);
@@ -673,7 +672,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1FqAoADnId4
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1FuKWrmaum4', '2026-11-29', 166480);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1GHaZ8Vrx3A', '2026-11-29', 1185586);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1GKpu0WCkB0', '2026-11-29', 1008098);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1GQCRwI2JTE', '2026-11-29', 49547);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1Ggyu3ZTFvA', '2026-11-29', 4202415);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1GqJeRPXxSs', '2026-11-29', 1792525);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('1GqzzRESwJI', '2026-11-29', 27411);
@@ -2153,7 +2151,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('6EtfXRGtykI
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('6EvmINWVNEQ', '2026-11-29', 10882);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('6FMWKhR-fD4', '2026-11-29', 40155);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('6FSbUOuOAkA', '2026-11-29', 12113);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('6Fc-b5ipiNg', '2026-11-29', 17764);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('6Fibpj267H0', '2026-11-29', 4671954);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('6FvfiaskXbQ', '2026-11-29', 3537625);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('6G3lqpPavck', '2026-11-29', 686490);
@@ -4533,7 +4530,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('E-IuP5oVXx0
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('E-JrffE0PCw', '2026-11-29', 776);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('E-T1gEeUqwA', '2026-11-29', 44761710);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('E-wnTqd6fsc', '2026-11-29', 1913042);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('E0MwH2wHhjM', '2026-11-29', 27483);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('E0Y3ABqK7M4', '2026-11-29', 28374014);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('E0Z9_pz9Wd8', '2026-11-29', 8638051);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('E0ZHXVp_wUE', '2026-11-29', 175074967);
@@ -5301,7 +5297,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('GU7icQFVzHo
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('GUFw8wTzF_I', '2026-11-29', 74200576);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('GUdnTGnm6Yk', '2026-11-29', 52803570);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('GUf7hbpmFLg', '2026-11-29', 14783956);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('GUj1o0ruLcY', '2026-11-29', 6892);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('GUzGJy2PVhU', '2026-11-29', 7180);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('GVHMrGSaqTc', '2026-11-29', 1890922);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('GVse8hfaO4s', '2026-11-29', 13687463);
@@ -6339,7 +6334,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('JxY7kI_em50
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('JxwyT2zLp7E', '2026-11-29', 825725);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Jy1XQmonW-s', '2026-11-29', 107591);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('JyCqsQ-BitY', '2026-11-29', 1304418);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('JyCycnnOo9g', '2026-11-29', 1452);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('JyKolea7a6o', '2026-11-29', 256155);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('JyQD-B_SqUU', '2026-11-29', 14261721);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('JyS-JQryzcA', '2026-11-29', 167413);
@@ -6830,7 +6824,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('LkMB9RcE6Ww
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Lkc0Z37_jRc', '2026-11-29', 474843);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Lkedk7fedpw', '2026-11-29', 708639);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('LkkPJetP4OQ', '2026-11-29', 22581);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('LlFkclLciLg', '2026-11-29', 797);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('LloLMZlnLXQ', '2026-11-29', 9428530);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('LlvVmRErqVE', '2026-11-29', 5640);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('LmBYPXGqtss', '2026-11-29', 104993882);
@@ -9382,7 +9375,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Ug5OChi2oFI
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('UgBfFHvXNnY', '2026-11-29', 1871675);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('UgVPGQMLP5s', '2026-11-29', 3254664);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Ugj3U_PuC9g', '2026-11-29', 92142);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('UhBNqJGvNnc', '2026-11-29', 5281);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('UhZzYHtpMpw', '2026-11-29', 347635);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Uh_6PY9am_0', '2026-11-29', 5099349);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('UhxW9Njqqu0', '2026-11-29', 145183214);
@@ -9780,7 +9772,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('W1uG_dctX8g
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('W20KXXANmBY', '2026-11-29', 758276);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('W20xJdBkLRM', '2026-11-29', 1468041);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('W2M2TgKjMtQ', '2026-11-29', 1200373);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('W2jIQwlCNjo', '2026-11-29', 17722);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('W2r6JjrDzg4', '2026-11-29', 289146);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('W2ubDg6ZjI8', '2026-11-29', 21947);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('W3QkrIKoHQk', '2026-11-29', 55578);
@@ -10869,7 +10860,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZgXa7AIqd6A
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Zg_DXKw2VqQ', '2026-11-29', 19195);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZgbPrFO75ns', '2026-11-29', 1473319);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZgrEZmAgzM8', '2026-11-29', 7788090);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZgshlqvumOo', '2026-11-29', 5585903);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZgtpX54Cdmo', '2026-11-29', 4108);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZhE3FDkfi0k', '2026-11-29', 859724);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZhkujcMpqcg', '2026-11-29', 500840);
@@ -10877,7 +10867,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Zhl9jKFi5u8
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZiL0IGX0FhQ', '2026-11-29', 239086);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZigH2vqFvjA', '2026-11-29', 314167);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZitqRiTKM28', '2026-11-29', 402148);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Zixnlo6fS6Q', '2026-11-29', 642);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('Zj6mTdK9c_A', '2026-11-29', 1152499);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZjMbnDAk61s', '2026-11-29', 3646);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ZjPG7DASj54', '2026-11-29', 105743);
@@ -11469,7 +11458,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ai2Afs604_w
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ai3Ef3JeaCU', '2026-11-29', 563269);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('aiAmYkfLo58', '2026-11-29', 99262);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('aiHSVQy9xN8', '2026-11-29', 128300000);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('aiZV0pIBhRs', '2026-11-29', 1767);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('aizbx_RkAm0', '2026-11-29', 166631);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('aj7DYhJySIM', '2026-11-29', 698803);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('ajRfBagfDsc', '2026-11-29', 274587);
@@ -11969,7 +11957,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cFxce4OPmLE
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cG3BnbGUVlo', '2026-11-29', 3057632);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cG3cYROIEXc', '2026-11-29', 615733);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cG7FkoNKBzI', '2026-11-29', 5676137);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cGBNEmWNuKs', '2026-11-29', 3750723);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cGZqOSuWDHw', '2026-11-29', 1519993);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cGf2oSnLqQo', '2026-11-29', 41976);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cGfZyenh5a0', '2026-11-29', 362333);
@@ -11999,7 +11986,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cM1eD3RW5e8
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cMFXmP1SHJ0', '2026-11-29', 10141);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cMTxBCB_o78', '2026-11-29', 4575378);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cMV7MtP8WgQ', '2026-11-29', 1093819);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cNobAt-mZcQ', '2026-11-29', 9133);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cNt5gCfGm0k', '2026-11-29', 8074);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cO9DbwTF7rY', '2026-11-29', 9703959);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('cONr9cHMc6g', '2026-11-29', 191806);
@@ -16283,7 +16269,6 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qj-tdx3d_CI
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qjDztC1Bp8E', '2026-11-29', 163099);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qjI2-ZmzPE8', '2026-11-29', 212630);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qjebIv8FYMI', '2026-11-29', 5530947);
-INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qk-4U0wHQBA', '2026-11-29', 13730);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qk6AbjgR-FA', '2026-11-29', 5252779);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qkDIbwJS3kE', '2026-11-29', 5546);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qkJ3P-9ofhE', '2026-11-29', 3444721);
