@@ -11422,7 +11422,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (186
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18697, 'UCeQlMQ-4cedE7SNmF5JsdsA', 'LIGHTSUM (ライトサム) - 「夜を歩く君へ」Official Music Video', '2026-11-29T21:02:17.249838');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18698, 'UCeQlMQ-4cedE7SNmF5JsdsA', 'LIGHTSUM (ライトサム)  -「どうして (Doshite)」Official Music Video', '2026-11-29T21:02:17.249838');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18699, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN'' J (아이칠린 제이) ‘BANANA(Look At Me!)’ MV', '2026-11-29T21:02:21.764140');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18700, 'UCnUAyD4t2LkvW68YrDh7fDg', 'NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V', '2026-11-29T21:02:25.173166');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18700, 'UCnUAyD4t2LkvW68YrDh7fDg', '긴 소원 (Birthday Wish)', '2026-11-29T21:02:25.173166');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18702, 'UCnUAyD4t2LkvW68YrDh7fDg', 'NMIXX(엔믹스) “휙 (WHIP) (JIWOO, KYUJIN)” (Official Audio)', '2026-11-29T21:02:25.173166');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18703, 'UCnUAyD4t2LkvW68YrDh7fDg', 'NMIXX(엔믹스) “Hot ''n Unbothered (SULLYOON, BAE)” (Official Audio)', '2026-11-29T21:02:25.173166');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18704, 'UCnUAyD4t2LkvW68YrDh7fDg', 'NMIXX(엔믹스) “너는 달 (Sing to the Moon) (LILY, HAEWON)” (Official Audio)', '2026-11-29T21:02:25.173166');
@@ -14691,3 +14691,12 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (221
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22188, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] CHOIJUNSEONG(최준성) (Jun S) - Love is(사랑이란게)', '2026-12-08T00:16:56.981441');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22189, 'UC_pwIXKXNm5KGhdEVzmY60A', '서원 (SEO WON) - 겨울의 고백 (Winter Propose) MV', '2026-12-08T00:17:02.549743');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22190, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 위아더나잇 (We Are The Night) - 숨숨숨 (웹툰 벙커의 낮 OST X 위아더나잇 (We Are The Night))', '2026-12-08T00:17:07.372870');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22191, 'UCvPKkNfyatun20bfcXegt1g', '이무진 (LEE MU JIN) - ‘파스텔’ MV', '2026-12-08T12:01:55.349189');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22193, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN (에잇턴) - ATEEZ(에이티즈) ''BOUNCY (K-HOT CHILLI PEPPERS)'' Special Dance Practice', '2026-12-08T12:02:27.872101');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22195, 'UC_pwIXKXNm5KGhdEVzmY60A', '토나리 (Tonari) - ISO MV | Exposure Seq.03', '2026-12-08T12:02:36.637353');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22196, 'UC_pwIXKXNm5KGhdEVzmY60A', '토나리 (Tonari) - Roll MV | Exposure Seq.01', '2026-12-08T12:02:36.637353');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22197, 'UC_pwIXKXNm5KGhdEVzmY60A', '토나리 (Tonari) - Frame MV | Exposure Seq.02', '2026-12-08T12:02:36.637353');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22198, 'UCd-OrgPLrnQiQBcq19j5oEQ', '예소 Yeso - 너였을까 Could it be you? Official M/V', '2026-12-08T12:02:37.369906');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22199, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[Live Clip] Junggigo(정기고) _ Misty', '2026-12-08T12:02:44.479683');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22200, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] 전지적 독자 시점 OST - 윤하 (YOUNHA) ''필사적 필사 (The only manuscript)''', '2026-12-08T12:02:44.479683');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22201, 'UCvhVqA_5HnM7M5X6OcZlMbg', '[MV] CHUU(츄) _ Christmas Tree', '2026-12-08T12:02:44.479683');
