@@ -14770,3 +14770,10 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (223
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22338, 'UCuhAUMLzJxlP1W7mEk0_6lA', '[MV] 휘인 (WHEE IN) - Good Bye (Prod. Jungkey)', '2026-12-09T01:37:16.663836');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22340, 'UCuhAUMLzJxlP1W7mEk0_6lA', '[MV] 휘인(WHEEIN) - 25(Twenty Five)', '2026-12-09T01:37:16.663836');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22341, 'UCuhAUMLzJxlP1W7mEk0_6lA', '[MV] 휘인(Whee In) - EASY (Feat. 식 케이)', '2026-12-09T01:37:16.663836');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22342, 'UCNbU5_rEMwaqy6PSXS1wiBA', '남규리 - 첫눈이 뭐길래 Official MV', '2026-12-09T08:07:51.466232');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22343, 'UCqqOWfMOiLuxn5MZVCWQTVw', '조현아(Jo Hyun Ah) ‘혼자하는 사랑’ Official Live Performance', '2026-12-09T08:07:55.677600');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22344, 'UCRm-0JVuUFh5HV7NGG7qXlQ', '''Pulse & Adore'' Live Clip @ 2026 CONCERT ''SONOROUS'' | CRAVITY (크래비티)', '2026-12-09T08:08:09.762958');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22345, 'UC_pwIXKXNm5KGhdEVzmY60A', '노브레인 (No Brain), 차승우 (Cha Seung Woo)  - 제목은 미정 (Title is Untitled) MV', '2026-12-09T08:08:43.428303');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22346, 'UC_pwIXKXNm5KGhdEVzmY60A', 'g0nny (거니) - 항아리 (k drama) MV', '2026-12-09T08:08:43.428303');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22347, 'UC_pwIXKXNm5KGhdEVzmY60A', '키제 (Ki:XÉ) - exe. MV', '2026-12-09T08:08:43.428303');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22348, 'UCd-OrgPLrnQiQBcq19j5oEQ', '서노아 Seo NoA - 참 잘했어요 You′ve Done So Well Official M/V', '2026-12-09T08:08:43.915156');
