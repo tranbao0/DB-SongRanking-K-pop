@@ -1,4 +1,3 @@
-INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VALUES ('18pyC4WeNok', 'UC91GO3fs8uYWbJz1PBP92Ww', '🎶🖤 #CandyShop #캔디샵 #소람 #SORAM #Diffucult #INYOUREYES #shorts', '2026-08-04T01:39:11.543359', NULL);
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VALUES ('cBP7gaJ6pU8', 'UC91GO3fs8uYWbJz1PBP92Ww', '늦은..막차타기🫰🏻#CandyShop #캔디샵 #수이 #SUI #fyp #shorts', '2026-08-04T01:39:11.543362', NULL);
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VALUES ('0My2x8tX3_k', 'UC91GO3fs8uYWbJz1PBP92Ww', 's0⃣s0⃣한 노래방🎤 #16', '2026-08-04T01:39:11.543366', NULL);
 INSERT INTO rejected_videos (video_id, channel_id, title, checked_at, reason) VALUES ('ey5u0ugInkA', 'UC91GO3fs8uYWbJz1PBP92Ww', '[CANDY FILM] 캔디샵 ''할랄엑스포 2026(Halal Expo 2026)'' 첫 홍보대사 위촉식 비하인드', '2026-08-04T01:39:11.543369', NULL);
