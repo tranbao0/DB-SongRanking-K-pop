@@ -11543,7 +11543,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (188
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18870, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'DOYOUNG 도영 ''쉼표 (Rest)'' @2025 DOYOUNG ENCORE CONCERT [ Yours ]', '2026-11-29T22:54:25.814400');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18871, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'TAEYONG 태용 ''Wacka Wak'' Dance Practice', '2026-11-29T22:54:25.814400');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18873, 'UCk2E0dbAyEJWnrN2bbQOcbg', 'NCT 127 엔시티 127 ''Piñata'' Dance Practice', '2026-11-29T22:54:25.814400');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18875, 'UCkLoBAZQLHv9pwHqmmdBeGg', 'ASH ISLAND - ''GOOD MOURNING (Feat. BE''O)'' M/V', '2026-11-29T22:54:41.218531');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18875, 'UCkLoBAZQLHv9pwHqmmdBeGg', 'GOOD MOURNING (feat. BE''O)', '2026-11-29T22:54:41.218531');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18877, 'UCn9sWzxAa7HXCNw_7xAfE_Q', '로이킴 (Roy Kim) - 크게 울어라 (CRY OUT LOUD) LIVE CLIP', '2026-11-29T22:56:17.605557');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18878, 'UCnSNrN9e2UlPhLVHS60akuA', 'WONHO 원호 ''Answer'' Dance Practice', '2026-11-29T22:56:28.424698');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18879, 'UCqwUnggBBct-AY2lAdI88jQ', 'BABYMONSTER - ''DESERVE'' M/V', '2026-11-29T22:56:41.608842');
@@ -14793,3 +14793,14 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (223
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22365, 'UCnhZuoNcL89qNax7YlWvavQ', '[Official Audio] Boo Jin Chul - Home', '2026-12-10T08:09:42.593350');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22366, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] JUKJAE(적재) _ All I Want Is Christmas (with SAM KIM(샘킴))', '2026-12-10T08:09:49.566485');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22368, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] Ireh(이레) _ Get Up', '2026-12-10T08:09:49.566485');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22369, 'UCTnTzaL_7heOCUs63ErMCUA', '딘딘(DINDIN) - 연애대상 (Official Video)', '2026-12-11T08:07:46.896119');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22370, 'UCH9IB4tD3U2TSjT3ZLICXTA', '앰퍼샌드원 (AMPERS&ONE) - ‘Sorry Not Sorry’ Special Performance Video', '2026-12-11T08:07:58.784698');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22371, 'UC6dXhxQtzjlEGauwEGtLuSw', 'MAX CHANGMIN 최강창민 ''Yeah We Go'' Live Stage @MAX CHANGMIN LIVE SESSION : RESONANCE in SEOUL', '2026-12-11T08:08:18.581510');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22372, 'UCFPI8MI3zmzTlV4W-oSy-Ig', 'TAEYEON 태연 ''Parachute'' Live Clip', '2026-12-11T08:08:19.502373');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22373, 'UCzCedBCSSltI1TFd3bKyN6g', 'EXO-KASE 엑소-카이세훈 ''Cream'' Track Video', '2026-12-11T08:08:22.731598');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22375, 'UCdM7OZB34WX_UEyqqChVAzA', '강한(KANGHAN) ''나의 바다(My Ocean)'' Official Lyrics Video', '2026-12-11T08:08:38.318725');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22376, 'UCJnL-TBcsYrF2SLs7tmiC8Q', 'tripleS(트리플에스) Aura ‘Dream Drip’ Official MV', '2026-12-11T08:08:39.180880');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22377, 'UCZzpLKZPTSNNycp-qQc2kLw', '8TURN | 뱅뱅뱅 (BANG BANG BANG) - BIGBANG Performance Video (2026 8TURN 2ND WORLD TOUR [8TURN TRACE])', '2026-12-11T08:08:40.915647');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22378, 'UCeIobpWq72YzVuyHhz3M-3g', '[Official Video] Just Music - JM Interlude', '2026-12-11T08:08:43.712880');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22379, 'UC_pwIXKXNm5KGhdEVzmY60A', '토나리 (Tonari) - Photographer MV | Exposure Seq.04', '2026-12-11T08:08:55.652757');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22380, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 코인도트(Coin dot) - 외로운 사람들', '2026-12-11T08:09:04.278135');
