@@ -13287,7 +13287,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (207
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20723, 'UC_pwIXKXNm5KGhdEVzmY60A', '[나의 유죄인간 (Love In Disguise) OST Part 7] 임시완 (Yim Siwan) - Like You MV', '2026-12-04T01:11:00.431206');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20724, 'UC_pwIXKXNm5KGhdEVzmY60A', '일라잇 (ilight) - moOn bottom Lyric Video', '2026-12-04T01:11:00.431206');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20725, 'UC_pwIXKXNm5KGhdEVzmY60A', '일라잇 (ilight) - The Elephant Tied to the Tree Lyric Video', '2026-12-04T01:11:00.431206');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20726, 'UC_pwIXKXNm5KGhdEVzmY60A', '[In The Studio] A2O SOUL - Dancing in the Dark|인더스튜디오, STONE PERFORMANCE', '2026-12-04T01:11:00.431206');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20726, 'UCAdLPETtxpZeRVqsq_QTneA', 'A2O SOUL ‘Dancing in the Dark’ INFINITE Music Video', '2026-12-04T01:11:00.431206');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20727, 'UC_pwIXKXNm5KGhdEVzmY60A', 'SUDI - 월영화(Moonflower) (月影花) Lyric Video', '2026-12-04T01:11:00.431206');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20728, 'UC_pwIXKXNm5KGhdEVzmY60A', 'SUDI - 첫눈 아래서 (First Snow) (Feat. 최이오, Mabinc) Lyric Video', '2026-12-04T01:11:00.431206');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20729, 'UCn9sWzxAa7HXCNw_7xAfE_Q', '[100일의 거짓말 (100 Days of Deception) OST Part 6] 로이킴 (Roy Kim) - 그대 꼭 행복해요 (Please Be Happy) MV', '2026-12-04T01:11:00.431206');
@@ -14804,3 +14804,10 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (223
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22378, 'UCeIobpWq72YzVuyHhz3M-3g', '[Official Video] Just Music - JM Interlude', '2026-12-11T08:08:43.712880');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22379, 'UC_pwIXKXNm5KGhdEVzmY60A', '토나리 (Tonari) - Photographer MV | Exposure Seq.04', '2026-12-11T08:08:55.652757');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22380, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 코인도트(Coin dot) - 외로운 사람들', '2026-12-11T08:09:04.278135');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22381, 'UCYvGSZPvQj09LgpcziCszyA', '[Stage Cam] 영파씨 (YOUNG POSSE) - ''Skyline'' ⎮ PILOT3: 2026 THE 1st FLIGHT TO EUROPE with YOUNG POSSE', '2026-12-12T08:07:01.780912');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22383, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] Ari(아리), Moa(모아) - ALL MY DAY', '2026-12-12T08:07:49.818624');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22384, 'UC_pwIXKXNm5KGhdEVzmY60A', '[뜨거운 안녕 (Happy Anding) OST Part 8] 김다니엘 (KIM DANIEL) - YESTERDAY MV', '2026-12-12T08:07:54.702638');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22385, 'UC_pwIXKXNm5KGhdEVzmY60A', 'bluebluebird - BYE! Lyric Video', '2026-12-12T08:07:54.702638');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22386, 'UCd-OrgPLrnQiQBcq19j5oEQ', '임가영 Im Ga Young - 계절을 돌고 돌아 Through the Seasons Official M/V', '2026-12-12T08:07:56.734906');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22387, 'UCd-OrgPLrnQiQBcq19j5oEQ', '고나영 Koh Nayoung - 이 마음을 나는 알아요 I Know This Feeling Official M/V', '2026-12-12T08:07:56.734906');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22388, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] YABBI(야삐) _ My Dog', '2026-12-12T08:08:05.689273');
