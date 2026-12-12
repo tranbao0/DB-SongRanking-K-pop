@@ -14669,7 +14669,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (221
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22180, 'UCRDd3x33kfF0IW6g2MRUkRw', 'WAITINGROOM LIVE: GFRIEND(여자친구)_Live Version of GFRIEND’s New Song, aimed at Your Heart!_FINGERTIP', '2026-12-07T04:02:02.028533');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22185, 'UC-Fnix71vRP64WXeo0ikd0Q', 'IVE 아이브 ''Girls Girls Girls'' l Spotify DIVE ACADEMY Live Performance Video', '2026-12-08T00:16:25.997905');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22187, 'UC2e4Ukj5Pfr7cb3KpJAFBdQ', 'ATEEZ(에이티즈) 성화 - ''Skin'' Dance Practice (AAA Ver.)', '2026-12-08T00:16:45.239835');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22188, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] CHOIJUNSEONG(최준성) (Jun S) - Love is(사랑이란게)', '2026-12-08T00:16:56.981441');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22188, 'UCVY7_uCXiQ-QzNjVV2D9mzg', '최준성(Jun S) - "사랑이란게” Official MV', '2026-12-08T00:16:56.981441');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22189, 'UC_pwIXKXNm5KGhdEVzmY60A', '서원 (SEO WON) - 겨울의 고백 (Winter Propose) MV', '2026-12-08T00:17:02.549743');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22190, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 위아더나잇 (We Are The Night) - 숨숨숨 (웹툰 벙커의 낮 OST X 위아더나잇 (We Are The Night))', '2026-12-08T00:17:07.372870');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22191, 'UCvPKkNfyatun20bfcXegt1g', '이무진 (LEE MU JIN) - ‘파스텔’ MV', '2026-12-08T12:01:55.349189');
@@ -14780,7 +14780,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (223
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22349, 'UC6LDN3o8NfeDnDFtwFLLprA', '로꼬 (Loco) - 제발 가자 MV', '2026-12-10T08:08:25.833156');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22350, 'UCOBBj_0VJ3oOT3g79DRYP5g', 'TNAGR (티네이저) - Ballin'' Performance Video', '2026-12-10T08:08:28.427711');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22351, 'UCV1FSWbKdq5ehmvAhBAfmJw', 'KIM JONGHYEON ''행복지수 (Happiness Score)'' Dance Practice', '2026-12-10T08:08:30.301572');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22352, 'UCVY7_uCXiQ-QzNjVV2D9mzg', '최준성(Jun S) - "사랑이란게” Official MV', '2026-12-10T08:08:31.599359');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22353, 'UCoE7w2oR9kh2vt57YqpYlTg', '1VERSE 유니버스 ''IN N OUT'' Official MV', '2026-12-10T08:08:36.276446');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22356, 'UC7IR4SfiQGtmLKzSnC7CYww', 'ICHILLIN'' (아이칠린) ''Mirror (Dear. Willing)'' MV', '2026-12-10T08:09:06.436951');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22358, 'UCFPI8MI3zmzTlV4W-oSy-Ig', 'TAEYEON 태연 ''In My Head'' Live Clip', '2026-12-10T08:09:10.859525');
