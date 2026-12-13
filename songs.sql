@@ -14810,3 +14810,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (223
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22386, 'UCd-OrgPLrnQiQBcq19j5oEQ', '임가영 Im Ga Young - 계절을 돌고 돌아 Through the Seasons Official M/V', '2026-12-12T08:07:56.734906');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22387, 'UCd-OrgPLrnQiQBcq19j5oEQ', '고나영 Koh Nayoung - 이 마음을 나는 알아요 I Know This Feeling Official M/V', '2026-12-12T08:07:56.734906');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22388, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] YABBI(야삐) _ My Dog', '2026-12-12T08:08:05.689273');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22389, 'UCb7q-fXh21T-pq02dC9H3xg', 'ONE PACT 원팩트 ‘Cuz I believe’ Special Video', '2026-12-13T08:10:18.069754');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22390, 'UCmq9jjpHA69PwAwlA0DwOsg', '[기프트 MV] 동현 (KickFlip) - Don''t Be Afraid', '2026-12-13T08:10:56.011989');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22391, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[Special Clip] Lee yoonhee(이윤희) - Only Goodbye Is Unbearable(참을 수 없는 건 이별뿐이라서) (Live ver.)', '2026-12-13T08:10:58.577884');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22392, 'UCd-OrgPLrnQiQBcq19j5oEQ', 'DK (디셈버) - 채로 Still Official M/V', '2026-12-13T08:11:11.188746');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22393, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] DUPAMO(듀파모) _ DUPAMO Merry Christmas Carol(듀파모 메리 크리스마스 캐롤)', '2026-12-13T08:11:18.851934');
