@@ -13201,7 +13201,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (206
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20627, 'UCyPwyuEZLmXJXa0M24-Sh6Q', '[MV] 자우림(Jaurim) - 일탈', '2026-12-01T00:32:02.213758');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20628, 'UCyPwyuEZLmXJXa0M24-Sh6Q', '[MV] 자우림(Jaurim) - 매직카펫라이드(Magic Carpet Ride)', '2026-12-01T00:32:02.213758');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20629, 'UCyPwyuEZLmXJXa0M24-Sh6Q', '[MV] 자우림(Jaurim) - 낙화(落花)', '2026-12-01T00:32:02.213758');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20630, 'UCyazYa-DPYe9QdUFKWl3k_w', '[SPECIAL VIDEO] 황민현 (HWANG MIN HYUN) - ‘Truth’ Stage Cam @ 2026 황민현 팬미팅 ‘도화원’', '2026-12-01T00:32:11.151737');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20630, 'UCyazYa-DPYe9QdUFKWl3k_w', 'Truth', '2026-12-01T00:32:11.151737');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20631, 'UCyazYa-DPYe9QdUFKWl3k_w', '[Choreography Video] 황민현 (HWANG MIN HYUN) - Crossword', '2026-12-01T00:32:11.151737');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20632, 'UCyazYa-DPYe9QdUFKWl3k_w', '[SPECIAL VIDEO] 황민현 (HWANG MIN HYUN) - ‘Lullaby’ Stage Cam @ 2024 황민현 팬미팅 ‘도원결의’', '2026-12-01T00:32:11.151737');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (20633, 'UCyazYa-DPYe9QdUFKWl3k_w', '[Choreography Video] 황민현 (HWANG MIN HYUN) - CUBE', '2026-12-01T00:32:11.151737');
@@ -14815,3 +14815,9 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (223
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22391, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[Special Clip] Lee yoonhee(이윤희) - Only Goodbye Is Unbearable(참을 수 없는 건 이별뿐이라서) (Live ver.)', '2026-12-13T08:10:58.577884');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22392, 'UCd-OrgPLrnQiQBcq19j5oEQ', 'DK (디셈버) - 채로 Still Official M/V', '2026-12-13T08:11:11.188746');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22393, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] DUPAMO(듀파모) _ DUPAMO Merry Christmas Carol(듀파모 메리 크리스마스 캐롤)', '2026-12-13T08:11:18.851934');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22394, 'UCSecqnEnz275leXftV_7o4A', '박지현(Park Ji Hyeon) 이 밤의 부르스 M/V', '2026-12-14T08:08:30.725317');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22396, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] HADES(하데스) - Planet B(두번째 지구)', '2026-12-14T08:09:26.077521');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22397, 'UCAkWpyeieFjzS7GzSJMArhQ', 'BRANDNEW YEAR 2026 ‘작년 이맘때’ Official MV', '2026-12-14T08:09:27.034220');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22398, 'UCSAp0Yl9S0Zq5uDqE6im_XQ', '김지웅(KIM JI WOONG) (ZEROBASEONE) - NOISE MV', '2026-12-14T08:09:31.116113');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22399, 'UC_pwIXKXNm5KGhdEVzmY60A', '토나리 (Tonari) - Speed MV | Exposure Seq.05', '2026-12-14T08:09:31.116113');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22400, 'UCd-OrgPLrnQiQBcq19j5oEQ', '오아! (OAH!) - 자유의지 Free Will Official M/V', '2026-12-14T08:09:31.629814');
