@@ -32830,3 +32830,7 @@ INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('zz-TwWx8LJM
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('zz95Hb6X8co', '2026-12-15', 27508);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('zz9nEhlapXg', '2026-12-15', 3808);
 INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('zzTWpAXGn5Q', '2026-12-15', 1149);
+INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('-cL7X9MgZvk', '2026-12-15', 82864);
+INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('faXhzA6vt-s', '2026-12-15', 115611);
+INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('h3EWqfe01F4', '2026-12-15', 46290);
+INSERT INTO view_snapshots (video_id, snapshot_date, views) VALUES ('qhXpim79USQ', '2026-12-15', 76218);

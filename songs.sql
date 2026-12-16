@@ -19059,7 +19059,8 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (266
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26636, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[M/V] HAILEY(헤일리) - FACETIME (loves. JohnPark(존박))', '2026-12-15T16:09:44.491684');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26637, 'UC0uC68EqMObiXzSmKok9m8Q', '[M/V] NC.A(앤씨아), Josub(조섭) - STAY HOME', '2026-12-15T16:09:44.491684');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26638, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[Special Clip] Siha(시하) - I Don`t Want to Cry(이별 앞에서 울고 싶지 않아) (Live Clip Vocal ver.)', '2026-12-15T16:09:44.491684');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26639, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[M/V] STi(스티) - Beautiful Criminals(아름다운 범죄)', '2026-12-15T16:09:44.491684');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26639, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[M/V] STi(스티) - Beautiful Criminals
+(아름다운 범죄)', '2026-12-15T16:09:44.491684');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26640, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[M/V] coffeeboy(커피소년) - Cold rice(찬밥)', '2026-12-15T16:09:44.491684');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26641, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[M/V] D.Action(디액션) - Lullaby (feat. brown tigger)', '2026-12-15T16:09:44.491684');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (26642, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[M/V] SUPERKIDS(슈퍼키즈) - NA NA NA', '2026-12-15T16:09:44.491684');
@@ -30979,3 +30980,7 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (385
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (38556, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 성훈(브라운 아이드 소울) - Something (로봇이 아니야 OST Part.1)', '2026-12-15T16:13:24.391056');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (38557, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 유성은 - Fall In Love (투깝스 OST Part.2)', '2026-12-15T16:13:24.391056');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (38558, 'UCxOZuUWuWhnsJqnlTcLlSYg', '[MV] 보이스(VOISPER) - 묻지 말기로 해 (투깝스 OST Part.1)', '2026-12-15T16:13:24.391056');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (38559, 'UC-Fnix71vRP64WXeo0ikd0Q', 'IVE 아이브 ''REBEL HEART'' l Spotify DIVE ACADEMY Live Performance Video', '2026-12-15T16:51:33.793098');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (38560, 'UC-Fnix71vRP64WXeo0ikd0Q', 'IVE 아이브 ''XOXZ'' l Spotify DIVE ACADEMY Live Performance Video', '2026-12-15T16:51:33.793098');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (38561, 'UC-Fnix71vRP64WXeo0ikd0Q', 'IVE 아이브 ''LOVE DIVE'' l Spotify DIVE ACADEMY Live Performance Video', '2026-12-15T16:51:33.793098');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (38562, 'UC-Fnix71vRP64WXeo0ikd0Q', 'IVE 아이브 ''BANG BANG'' l Spotify DIVE ACADEMY Live Performance Video', '2026-12-15T16:51:33.793098');
