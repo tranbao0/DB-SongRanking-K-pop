@@ -38405,3 +38405,10 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (460
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46006, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] Jeon Woo Sung(전우성) (NOEL(노을)) _ Because I(내가 그댈) (Unkind Ladies(착하지 않은 여자들) OST Part.2)', '2026-12-15T17:21:30.840723');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46007, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] UNTOUCHABLE(언터쳐블) _ CRAYON(크레파스)', '2026-12-15T17:21:30.840723');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46008, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] Star(별) _ No more us(끝난 사이)', '2026-12-15T17:21:30.840723');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46010, 'UCGZqzaAnwEVYAMyQod7I2sA', 'SUPER JUNIOR-D&E ‘FACE CHECK’ MV', '2026-12-16T08:09:19.743392');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46011, 'UCRWGQOAkKWzoHJCVGSXy4Lw', 'matt matt - Too many things (Official Visualizer)', '2026-12-16T08:10:13.555341');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46012, 'UCnmF6Fy8t1aIDl5jlLqSAqw', '엘루이 (Ellui) ‘NPC’ Visualizer', '2026-12-16T08:10:17.948309');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46013, 'UCd-OrgPLrnQiQBcq19j5oEQ', '양정승 (Kiroy Y) - 그날에 살아 Living in Yesterday (With. 송하예) Official MV', '2026-12-16T08:10:26.913169');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46014, 'UCd-OrgPLrnQiQBcq19j5oEQ', '위즈 (WIZ) - 사랑이라 하지 말아요 Don''t call it love Official M/V', '2026-12-16T08:10:26.913169');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46015, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] Choi Chunghyeon(최충현 (화곡동 청개구리)) _ Snowflake(눈꽃)', '2026-12-16T08:10:49.297287');
+INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (46016, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] HanChaeMin(한채민) _ Nightday', '2026-12-16T08:10:49.297287');
