@@ -11247,7 +11247,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (185
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18510, 'UCaAwiz2aP0JqDJ_izMXL7_w', '"6XENSE Winter party" REGGAEHIPHOP Class Performance Choreography by Z.SUN', '2026-11-29T20:58:23.390540');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18511, 'UCaAwiz2aP0JqDJ_izMXL7_w', '"Rude boy" -Toian REGGAEHIPHOP Choreography by Z.SUN', '2026-11-29T20:58:23.390540');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18512, 'UCaAwiz2aP0JqDJ_izMXL7_w', '"Warning" - Mims(feat.red rat) ReggaeHiphop Choreography by Z.SUN', '2026-11-29T20:58:23.390540');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18517, 'UCp-1UTiLgL5zx0mTtr1Xucg', 'GLINK (글링크) - Glow Connection Official M/V', '2026-11-29T20:58:30.186037');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18518, 'UCp-1UTiLgL5zx0mTtr1Xucg', '온혁 x 세이 (GLINK) - 침대라는 우주 (Bed Galaxy) Official Lyric Video', '2026-11-29T20:58:30.186037');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18519, 'UCp-1UTiLgL5zx0mTtr1Xucg', 'MIO of GLINK - I''m dreaming (English Ver.) [Official Audio] | SunJang × MIO', '2026-11-29T20:58:30.186037');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (18520, 'UCoLVz4hiAawZiCdHWGF3WAA', 'Feeldog (필독) - TOO GOOD LIVE CLIP', '2026-11-29T20:58:33.546999');
@@ -14798,7 +14797,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (223
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22390, 'UCmq9jjpHA69PwAwlA0DwOsg', '[기프트 MV] 동현 (KickFlip) - Don''t Be Afraid', '2026-12-13T08:10:56.011989');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22391, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[Special Clip] Lee yoonhee(이윤희) - Only Goodbye Is Unbearable(참을 수 없는 건 이별뿐이라서) (Live ver.)', '2026-12-13T08:10:58.577884');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22392, 'UCd-OrgPLrnQiQBcq19j5oEQ', 'DK (디셈버) - 채로 Still Official M/V', '2026-12-13T08:11:11.188746');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22393, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] DUPAMO(듀파모) _ DUPAMO Merry Christmas Carol(듀파모 메리 크리스마스 캐롤)', '2026-12-13T08:11:18.851934');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22394, 'UCSecqnEnz275leXftV_7o4A', '박지현(Park Ji Hyeon) 이 밤의 부르스 M/V', '2026-12-14T08:08:30.725317');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22396, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] HADES(하데스) - Planet B(두번째 지구)', '2026-12-14T08:09:26.077521');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22397, 'UCAkWpyeieFjzS7GzSJMArhQ', 'BRANDNEW YEAR 2026 ‘작년 이맘때’ Official MV', '2026-12-14T08:09:27.034220');
@@ -32151,7 +32149,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (397
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (39750, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] Lucia(심규선) _ Wolf feast(늑대향연)', '2026-12-15T17:21:30.840723');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (39751, 'UCSN5ywQds0YaUywVSql1C6Q', '[MV] Yein (정예인) _ Landing', '2026-12-15T17:21:30.840723');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (39752, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] Purynn(푸린) _ 愛愛 (fall for you)', '2026-12-15T17:21:30.840723');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (39753, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] DUPAMO(듀파모) _ Good Things Are Gonna Happen(좋은 일만 생길 거야)', '2026-12-15T17:21:30.840723');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (39754, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] lake tinn _ Deny', '2026-12-15T17:21:30.840723');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (39755, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] Jinjoo park(박진주) _ Maria (Kpop ver)', '2026-12-15T17:21:30.840723');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (39756, 'UCfxrNQQDxLhBoOeOZeUolbQ', '[MV] Kassy(케이시) _ Love X Friends(친구라는 우리 사이 너무 서러워) (Lyrics MV)', '2026-12-15T17:21:30.840723');
