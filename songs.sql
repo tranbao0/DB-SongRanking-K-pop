@@ -14691,7 +14691,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (222
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22203, 'UC6LDN3o8NfeDnDFtwFLLprA', '로꼬 (Loco) - 산펠레그리노 MV', '2026-12-26T08:07:34.926012');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22204, 'UCVY7_uCXiQ-QzNjVV2D9mzg', '가짜사랑 크리스마스 Live ver.', '2026-12-26T08:07:40.585851');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22205, 'UCfP7KJRAHghtG_Sn0aLi_DQ', 'HEART OF WOMAN(하트오브우먼) ‘Glow’ Dance Practice', '2026-12-26T08:07:44.483030');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22206, 'UCuhAUMLzJxlP1W7mEk0_6lA', '[Special] 문별 (Moon Byul) - ''겨울이 오면'' Live Clip', '2026-12-26T08:07:49.365002');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22207, 'UCuhAUMLzJxlP1W7mEk0_6lA', '문별 (Moon Byul) ''겨울이 오면'' MV', '2026-12-26T08:07:49.365002');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22208, 'UCKOY4n0sv1pAPs5E4LxtSXQ', 'ALLDAY PROJECT - UP ALL NIGHT | Live at Spotify CLOSER', '2026-12-26T08:07:51.578554');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22209, 'UCKOY4n0sv1pAPs5E4LxtSXQ', 'ALLDAY PROJECT - DO IT LIKE THIS | Live at Spotify CLOSER', '2026-12-26T08:07:51.578554');
@@ -14735,7 +14734,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (222
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22247, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] eldon - Tango', '2026-12-26T08:11:01.570475');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22248, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] eldon - Juliet', '2026-12-26T08:11:01.570475');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22249, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] SIHANA(시하나) - Love Falls Through Regret(사랑은 후회를 타고내린다)', '2026-12-26T08:11:01.570475');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22250, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[MV] MUZIE(뮤지), Jo Hyunah(조현아) - We Again(우리 다시)', '2026-12-26T08:11:01.570475');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22251, 'UC9PVYlrwFSlqG7w8TDsqRvQ', '[Special Clip] Hyeon Jun Seo(서현준) - In the Snow, In My Eyes(눈 속에 내 눈 속에) (Live ver.)', '2026-12-26T08:11:01.570475');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22252, 'UCgwVSrmHajXGcKH2dWRQGzA', '범키 ''Love One Another'' Official Lyric Video', '2026-12-26T08:11:02.723246');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22253, 'UCAkWpyeieFjzS7GzSJMArhQ', '뮤지, 조현아 (어반자카파) ''우리 다시'' Official MV', '2026-12-26T08:11:02.723246');
@@ -14777,7 +14775,6 @@ INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (222
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22289, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '문별 (Moon Byul) ''11:11'' MV', '2026-12-26T08:11:22.644130');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22290, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] gavy nj project group [H7美人(미인)] _ LOVE ALL', '2026-12-26T08:11:22.644130');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22291, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] Gwyn Dorado _ Goose''s Dream (Kor ver.)(거위의 꿈)', '2026-12-26T08:11:22.644130');
-INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22292, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] 문별 (Moon Byul) ''겨울이 오면 (Our Winter)''', '2026-12-26T08:11:22.644130');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22293, 'UCZ9Q3vg-3pvZFJTe3rEFF_w', '[MV] FIVE O ONE _ For Your Love', '2026-12-26T08:11:22.644130');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22294, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] HADES(하데스) _ ZOOM', '2026-12-26T08:11:22.644130');
 INSERT INTO songs (song_id, channel_id, canonical_title, grouped_at) VALUES (22295, 'UCweOkPb1wVVH0Q0Tlj4a5Pw', '[MV] M.C the MAX(엠씨더맥스) _ Winter(겨울나기)', '2026-12-26T08:11:22.644130');
